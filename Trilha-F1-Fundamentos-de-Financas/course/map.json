@@ -763,6 +763,7 @@
         "value-drivers",
         "roic-vs-custo-de-capital",
         "crescimento-cria-ou-destroi",
+        "conservacao-de-valor",
         "evidencias"
       ],
       "fluency": true,
@@ -785,7 +786,8 @@
       ],
       "fluency": true,
       "sources": [
-        "mck pp.197-224"
+        "mck pp.197-224",
+        "poli pp.84-85"
       ],
       "covers": "Enterprise DCF, lucro econômico, APV"
     },
@@ -796,8 +798,8 @@
       "module": "5",
       "milestones": [
         "operacional-vs-nao-operacional",
-        "nopat",
         "capital-investido",
+        "nopat",
         "fcf"
       ],
       "fluency": true,

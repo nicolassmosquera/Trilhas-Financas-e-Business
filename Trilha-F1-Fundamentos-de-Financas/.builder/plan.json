@@ -64,7 +64,8 @@
       "berk cap.14 problemas 3, 5, 15, 22 (aula) e 20 a-d (segunda tentativa)": "4.5",
       "berk cap.15 problemas 3, 11, 22 e cap.16 problemas 10, 14, 15 (aula); cap.15 problema 19 e cap.16 problema 13 (segunda tentativa)": "4.6",
       "berk cap.17 problemas 2, 5, 6, 11, 19, 24, 29 (aula) e 30 (segunda tentativa)": "4.7",
-      "berk cap.18 problemas 7, 8, 16, 20a (aula) e 5, 9, 10 (segunda tentativa)": "4.8"
+      "berk cap.18 problemas 7, 8, 16, 20a (aula) e 5, 9, 10 (segunda tentativa)": "4.8",
+      "berk cap.19 problemas 1, 2, 3, 11 (aula)": "4.9"
     },
     "languages": [
       "pt",
@@ -381,37 +382,37 @@
     {
       "id": "4.8",
       "title": "Avaliação com alavancagem: WACC, APV e FTE",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": " Nota para o redator: ensinar o realavancamento do beta com imposto e as políticas de alavancagem (D/E constante × dívida fixa), retomando a eq. 12.9 da 4.4. | Escrita. Fluência: Laticínios Aroeira (3 anos, FCF 30/45/60, D/E 0,5). Segunda tentativa: berk cap.18 problemas 5, 9 e 10 (Alcatel-Lucent). Marco novo: custo-de-capital-do-projeto. O Ex. 18.2 do Berk cita a si mesmo onde deveria citar o 18.1."
+      "notes": " Nota para o redator: ensinar o realavancamento do beta com imposto e as políticas de alavancagem (D/E constante × dívida fixa), retomando a eq. 12.9 da 4.4. | Escrita. Fluência: Laticínios Aroeira (3 anos, FCF 30/45/60, D/E 0,5). Segunda tentativa: berk cap.18 problemas 5, 9 e 10 (Alcatel-Lucent). Marco novo: custo-de-capital-do-projeto. O Ex. 18.2 do Berk cita a si mesmo onde deveria citar o 18.1. | Revisada (fix-4.8-4.9.md), diff check passou."
     },
     {
       "id": "4.9",
       "title": "Modelagem financeira: um caso completo",
-      "status": "planned",
+      "status": "reviewed",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita. Caso Ideko (berk cap.19). Fluência: Embalagens Guaicurus (preço pedido 160 vs EV0 ≈ 148,3, WACC 11,4%, g implícito ≈ 4,9%). Segunda tentativa: berk cap.19 problema 12 com dados fixos (r_U 12,2%). Cabeçalho da Tab. 19.8 com símbolos trocados no extract. | Revisada (fix-4.8-4.9.md), diff check passou."
     },
     {
       "id": "5.1",
       "title": "Como se cria valor: ROIC, crescimento e caixa",
-      "status": "planned",
+      "status": "reviewed",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita. Aula: Value Inc. × Volume Inc. e a matriz ROIC × g (Exh. 3.6, transcrita). Fluência: Pinhão × Cabreúva (ROIC fixo, g varia). Segunda tentativa: Softwares Jurubeba e Cimentos Ingá (renomeada pelo orquestrador; Tamanduá já usado na 4.1). Marco novo: conservacao-de-valor. | Revisada (fix-5.1-5.2.md), diff check passou."
     },
     {
       "id": "5.2",
       "title": "Modelos de valuation: DCF da firma, lucro econômico e APV",
-      "status": "planned",
+      "status": "reviewed",
       "animations": "none",
-      "notes": ""
+      "notes": "Fluência = Poli 8.7 ex.1 [poli pp.84-85], valor da empresa ≈ 3.502,6 (conferido pelo orquestrador). Segunda tentativa: Curtume Amparo (EP x DCF). Exemplo: GlobalCo. | Revisada (fix-5.1-5.2.md), diff check passou."
     },
     {
       "id": "5.3",
       "title": "Reorganizando os demonstrativos: NOPAT e capital investido",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita. Fluência: Equipamentos Jequitibá (capital investido 610/690, NOPAT 165, FCF 85). Segunda tentativa: Papéis Tamboril. Marcos reordenados (capital investido antes do NOPAT)."
     },
     {
       "id": "5.4",

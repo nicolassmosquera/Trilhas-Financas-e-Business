@@ -1004,7 +1004,12 @@ From the exhibit, you can also see that a company with high ROIC and low growth 
 
 EXHIBIT 3.6 Translating Growth and ROIC into Value
 
-![Chart block](doc:518ba8d/tier:standard/page:54/block:8)
+<!-- transcribed from page image (Exhibit 3.6 only; the rest of the page is faithful) -->
+| Growth \ ROIC | 7% | 9% | 13% | 25% |
+| --- | --- | --- | --- | --- |
+| 9% | 400 | 1,100 | 1,900 | 2,700 |
+| 6% | 600 | 1,100 | 1,600 | 2,100 |
+| 3% | 800 | 1,100 | 1,400 | 1,600 |
 
 1 Present value of future cash flows, assuming year 1 earnings of \$100 and a 9% cost of capital. After 15 years, all scenarios grow at 4.5%.
 
