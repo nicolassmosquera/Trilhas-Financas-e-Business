@@ -67,27 +67,21 @@ TA Finance
 
 ## Page 4
 
+<!-- transcribed from page image -->
+
 ## Taxa Nominal vs. Taxa Real
 
-**O que é?**
+**O que é?** Taxa de juros real é o indicador que representa o verdadeiro ganho em um investimento, pois subtrai do rendimento os impactos da inflação. O investidor pode analisar o potencial de um ativo ao olhar a taxa nominal informada na contratação e a projeção de inflação para o período.
 
-❖ Taxa de juros real é o indicador que representa o verdadeiro ganho em um investimento, pois subtrai do rendimento os impactos da inflação. Dessa forma, o investidor pode analisar o potencial de um ativo ao olhar a taxa nominal informada na contratação e a projeção de inflação para o período.
+**Equação de Fisher:** (1 + i_nominal) = (1 + i_real) . (1 + i_inflação)
 
-## Equação de Fisher
+A relação correta é multiplicativa, pois a inflação corrói o principal e também os juros. Isolando o i_real: i_real = [(1 + i_nominal) / (1 + i_inflação)] − 1
 
-**(1 + i\_nominal) = (1 + i\_real) . (1 + i\_inflação)**
+**Exemplo Numérico.** Suponha que a Poupança renda 6% a.a. e a inflação seja 5% a.a.:
+- Cálculo de padaria: 6% − 5% = 1% de ganho real.
+- Cálculo real: i_real = (1,06/1,05) − 1 = 0,00952 = **0,95% a.a.**
 
-A relação correta é multiplicativa, pois a inflação corrói o principal e também os juros. Isolando o i\_real temos a expressão abaixo:
-
-**i\_real = [(1 + i\_nominal) / (1 + i\_inflação)] - 1**
-
-Suponha que a Poupança renda 6% a.a. e a inflação seja 5% a.a.:
-
-Cálculo de padaria: 6% − 5% = 1% de ganho real.
-
-**Exemplo Numérico**
-
-TA Finance
+Se a inflação for maior que o rendimento nominal, temos Juro Real Negativo (destruição de riqueza), mesmo que o saldo bancário nominal aumente.
 
 ## Page 5
 

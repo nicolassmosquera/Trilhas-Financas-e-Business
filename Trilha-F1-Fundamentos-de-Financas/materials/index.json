@@ -9,7 +9,7 @@
     "pages": 1141,
     "language": "en",
     "role": "primary",
-    "notes": "Qualidade: fair. Mapa (PDF): cap.2 p54 (2.4 DFC p63, 2.6 análise p68, problemas p84); cap.3 p92 (problemas p114); cap.4 p129 (4.5 perpetuidades/anuidades p142, 4.8 p156, 4.9 TIR p159, problemas p165); cap.5 p174 (5.2 empréstimos p179, problemas p194); cap.6 p202 [F2]; cap.7 p239 (problemas p258); cap.8 p266 (problemas p293); cap.9 p304 (problemas p336); cap.10-11 p345-432 [F2]; cap.12 p433 (problemas p460); cap.13 p470 [F2]; cap.14 p511 (problemas p535); cap.15 p541 (problemas p567); cap.16 p572 (16.9 p605, problemas p608); cap.17 p617 (problemas p652); cap.18 p659 (problemas p694); cap.19 p707 (problemas p734); cap.20-25 p739-917 [F2]; cap.26 p919 (problemas p936); cap.27 p941 (problemas p958); cap.28-31 p963-1078 [F2]; glossário p1079. Impresso ≠ PDF (o PDF tem ~33 páginas de front matter). MinerU; KaTeX 'erros' são quase todos $ dentro de \\text{} — legível. Amostra visual (10 pp., 2026-12-12): o MinerU às vezes perde o conteúdo de figuras (linhas do tempo, gráficos, pequenos DREs) e inventa texto em páginas de layout pesado; quando uma página parecer incompleta ou incoerente, ler o PDF e transcrever de volta. Transcrita da imagem: p.146 (eq. 4.9 e linha do tempo da anuidade)."
+    "notes": "Qualidade: fair. Mapa (PDF): cap.2 p54 (2.4 DFC p63, 2.6 análise p68, problemas p84); cap.3 p92 (problemas p114); cap.4 p129 (4.5 perpetuidades/anuidades p142, 4.8 p156, 4.9 TIR p159, problemas p165); cap.5 p174 (5.2 empréstimos p179, problemas p194); cap.6 p202 [F2]; cap.7 p239 (problemas p258); cap.8 p266 (problemas p293); cap.9 p304 (problemas p336); cap.10-11 p345-432 [F2]; cap.12 p433 (problemas p460); cap.13 p470 [F2]; cap.14 p511 (problemas p535); cap.15 p541 (problemas p567); cap.16 p572 (16.9 p605, problemas p608); cap.17 p617 (problemas p652); cap.18 p659 (problemas p694); cap.19 p707 (problemas p734); cap.20-25 p739-917 [F2]; cap.26 p919 (problemas p936); cap.27 p941 (problemas p958); cap.28-31 p963-1078 [F2]; glossário p1079. Impresso ≠ PDF (o PDF tem ~33 páginas de front matter). MinerU; KaTeX 'erros' são quase todos $ dentro de \\text{} — legível. Amostra visual (10 pp., 2026-12-12): o MinerU às vezes perde o conteúdo de figuras (linhas do tempo, gráficos, pequenos DREs) e inventa texto em páginas de layout pesado; quando uma página parecer incompleta ou incoerente, ler o PDF e transcrever de volta. Transcrita da imagem: p.146 (eq. 4.9 e linha do tempo da anuidade). A Tabela 3.1 da p.102 está desfigurada no extract (os valores corretos estão no skill da 4.1). p.523: a Fig. 14.1(b) está embaralhada no extract (os valores corretos estão na lesson-4-5). O enunciado do problema 7 do cap. 14 está desfigurado. p.550: 'τ_e D' deveria ser τ_c D. p.572: texto embaralhado pela letra capitular."
   },
   {
     "slug": "marion",
@@ -513,7 +513,7 @@
     "pages": 16,
     "language": "pt",
     "role": "exercises",
-    "notes": "Qualidade: good. Uma aba por questão: page 1 = Capa, page N+1 = QN. Valor e fórmula por célula. Uso exclusivo do tutor ao corrigir."
+    "notes": "Qualidade: good. Uma aba por questão: page 1 = Capa, page N+1 = QN. Valor e fórmula por célula. Uso exclusivo do tutor ao corrigir. Erro na Q15(d): com residual de R$ 6 mi (VP ≈ 1,43 mi), a B fica R$ 0,27 mi mais cara que a A, e não 1,4 mi mais barata; a virada ocorre em ≈ R$ 7,16 mi no mês 180."
   },
   {
     "slug": "aula01",
@@ -725,11 +725,11 @@
     "extracted": "materials/extracted/dam-cost-of-capital.md",
     "extracted_pages": "1-45",
     "kind": "notes",
-    "title": "Damodaran — Cost of Capital (notas)",
+    "title": "Damodaran — Cost of Capital (notas) (na verdade, notas do UBS de 1997/2001, não de Damodaran)",
     "pages": 45,
     "language": "en",
     "role": "secondary",
-    "notes": "Qualidade: good. Slides/notas de aula do Damodaran."
+    "notes": "Qualidade: good. Slides/notas de aula do Damodaran. ATENÇÃO: apesar do slug, o conteúdo são notas do UBS (cost of equity, 1997; cost of capital, 2001), não slides de Damodaran. Não tratam de risco-país. Usam G = D/E e uma fórmula de beta com imposto diferente da eq. 12.9 do Berk."
   },
   {
     "slug": "dam-cost-of-equity",
@@ -737,11 +737,11 @@
     "extracted": "materials/extracted/dam-cost-of-equity.md",
     "extracted_pages": "1-28",
     "kind": "notes",
-    "title": "Damodaran — Cost of Equity (notas)",
+    "title": "Damodaran — Cost of Equity (notas) (na verdade, notas do UBS de 1997/2001, não de Damodaran)",
     "pages": 28,
     "language": "en",
     "role": "secondary",
-    "notes": "Qualidade: fair. Slides/notas de aula do Damodaran."
+    "notes": "Qualidade: fair. Slides/notas de aula do Damodaran. ATENÇÃO: apesar do slug, o conteúdo são notas do UBS (cost of equity, 1997; cost of capital, 2001), não slides de Damodaran. Não tratam de risco-país. Usam G = D/E e uma fórmula de beta com imposto diferente da eq. 12.9 do Berk."
   },
   {
     "slug": "dam-multiples",

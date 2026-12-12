@@ -53,7 +53,16 @@
       "mck App H (Costco)": "exemplo resolvido das P6-P8, não é exercício",
       "emp-ambev, emp-vivo, emp-embraer, emp-costco": "P6-P8 (projeto); nenhuma outra unidade usa estes relatórios como exercício",
       "poli 6.6 ex.1 (p.61); poli 7.5 ex.1, 2, 5, 9": "P4 (ex.5 = segunda tentativa)",
-      "poli 7.5 ex.3, 4, 7 (pp.67, 70)": "livres (não usados na P4; ex.7 tem erro nos lucros acumulados de 2021)"
+      "poli 7.5 ex.3, 4, 7 (pp.67, 70)": "livres (não usados na P4; ex.7 tem erro nos lucros acumulados de 2021)",
+      "berk cap.27 problemas 1, 7, 11, 16 (aula) e 4, 6 (segunda tentativa)": "2.6",
+      "berk cap.4 problemas 24 e 43": "3.3 segunda tentativa",
+      "poli 5.14 ex.9": "não usado (P5 deixou de fora)",
+      "berk cap.3 problemas 10, 11, 15; cap.7 problemas 20, 29 (aula) e 24 (segunda tentativa)": "4.1",
+      "berk cap.8 problemas 1, 6, 16 (aula) e 17 (segunda tentativa)": "4.2",
+      "berk cap.9 problemas 4, 12, 17, 25, 30 (aula) e 15, 20, 28 (segunda tentativa)": "4.3",
+      "berk cap.12 problemas 1, 3, 10, 14, 17a, 21 (aula) e 22 (segunda tentativa)": "4.4",
+      "berk cap.14 problemas 3, 5, 15, 22 (aula) e 20 a-d (segunda tentativa)": "4.5",
+      "berk cap.15 problemas 3, 11, 22 e cap.16 problemas 10, 14, 15 (aula); cap.15 problema 19 e cap.16 problema 13 (segunda tentativa)": "4.6"
     },
     "languages": [
       "pt",
@@ -188,16 +197,16 @@
     {
       "id": "1.8",
       "title": "Análise por índices",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: Casa Prumo × Obra Certa; ROE de 31,3% contra 17,6%, puxado por giro e alavancagem. Armadilhas anotadas no skill: a DuPont do Morningstar não fecha exatamente; o ROA do Berk é calculado de outro jeito que o do Wharton. | Revisão 4: fix (.builder/work/fix-1.8-p3.md)."
+      "notes": "Fluência: Casa Prumo × Obra Certa; ROE de 31,3% contra 17,6%, puxado por giro e alavancagem. Armadilhas anotadas no skill: a DuPont do Morningstar não fecha exatamente; o ROA do Berk é calculado de outro jeito que o do Wharton. | Revisão 4 → fix → diff check: 1.8 pass; na P3 o builder uniformizou o nome 'Passivo total / PL' na Fluency."
     },
     {
       "id": "P3",
       "title": "Prática — Caso Plainview",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: bloco de liquidez e alavancagem do w4-4 (7 índices + veredito); segunda tentativa com a empresa inventada Alfa. Achados do material tratados no skill: a DuPont do w4-2 p.12 usa alíquota de 34%; a conclusão do w4-4 p.8 é otimista demais. | Revisão 4: fix (.builder/work/fix-1.8-p3.md)."
+      "notes": "Fluência: bloco de liquidez e alavancagem do w4-4 (7 índices + veredito); segunda tentativa com a empresa inventada Alfa. Achados do material tratados no skill: a DuPont do w4-2 p.12 usa alíquota de 34%; a conclusão do w4-4 p.8 é otimista demais. | Revisão 4 → fix → diff check: 1.8 pass; na P3 o builder uniformizou o nome 'Passivo total / PL' na Fluency."
     },
     {
       "id": "1.9",
@@ -209,156 +218,156 @@
     {
       "id": "1.10",
       "title": "Leases, IFRS 16 e EBITDA ajustado",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Marco novo ifrs-16-x-us-gaap. Erros do material corrigidos no skill: ita-ifrs16 p.15 põe o principal em CFO; o EBIT da p.18 está errado; os anos do xlsx estão errados; o ROU de ita-ifrs16-disc p.28 e o DCF da p.24 não fecham. | Revisão 5: fix aplicado pelo builder (a ponte do EBITDA parte de 4.710; quadro do US GAAP; o marco ebitda-ajustado só julga as quatro combinações, não calcula). Falta o diff check."
+      "notes": "Marco novo ifrs-16-x-us-gaap. Erros do material corrigidos no skill: ita-ifrs16 p.15 põe o principal em CFO; o EBIT da p.18 está errado; os anos do xlsx estão errados; o ROU de ita-ifrs16-disc p.28 e o DCF da p.24 não fecham. | Revisão 6: P4 e 2.1 fix pontual, aplicado pelo builder (Next sem spoiler; Out of scope; faixa aceita da PDD; texto do item 1); a 1.10 passou no diff check."
     },
     {
       "id": "P4",
       "title": "Prática — Case Atlas (integrado)",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: Parte III do Atlas (2026), com gabarito calculado pelo redator (balanço 5.258, caixa 1.307, CFO 848,75). As abas Tech, Retail e Energy são exemplos resolvidos. Erros do material corrigidos no skill: a aba Retail soma a dívida de curto prazo ao giro; o poli 7.5 ex.7 tem os lucros acumulados de 2021 inconsistentes."
+      "notes": "Fluência: Parte III do Atlas (2026), com gabarito calculado pelo redator (balanço 5.258, caixa 1.307, CFO 848,75). As abas Tech, Retail e Energy são exemplos resolvidos. Erros do material corrigidos no skill: a aba Retail soma a dívida de curto prazo ao giro; o poli 7.5 ex.7 tem os lucros acumulados de 2021 inconsistentes. | Revisão 6: P4 e 2.1 fix pontual, aplicado pelo builder (Next sem spoiler; Out of scope; faixa aceita da PDD; texto do item 1); a 1.10 passou no diff check."
     },
     {
       "id": "2.1",
       "title": "Lucro é estimativa; caixa é realidade",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: Móveis Tramontana S.A. Notas no skill: o critério de receita do FI é o do US GAAP antigo; a previsão de que os EUA adotariam o IFRS está desatualizada."
+      "notes": "Fluência: Móveis Tramontana S.A. Notas no skill: o critério de receita do FI é o do US GAAP antigo; a previsão de que os EUA adotariam o IFRS está desatualizada. | Revisão 6: P4 e 2.1 fix pontual, aplicado pelo builder (Next sem spoiler; Out of scope; faixa aceita da PDD; texto do item 1); a 1.10 passou no diff check."
     },
     {
       "id": "2.2",
       "title": "Custos: fixo, variável, margem de contribuição e ponto de equilíbrio",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: Doces Pitanga (CV 10,80, fixos 18.000, equilíbrio em 2.500 potes, indiferença entre comissão e salário fixo em 4.000). Erros do Boyd corrigidos no skill (pp.53, 56, 62, 64, 66)."
+      "notes": "Fluência: Doces Pitanga (CV 10,80, fixos 18.000, equilíbrio em 2.500 potes, indiferença entre comissão e salário fixo em 4.000). Erros do Boyd corrigidos no skill (pp.53, 56, 62, 64, 66). | Revisão 7 → fix → diff check: 2.2 e 2.4 pass; na 2.3 o builder fez quatro ajustes pontuais (vazamento do 130/190, item da lista de custo-relevante, conta da folga, supervisor de 60.000 → indiferença)."
     },
     {
       "id": "2.3",
       "title": "Decidir com informação relevante e formar preço",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: Esquadrias Pinheirinho (pedido especial, fazer ou comprar do puxador, preço mínimo). Erros do Boyd corrigidos no skill: Tab. 11-6 p.205 (a diferença é 80.000); Tab. 11-1; Tab. 11-8 (o valor é por hora)."
+      "notes": "Fluência: Esquadrias Pinheirinho (pedido especial, fazer ou comprar do puxador, preço mínimo). Erros do Boyd corrigidos no skill: Tab. 11-6 p.205 (a diferença é 80.000); Tab. 11-1; Tab. 11-8 (o valor é por hora). | Revisão 7 → fix → diff check: 2.2 e 2.4 pass; na 2.3 o builder fez quatro ajustes pontuais (vazamento do 130/190, item da lista de custo-relevante, conta da folga, supervisor de 60.000 → indiferença)."
     },
     {
       "id": "2.4",
       "title": "Orçamento e controle",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: Ferragens Quaresmeira (caixa do trimestre com recebimento 60/40, falta de 20.000 em fevereiro, variação estático/flexível de março). Fonte acrescentada: boyd pp.123-132. Defasagens marcadas *(fora do material)*."
+      "notes": "Fluência: Ferragens Quaresmeira (caixa do trimestre com recebimento 60/40, falta de 20.000 em fevereiro, variação estático/flexível de março). Fonte acrescentada: boyd pp.123-132. Defasagens marcadas *(fora do material)*. | Revisão 7 → fix → diff check: 2.2 e 2.4 pass; na 2.3 o builder fez quatro ajustes pontuais (vazamento do 130/190, item da lista de custo-relevante, conta da folga, supervisor de 60.000 → indiferença)."
     },
     {
       "id": "2.5",
       "title": "Capital de giro e ciclo de caixa",
-      "status": "planned",
+      "status": "reviewed",
       "animations": "none",
-      "notes": ""
+      "notes": "Fluência: poli 7.5 ex.8 [p.71]. O enunciado é o original do Poli; os salários e as premissas ficam nos esclarecimentos permitidos. Gabarito: lucro 800, CFO 300, CFF 3.000, caixa final 2.800 (R$ mil). Erros do fi e convenções do Poli/Berk (360 × 365 dias) tratados no skill. | Revisão 8 → fix → diff check: 2.6 e 2.7 pass; na 2.5 o builder tirou o colchete de premissas atribuído ao Poli por engano e o passou para os esclarecimentos permitidos."
     },
     {
       "id": "2.6",
       "title": "Planejamento financeiro de curto prazo",
-      "status": "planned",
+      "status": "reviewed",
       "animations": "none",
-      "notes": ""
+      "notes": "Fluência: Panetones Vale Doce (capital de giro permanente 1.200, sazonal 2.700/2.500; a linha comprometida, com EAR de 11,6%, sai mais barata que o empréstimo com saldo exigido, com EAR de 12,4%). Marco novo: custo-efetivo-das-fontes. | Revisão 8 → fix → diff check: 2.6 e 2.7 pass; na 2.5 o builder tirou o colchete de premissas atribuído ao Poli por engano e o passou para os esclarecimentos permitidos."
     },
     {
       "id": "2.7",
       "title": "ROI e os indicadores para decidir",
-      "status": "planned",
+      "status": "reviewed",
       "animations": "none",
-      "notes": ""
+      "notes": "Fluência: Moinho Angico × Plataforma Quixaba (WACC 16%, alíquota 25%). Marcos novos: nopat-e-capital-investido e roic-vs-custo-de-capital. Fonte acrescentada: fi pp.185-188. No skill: a conclusão do FI na p.231 está errada, e a conciliação ROE/ROIC do guia (p.9) é aproximada. | Revisão 8 → fix → diff check: 2.6 e 2.7 pass; na 2.5 o builder tirou o colchete de premissas atribuído ao Poli por engano e o passou para os esclarecimentos permitidos."
     },
     {
       "id": "3.1",
       "title": "O valor do dinheiro no tempo: juros simples e compostos",
-      "status": "planned",
+      "status": "reviewed",
       "animations": "none",
-      "notes": ""
+      "notes": "Fluência: Laminados Guaramirim × Transportes Cambuí (o builder renomeou Jacarandá, que já era da 2.3), mais um item de simples × composto. Erros do material corrigidos no skill: aula02 pp.2-3 (756/3.756); poli pp.37-41 (dedução e FV); aula03 p.10. | Revisão 9: fix pontual feito pelo builder (3.1: nome, conta 60.434,40 e A−B = 6.075,75, nota do 3,96%; 3.2: as duas convenções do CDI passam se declaradas, errata da poli p.42, CDI ≈ Selic − 0,10)."
     },
     {
       "id": "3.2",
       "title": "Taxas: equivalentes, nominal × efetiva, real × nominal, CDI e 252 dias úteis",
-      "status": "planned",
+      "status": "reviewed",
       "animations": "none",
-      "notes": ""
+      "notes": "Fluência: matfin-lista Q1. O gabarito Q1b multiplica a % do CDI pela taxa anual (14,33%); o produtório diário daria ≈14,38%, e o skill aceita essa resposta com explicação. A matfin p.4 foi transcrita da imagem. Segunda tentativa fixa: CDI 11,25%, LCA 93% do CDI, CDB líquido; 30% a.a. com capitalização trimestral dá 33,55% efetivo (conferido pelo builder). | Revisão 9: fix pontual feito pelo builder (3.1: nome, conta 60.434,40 e A−B = 6.075,75, nota do 3,96%; 3.2: as duas convenções do CDI passam se declaradas, errata da poli p.42, CDI ≈ Selic − 0,10)."
     },
     {
       "id": "3.3",
       "title": "Séries uniformes e perpetuidades",
-      "status": "planned",
+      "status": "reviewed",
       "animations": "none",
-      "notes": ""
+      "notes": "Fluência: matfin-lista Q5 (a 3.750.000; b 1.481,12; c 6.250.000 e 2.468,53). Segunda tentativa: berk cap.4 problema 43 ou 24. Marco novo: taxa-e-prazo. | Revisão 9: pass."
     },
     {
       "id": "3.4",
       "title": "VPL, TIR e payback",
-      "status": "planned",
+      "status": "reviewed",
       "animations": "none",
-      "notes": ""
+      "notes": "Fluência: matfin-lista Q7. Segunda tentativa fixa: Tecelagem Bracatinga (o builder renomeou de Ipê Roxo, que já era da 2.7). Marco novo: limitacoes-da-tir. Erros do material anotados no skill: aula05 pp.4-5, aula06 p.3, poli p.48. | Revisão 10: fix pontual aplicado pelo builder (3.4: regra de Descartes; 3.5: a tabela SAC está na poli p.47, aula07 pp.4/6/8, Next; 3.6: Q10 em matfin-lista p.4)."
     },
     {
       "id": "3.5",
       "title": "Sistemas de amortização: SAC × Price",
-      "status": "planned",
+      "status": "reviewed",
       "animations": "none",
-      "notes": ""
+      "notes": "Fluência: matfin-lista Q4 (Price: PMT, juros totais e saldo após a 12ª parcela). Segunda tentativa fixa: Marcenaria Pau-Brasil (R$ 90.000, 36×, 1,2% a.m.). O builder escreveu a resposta do exemplo de CET do marco: ≈ 2,20% a.m. | Revisão 10: fix pontual aplicado pelo builder (3.4: regra de Descartes; 3.5: a tabela SAC está na poli p.47, aula07 pp.4/6/8, Next; 3.6: Q10 em matfin-lista p.4)."
     },
     {
       "id": "3.6",
       "title": "Duration e sensibilidade a juros",
-      "status": "planned",
+      "status": "reviewed",
       "animations": "none",
-      "notes": ""
+      "notes": "Fluência: matfin-lista Q10, com segunda tentativa fixa. Convexidade só como ideia, com exemplo novo. A grafia 'Macauley' e o 'inversamente proporcional' do slide estão sinalizados no skill. | Revisão 10: fix pontual aplicado pelo builder (3.4: regra de Descartes; 3.5: a tabela SAC está na poli p.47, aula07 pp.4/6/8, Next; 3.6: Q10 em matfin-lista p.4)."
     },
     {
       "id": "P5",
       "title": "Prática — Lista de matemática financeira da ITA",
-      "status": "planned",
+      "status": "reviewed",
       "animations": "none",
-      "notes": ""
+      "notes": "Fluência: matfin-lista Q15 (BTS × compra financiada). O gabarito da Q15(d) está errado: com residual de 6 mi, a B continua 0,27 mi mais cara, e a virada só ocorre em ≈ 7,16 mi; o skill corrige. Segunda tentativa fixa: Frigorífico Mandacaru. Os exercícios 1-8 do Poli 5.14 (sem gabarito no material) foram recalculados no Background; o ex.9 ficou de fora. | Revisão 11 → fix → diff check: pass."
     },
     {
       "id": "4.1",
       "title": "Decisões de investimento e a lei do preço único",
-      "status": "planned",
+      "status": "reviewed",
       "animations": "none",
-      "notes": ""
+      "notes": "Fluência: matfin-lista Q14 (VPL 25,92 e 27,12; TIR 25,35% e 21,76%; cruzamento em 11,80%). Segunda tentativa: berk cap.7 problema 24 (TIR incremental de 7,52%). A Tabela 3.1 (berk p.102) está desfigurada no extract, e o skill traz os valores corretos. Marcos: 5. | Revisão 11 → fix → diff check: pass."
     },
     {
       "id": "4.2",
       "title": "Orçamento de capital: do lucro projetado ao fluxo de caixa livre",
-      "status": "planned",
+      "status": "reviewed",
       "animations": "none",
-      "notes": ""
+      "notes": "Fluência: Plásticos Embaúba (4 anos, VPL ≈ 1.538; com vendas −10%, ≈ 829). Segunda tentativa: berk cap.8 problema 17 (VPL ≈ 1.246). Marco novo: valor-residual-e-depreciacao. | Revisão 12 → fix → diff check: pass."
     },
     {
       "id": "4.3",
       "title": "Quanto vale uma ação",
-      "status": "planned",
+      "status": "reviewed",
       "animations": "none",
-      "notes": ""
+      "notes": "Fluência: Biscoitos Seriema (DDM com crescimento por retenção, teste do corte de dividendo, FCF da firma, divergência com o múltiplo). Segunda tentativa: berk cap.9 problemas 15, 20 e 28. Marcos novos: retencao-e-crescimento e informacao-nos-precos. Os problemas 12 e 30 do Berk têm enunciado ambíguo; o skill fixa a leitura. | Revisão 12 → fix → diff check: pass."
     },
     {
       "id": "4.4",
       "title": "Risco e custo de capital",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Fluência: Engenharia Pitangueira (β_U médio de 0,85, β_E de 1,20, r_E de 13,0%, r_D de 6,68%, WACC ≈ 10,2%). Segunda tentativa: berk cap.12 problema 22. As fontes dam-* são notas do UBS (catálogo corrigido). Aqui o realavancamento é só a eq. 12.9; a versão com imposto e as políticas de dívida ficam para a 4.8."
     },
     {
       "id": "4.5",
       "title": "Estrutura de capital num mercado perfeito (MM)",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Fluência: Metalúrgica Capivari (3 cenários; LPA, ROE e retorno; MM I e II; WACC; a fala falsa do diretor sobre 8,5%). Segunda tentativa: berk cap.14 problema 20 (a-d). A Fig. 14.1(b) (p.523) está embaralhada no extract; o skill a corrige pelas contas do texto. O enunciado do problema 7 está desfigurado e não é usado."
     },
     {
       "id": "4.6",
       "title": "Dívida, impostos e o custo da dificuldade financeira",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Fluência: Siderúrgica Angelim (R$ 300 mi de dívida permanente a 34%, recompra, trade-off entre dois níveis). Segunda tentativa: berk cap.15 problema 19 e cap.16 problema 13. Marco novo: recapitalizacao. Midco e Greenleaf do Berk só como leitura (mesma estrutura da fluência)."
     },
     {
       "id": "4.7",
@@ -372,7 +381,7 @@
       "title": "Avaliação com alavancagem: WACC, APV e FTE",
       "status": "planned",
       "animations": "none",
-      "notes": ""
+      "notes": " Nota para o redator: ensinar o realavancamento do beta com imposto e as políticas de alavancagem (D/E constante × dívida fixa), retomando a eq. 12.9 da 4.4."
     },
     {
       "id": "4.9",

@@ -101,8 +101,8 @@ Segunda tentativa: não há outro ano no case. Use o 7.5 ex.5 do Poli (reservado
 
 ## Out of scope
 
-Os índices de liquidez, ROA, ROE, DuPont e ROIC dos exercícios 3 e 4 do 7.5 pertencem à unidade 1.8 e à P3, e os exercícios 6 e 8 do 7.5 são fluência de outras unidades (não os use). O 7.5 ex.7 fica de fora porque os dados não são consistentes: o balanço de 2021 força lucros acumulados de 215, mas 70 + 107 − 38 = 139, e a DRE traz um erro de digitação "(2029)" nas deduções (o certo é 202 por 2.097 − 1.895); o ex.5 não entra nos marcos (repete o ex.2 e a DRE do Atlas) e fica reservado para a segunda tentativa da fluência. IFRS 16, valuation, orçamento e capital de giro como gestão pertencem a unidades posteriores; estacione: o aluguel da Atlas é despesa simples; o custo do capital de giro será a unidade 2.5.
+Os exercícios 3 e 4 do 7.5 (índices de liquidez, ROA, ROE, DuPont e ROIC) não são usados aqui: o tema é da 1.8 e da P3, e os exercícios 6 e 8 do 7.5 são fluência de outras unidades (não os use). O 7.5 ex.7 fica de fora porque os dados não são consistentes: o balanço de 2021 força lucros acumulados de 215, mas 70 + 107 − 38 = 139, e a DRE traz um erro de digitação "(2029)" nas deduções (o certo é 202 por 2.097 − 1.895); o ex.5 não entra nos marcos (repete o ex.2 e a DRE do Atlas) e fica reservado para a segunda tentativa da fluência. IFRS 16, valuation, orçamento e capital de giro como gestão pertencem a unidades posteriores; estacione: o aluguel da Atlas é despesa simples; o custo do capital de giro será a unidade 2.5.
 
 ## Next
 
-Unidade 2.1 — Lucro é estimativa; caixa é realidade (abre o módulo de gestão). Leave the learner with: no case Atlas o lucro foi 168,75 e o CFO 398,25, e em 2026 a diferença é maior; que decisões de gestão fazem a empresa lucrar e ao mesmo tempo sofrer para pagar suas contas?
+Unidade 2.1 — Lucro é estimativa; caixa é realidade (abre o módulo de gestão). Leave the learner with: no case Atlas o lucro foi 168,75 e o CFO 398,25; que decisões de gestão fazem a empresa lucrar e ao mesmo tempo sofrer para pagar suas contas?

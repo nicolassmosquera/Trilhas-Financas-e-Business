@@ -407,7 +407,8 @@
         "fi pp.196-201",
         "fi pp.240-257",
         "berk pp.919-940",
-        "poli p.65"
+        "poli p.65",
+        "poli p.71"
       ],
       "covers": "PMR, PME, PMP, ciclo de caixa e alavancas"
     },
@@ -419,7 +420,8 @@
       "milestones": [
         "necessidade-de-caixa",
         "casamento-de-prazos",
-        "fontes-de-curto-prazo"
+        "fontes-de-curto-prazo",
+        "custo-efetivo-das-fontes"
       ],
       "fluency": true,
       "sources": [
@@ -434,13 +436,16 @@
       "module": "2",
       "milestones": [
         "roi",
+        "nopat-e-capital-investido",
         "roe-vs-roic",
+        "roic-vs-custo-de-capital",
         "indicador-certo-para-cada-decisao"
       ],
       "fluency": true,
       "sources": [
         "fi pp.202-239",
-        "guia-roe-roic pp.1-10"
+        "guia-roe-roic pp.1-10",
+        "fi pp.185-188"
       ],
       "covers": "ROI, ROE × ROIC, qual indicador usar"
     },
@@ -494,7 +499,8 @@
         "valor-de-um-fluxo",
         "anuidades",
         "perpetuidades",
-        "gordon"
+        "gordon",
+        "taxa-e-prazo"
       ],
       "fluency": true,
       "sources": [
@@ -513,6 +519,7 @@
         "taxa-de-desconto-e-tma",
         "vpl",
         "tir",
+        "limitacoes-da-tir",
         "payback"
       ],
       "fluency": true,
@@ -589,7 +596,8 @@
         "lei-do-preco-unico",
         "regra-do-vpl",
         "quando-a-tir-engana",
-        "projetos-excludentes-e-restricoes"
+        "projetos-excludentes",
+        "restricao-de-recursos"
       ],
       "fluency": true,
       "sources": [
@@ -607,6 +615,7 @@
         "lucro-incremental",
         "fluxo-de-caixa-livre",
         "capital-de-giro-do-projeto",
+        "valor-residual-e-depreciacao",
         "sensibilidade-e-cenarios"
       ],
       "fluency": true,
@@ -622,9 +631,11 @@
       "module": "4",
       "milestones": [
         "modelo-de-dividendos",
+        "retencao-e-crescimento",
         "payout-total",
         "fcf-da-firma",
-        "comparaveis"
+        "comparaveis",
+        "informacao-nos-precos"
       ],
       "fluency": true,
       "sources": [
@@ -676,6 +687,7 @@
       "milestones": [
         "beneficio-fiscal-dos-juros",
         "valor-do-escudo-fiscal",
+        "recapitalizacao",
         "custos-de-dificuldade-financeira",
         "trade-off"
       ],
