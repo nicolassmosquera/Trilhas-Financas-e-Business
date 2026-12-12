@@ -1,0 +1,10 @@
+{
+  "name": "trail-creator-builder-scripts",
+  "private": true,
+  "description": "Build-time tools for the course builder (outline, text-layer extraction, extract checks, local extractor probe, token usage). The classroom never needs them. Install once with: npm install --prefix .builder/scripts",
+  "engines": { "node": ">=20.16.0" },
+  "dependencies": {
+    "katex": "0.18.11",
+    "pdfjs-dist": "5.4.296"
+  }
+}

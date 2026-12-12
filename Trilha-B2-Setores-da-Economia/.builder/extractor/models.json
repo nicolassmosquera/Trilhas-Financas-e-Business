@@ -1,0 +1,39 @@
+{
+  "$comment": "The optional local GPU extractor. `chosen` names the entry that `probe` checks and `install-extractor` installs; null means no model has been chosen yet (that is decided on the course test set, not from descriptions), so every build falls back to the text layer + limited vision. To enable one: fill its entry (pip packages, weights, runner, VRAM), write its runner in runners/ following runners/README.md, test it on the test set, then set `chosen`.",
+  "chosen": null,
+  "torch": {
+    "$comment": "Blackwell GPUs (RTX 50xx, compute capability 12.0) need a CUDA 12.8+ build of PyTorch.",
+    "index_url": "https://download.pytorch.org/whl/cu128",
+    "packages": ["torch", "torchvision"],
+    "approx_download_gb": 3
+  },
+  "models": {
+    "paddleocr-vl": {
+      "status": "candidate, untested",
+      "notes": "≈0.9B params, ≈2 GB at BF16, Apache-2.0; formulas listed as a strength.",
+      "min_vram_gb": 6,
+      "pip": [],
+      "weights": null,
+      "runner": null,
+      "approx_download_gb": 2
+    },
+    "mineru-2.5": {
+      "status": "candidate, untested",
+      "notes": "≈1.2B params, ≈2.3 GB; weights Apache-2.0, the toolkit has its own extra terms.",
+      "min_vram_gb": 6,
+      "pip": [],
+      "weights": null,
+      "runner": null,
+      "approx_download_gb": 3
+    },
+    "glm-ocr": {
+      "status": "candidate, untested",
+      "notes": "≈0.9B params, ≈2.7 GB, MIT; formulas listed as a strength.",
+      "min_vram_gb": 6,
+      "pip": [],
+      "weights": null,
+      "runner": null,
+      "approx_download_gb": 3
+    }
+  }
+}

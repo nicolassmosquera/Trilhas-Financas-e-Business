@@ -1,0 +1,1031 @@
+{
+  "version": 1,
+  "modules": [
+    {
+      "id": "1",
+      "title": "Contabilidade"
+    },
+    {
+      "id": "2",
+      "title": "Finanças para gestores"
+    },
+    {
+      "id": "3",
+      "title": "Matemática financeira"
+    },
+    {
+      "id": "4",
+      "title": "Corporate finance"
+    },
+    {
+      "id": "5",
+      "title": "Valuation"
+    },
+    {
+      "id": "6",
+      "title": "Prática de entrevista de IB (opcional)"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "0",
+      "title": "Boas-vindas",
+      "kind": "onboarding",
+      "module": null,
+      "milestones": [
+        "welcome",
+        "how-it-works",
+        "background",
+        "goals-and-pace"
+      ],
+      "fluency": false
+    },
+    {
+      "id": "1.1",
+      "title": "Para que servem os relatórios e a equação do balanço",
+      "kind": "lesson",
+      "module": "1",
+      "milestones": [
+        "usuarios-e-relatorios",
+        "ativo-passivo-pl",
+        "equacao-do-balanco",
+        "transacoes-mantem-equacao"
+      ],
+      "fluency": true,
+      "sources": [
+        "w1-1a",
+        "w1-1b",
+        "w1-2a",
+        "w1-2b",
+        "marion pp.22-77",
+        "ita-3dem",
+        "ita-3dem-p1",
+        "merrill"
+      ],
+      "covers": "Usuários da informação, BP e A = P + PL; toda transação mantém a equação"
+    },
+    {
+      "id": "1.2",
+      "title": "Débito e crédito: as partidas dobradas",
+      "kind": "lesson",
+      "module": "1",
+      "milestones": [
+        "razonetes",
+        "regras-debito-credito",
+        "lancamento-em-partidas-dobradas",
+        "balancete"
+      ],
+      "fluency": true,
+      "sources": [
+        "w1-3a",
+        "w1-3b",
+        "w1-3-summary",
+        "marion pp.139-165"
+      ],
+      "covers": "Razonetes, regras de débito e crédito, balancete"
+    },
+    {
+      "id": "1.3",
+      "title": "Receitas, despesas e regime de competência",
+      "kind": "lesson",
+      "module": "1",
+      "milestones": [
+        "receita-e-despesa",
+        "competencia-vs-caixa",
+        "dre-dedutiva",
+        "lucro-e-patrimonio-liquido"
+      ],
+      "fluency": true,
+      "sources": [
+        "w2-1",
+        "marion pp.78-111",
+        "marion pp.166-180"
+      ],
+      "covers": "Competência × caixa, DRE dedutiva, lucro e PL"
+    },
+    {
+      "id": "P1",
+      "title": "Prática — Relic Spotter, partes 1 a 3",
+      "kind": "practice",
+      "module": "1",
+      "milestones": [
+        "abertura-relic-spotter",
+        "lancamentos-das-operacoes",
+        "receitas-e-despesas-do-caso",
+        "balancete-do-caso"
+      ],
+      "fluency": true,
+      "sources": [
+        "w1-4a",
+        "w1-4b",
+        "w2-2"
+      ],
+      "covers": "Lançar as transações de uma empresa em miniatura"
+    },
+    {
+      "id": "1.4",
+      "title": "Lançamentos de ajuste e depreciação",
+      "kind": "lesson",
+      "module": "1",
+      "milestones": [
+        "por-que-ajustar",
+        "diferimentos",
+        "apropriacoes",
+        "depreciacao"
+      ],
+      "fluency": true,
+      "sources": [
+        "w2-3a",
+        "w2-3b",
+        "marion pp.211-232"
+      ],
+      "covers": "Diferimentos, apropriações, depreciação"
+    },
+    {
+      "id": "P2",
+      "title": "Prática — Relic Spotter, parte 4",
+      "kind": "practice",
+      "module": "1",
+      "milestones": [
+        "ajustes-do-caso",
+        "balancete-ajustado",
+        "demonstrativos-do-caso"
+      ],
+      "fluency": true,
+      "sources": [
+        "w2-4a",
+        "w2-4b"
+      ],
+      "covers": "Ajustes de fim de período no caso"
+    },
+    {
+      "id": "1.5",
+      "title": "Fechamento e as demonstrações financeiras",
+      "kind": "lesson",
+      "module": "1",
+      "milestones": [
+        "encerramento-das-contas-de-resultado",
+        "ligacao-dre-bp",
+        "ciclo-contabil-completo"
+      ],
+      "fluency": true,
+      "sources": [
+        "w2-5",
+        "marion pp.233-262"
+      ],
+      "covers": "Encerramento, ciclo contábil completo"
+    },
+    {
+      "id": "1.6",
+      "title": "A DFC: operação, investimento e financiamento",
+      "kind": "lesson",
+      "module": "1",
+      "milestones": [
+        "por-que-dfc",
+        "tres-atividades",
+        "metodo-direto",
+        "classificacao-em-casos"
+      ],
+      "fluency": true,
+      "sources": [
+        "w3-1a",
+        "w3-1b",
+        "w3-2a",
+        "marion pp.112-126",
+        "berk pp.63-66"
+      ],
+      "covers": "Classificar fluxos; método direto"
+    },
+    {
+      "id": "1.7",
+      "title": "A DFC pelo método indireto e o EBITDA",
+      "kind": "lesson",
+      "module": "1",
+      "milestones": [
+        "ponte-lucro-caixa",
+        "ajustes-nao-caixa",
+        "capital-de-giro-na-dfc",
+        "ebitda-e-limites"
+      ],
+      "fluency": true,
+      "sources": [
+        "w3-2b",
+        "w3-3a",
+        "w3-3b",
+        "w3-rs-scf-solucao"
+      ],
+      "covers": "Ponte lucro → caixa, EBITDA e seus limites"
+    },
+    {
+      "id": "1.8",
+      "title": "Análise por índices",
+      "kind": "lesson",
+      "module": "1",
+      "milestones": [
+        "para-que-indices",
+        "rentabilidade-e-dupont",
+        "giro-e-liquidez",
+        "alavancagem",
+        "leitura-3m"
+      ],
+      "fluency": true,
+      "sources": [
+        "w4-1",
+        "w4-5",
+        "3m-2012",
+        "berk pp.68-81"
+      ],
+      "covers": "Rentabilidade, giro, liquidez, alavancagem, DuPont"
+    },
+    {
+      "id": "P3",
+      "title": "Prática — Caso Plainview",
+      "kind": "practice",
+      "module": "1",
+      "milestones": [
+        "plainview-rentabilidade",
+        "plainview-giro-e-ciclo",
+        "conclusao-do-caso"
+      ],
+      "fluency": true,
+      "sources": [
+        "w4-2",
+        "w4-3",
+        "w4-4"
+      ],
+      "covers": "Diagnóstico de uma empresa por índices"
+    },
+    {
+      "id": "1.9",
+      "title": "Contabilidade no Brasil: tributos, JCP e BR × US GAAP",
+      "kind": "lesson",
+      "module": "1",
+      "milestones": [
+        "regimes-tributarios",
+        "tributos-sobre-lucro-e-receita",
+        "imposto-diferido",
+        "jcp-e-dividendos",
+        "br-vs-us-gaap"
+      ],
+      "fluency": true,
+      "sources": [
+        "ita-jcp pp.1-27",
+        "br-vs-us-gaap",
+        "ita-3dem"
+      ],
+      "covers": "Regimes, IR/CSLL, PIS/COFINS, imposto diferido, JCP, diferenças de norma"
+    },
+    {
+      "id": "1.10",
+      "title": "Leases, IFRS 16 e EBITDA ajustado",
+      "kind": "lesson",
+      "module": "1",
+      "milestones": [
+        "lease-e-divida",
+        "rou-e-passivo-de-arrendamento",
+        "efeito-nos-tres-demonstrativos",
+        "ebitda-ajustado",
+        "ifrs-16-x-us-gaap"
+      ],
+      "fluency": true,
+      "sources": [
+        "ita-ifrs16",
+        "ita-ifrs16-disc",
+        "ita-ifrs16-xlsx",
+        "mck pp.463-476"
+      ],
+      "covers": "Arrendamento como dívida e a correção do EBITDA"
+    },
+    {
+      "id": "P4",
+      "title": "Prática — Case Atlas (integrado)",
+      "kind": "practice",
+      "module": "1",
+      "milestones": [
+        "atlas-abertura",
+        "atlas-dre",
+        "atlas-balanco",
+        "atlas-dfc",
+        "atlas-integracao"
+      ],
+      "fluency": true,
+      "sources": [
+        "ita-case-atlas",
+        "ita-case-atlas-xlsx",
+        "poli p.61",
+        "poli pp.66-72"
+      ],
+      "covers": "Montar e ligar os 3 demonstrativos"
+    },
+    {
+      "id": "2.1",
+      "title": "Lucro é estimativa; caixa é realidade",
+      "kind": "lesson",
+      "module": "2",
+      "milestones": [
+        "lucro-e-estimativa",
+        "vieses-e-premissas",
+        "lucro-nao-e-caixa",
+        "caixa-como-teste"
+      ],
+      "fluency": true,
+      "sources": [
+        "fi pp.20-52",
+        "fi pp.60-72",
+        "fi pp.142-168"
+      ],
+      "covers": "Hipóteses nos números; lucro ≠ caixa"
+    },
+    {
+      "id": "2.2",
+      "title": "Custos: fixo, variável, margem de contribuição e ponto de equilíbrio",
+      "kind": "lesson",
+      "module": "2",
+      "milestones": [
+        "fixo-e-variavel",
+        "margem-de-contribuicao",
+        "ponto-de-equilibrio",
+        "alavancagem-operacional"
+      ],
+      "fluency": true,
+      "sources": [
+        "boyd pp.39-66",
+        "fi pp.80-91",
+        "marion pp.86-87"
+      ],
+      "covers": "Custo-volume-lucro e alavancagem operacional"
+    },
+    {
+      "id": "2.3",
+      "title": "Decidir com informação relevante e formar preço",
+      "kind": "lesson",
+      "module": "2",
+      "milestones": [
+        "custo-relevante",
+        "pedido-especial",
+        "fazer-ou-comprar",
+        "manter-ou-descontinuar",
+        "formacao-de-preco"
+      ],
+      "fluency": true,
+      "sources": [
+        "boyd pp.193-232"
+      ],
+      "covers": "Custo relevante, make or buy, pedido especial, preço"
+    },
+    {
+      "id": "2.4",
+      "title": "Orçamento e controle",
+      "kind": "lesson",
+      "module": "2",
+      "milestones": [
+        "orcamento-mestre",
+        "das-vendas-ao-caixa",
+        "orcado-vs-realizado",
+        "controle-e-incentivos"
+      ],
+      "fluency": true,
+      "sources": [
+        "boyd pp.103-122",
+        "boyd pp.123-132"
+      ],
+      "covers": "Orçamento mestre e orçado × realizado"
+    },
+    {
+      "id": "2.5",
+      "title": "Capital de giro e ciclo de caixa",
+      "kind": "lesson",
+      "module": "2",
+      "milestones": [
+        "prazos-medios",
+        "ciclo-operacional-e-de-caixa",
+        "alavancas-do-giro",
+        "giro-e-crescimento"
+      ],
+      "fluency": true,
+      "sources": [
+        "fi pp.196-201",
+        "fi pp.240-257",
+        "berk pp.919-940",
+        "poli p.65"
+      ],
+      "covers": "PMR, PME, PMP, ciclo de caixa e alavancas"
+    },
+    {
+      "id": "2.6",
+      "title": "Planejamento financeiro de curto prazo",
+      "kind": "lesson",
+      "module": "2",
+      "milestones": [
+        "necessidade-de-caixa",
+        "casamento-de-prazos",
+        "fontes-de-curto-prazo"
+      ],
+      "fluency": true,
+      "sources": [
+        "berk pp.941-961"
+      ],
+      "covers": "Projetar necessidade de caixa e financiá-la"
+    },
+    {
+      "id": "2.7",
+      "title": "ROI e os indicadores para decidir",
+      "kind": "lesson",
+      "module": "2",
+      "milestones": [
+        "roi",
+        "roe-vs-roic",
+        "indicador-certo-para-cada-decisao"
+      ],
+      "fluency": true,
+      "sources": [
+        "fi pp.202-239",
+        "guia-roe-roic pp.1-10"
+      ],
+      "covers": "ROI, ROE × ROIC, qual indicador usar"
+    },
+    {
+      "id": "3.1",
+      "title": "O valor do dinheiro no tempo: juros simples e compostos",
+      "kind": "lesson",
+      "module": "3",
+      "milestones": [
+        "linha-do-tempo",
+        "regras-de-viagem-no-tempo",
+        "juros-simples",
+        "juros-compostos"
+      ],
+      "fluency": true,
+      "sources": [
+        "matfin pp.1-3",
+        "aula01",
+        "aula02",
+        "aula03",
+        "poli pp.35-41",
+        "berk pp.129-136"
+      ],
+      "covers": "Linha do tempo e capitalização"
+    },
+    {
+      "id": "3.2",
+      "title": "Taxas: equivalentes, nominal × efetiva, real × nominal, CDI e 252 dias úteis",
+      "kind": "lesson",
+      "module": "3",
+      "milestones": [
+        "taxas-proporcionais-e-equivalentes",
+        "nominal-vs-efetiva",
+        "real-vs-nominal",
+        "convencoes-brasileiras"
+      ],
+      "fluency": true,
+      "sources": [
+        "matfin p.4",
+        "poli pp.42-44",
+        "berk pp.174-193"
+      ],
+      "covers": "Equivalência, Fisher, over/252, CDI"
+    },
+    {
+      "id": "3.3",
+      "title": "Séries uniformes e perpetuidades",
+      "kind": "lesson",
+      "module": "3",
+      "milestones": [
+        "valor-de-um-fluxo",
+        "anuidades",
+        "perpetuidades",
+        "gordon"
+      ],
+      "fluency": true,
+      "sources": [
+        "matfin pp.5-7",
+        "poli p.45",
+        "berk pp.137-158"
+      ],
+      "covers": "Anuidades e perpetuidade com crescimento"
+    },
+    {
+      "id": "3.4",
+      "title": "VPL, TIR e payback",
+      "kind": "lesson",
+      "module": "3",
+      "milestones": [
+        "taxa-de-desconto-e-tma",
+        "vpl",
+        "tir",
+        "payback"
+      ],
+      "fluency": true,
+      "sources": [
+        "matfin pp.8-10",
+        "aula05",
+        "aula06",
+        "poli pp.47-48",
+        "berk pp.159-162"
+      ],
+      "covers": "VPL, TIR e payback"
+    },
+    {
+      "id": "3.5",
+      "title": "Sistemas de amortização: SAC × Price",
+      "kind": "lesson",
+      "module": "3",
+      "milestones": [
+        "tabela-sac",
+        "tabela-price",
+        "sac-vs-price",
+        "custo-efetivo"
+      ],
+      "fluency": true,
+      "sources": [
+        "aula07",
+        "poli p.46",
+        "berk pp.156-158",
+        "berk pp.179-180"
+      ],
+      "covers": "Tabelas SAC e Price, custo efetivo"
+    },
+    {
+      "id": "3.6",
+      "title": "Duration e sensibilidade a juros",
+      "kind": "lesson",
+      "module": "3",
+      "milestones": [
+        "sensibilidade-a-juros",
+        "duration-de-macaulay",
+        "duration-modificada",
+        "marcacao-a-mercado"
+      ],
+      "fluency": true,
+      "sources": [
+        "matfin pp.11-14"
+      ],
+      "covers": "Duration e marcação a mercado (introdução)"
+    },
+    {
+      "id": "P5",
+      "title": "Prática — Lista de matemática financeira da ITA",
+      "kind": "practice",
+      "module": "3",
+      "milestones": [
+        "bloco-i",
+        "bloco-ii",
+        "bloco-iii"
+      ],
+      "fluency": true,
+      "sources": [
+        "matfin-lista pp.1-6",
+        "matfin-gabarito",
+        "poli p.49"
+      ],
+      "covers": "Questões da lista não usadas nas aulas"
+    },
+    {
+      "id": "4.1",
+      "title": "Decisões de investimento e a lei do preço único",
+      "kind": "lesson",
+      "module": "4",
+      "milestones": [
+        "lei-do-preco-unico",
+        "regra-do-vpl",
+        "quando-a-tir-engana",
+        "projetos-excludentes-e-restricoes"
+      ],
+      "fluency": true,
+      "sources": [
+        "berk pp.92-111",
+        "berk pp.239-257"
+      ],
+      "covers": "Arbitragem, regra do VPL, armadilhas da TIR"
+    },
+    {
+      "id": "4.2",
+      "title": "Orçamento de capital: do lucro projetado ao fluxo de caixa livre",
+      "kind": "lesson",
+      "module": "4",
+      "milestones": [
+        "lucro-incremental",
+        "fluxo-de-caixa-livre",
+        "capital-de-giro-do-projeto",
+        "sensibilidade-e-cenarios"
+      ],
+      "fluency": true,
+      "sources": [
+        "berk pp.266-292"
+      ],
+      "covers": "FCF de um projeto e sensibilidade"
+    },
+    {
+      "id": "4.3",
+      "title": "Quanto vale uma ação",
+      "kind": "lesson",
+      "module": "4",
+      "milestones": [
+        "modelo-de-dividendos",
+        "payout-total",
+        "fcf-da-firma",
+        "comparaveis"
+      ],
+      "fluency": true,
+      "sources": [
+        "berk pp.304-333"
+      ],
+      "covers": "DDM, payout total, FCF, comparáveis"
+    },
+    {
+      "id": "4.4",
+      "title": "Risco e custo de capital",
+      "kind": "lesson",
+      "module": "4",
+      "milestones": [
+        "premio-de-risco",
+        "beta",
+        "capm-como-ferramenta",
+        "custo-da-divida-e-do-projeto"
+      ],
+      "fluency": true,
+      "sources": [
+        "berk pp.433-458",
+        "dam-cost-of-equity",
+        "dam-cost-of-capital"
+      ],
+      "covers": "CAPM aplicado ao custo de capital"
+    },
+    {
+      "id": "4.5",
+      "title": "Estrutura de capital num mercado perfeito (MM)",
+      "kind": "lesson",
+      "module": "4",
+      "milestones": [
+        "equity-vs-divida",
+        "mm-i",
+        "mm-ii",
+        "falacias-da-alavancagem"
+      ],
+      "fluency": true,
+      "sources": [
+        "berk pp.511-533"
+      ],
+      "covers": "MM I e II"
+    },
+    {
+      "id": "4.6",
+      "title": "Dívida, impostos e o custo da dificuldade financeira",
+      "kind": "lesson",
+      "module": "4",
+      "milestones": [
+        "beneficio-fiscal-dos-juros",
+        "valor-do-escudo-fiscal",
+        "custos-de-dificuldade-financeira",
+        "trade-off"
+      ],
+      "fluency": true,
+      "sources": [
+        "berk pp.541-565",
+        "berk pp.573-586",
+        "berk pp.605-606"
+      ],
+      "covers": "Escudo fiscal e trade-off"
+    },
+    {
+      "id": "4.7",
+      "title": "Política de dividendos e recompra",
+      "kind": "lesson",
+      "module": "4",
+      "milestones": [
+        "dividendos-vs-recompra",
+        "impostos-e-jcp",
+        "reter-ou-distribuir",
+        "sinalizacao"
+      ],
+      "fluency": true,
+      "sources": [
+        "berk pp.617-650",
+        "guia-payout pp.1-8",
+        "ita-jcp pp.18-21"
+      ],
+      "covers": "Payout, JCP e sinalização"
+    },
+    {
+      "id": "4.8",
+      "title": "Avaliação com alavancagem: WACC, APV e FTE",
+      "kind": "lesson",
+      "module": "4",
+      "milestones": [
+        "wacc",
+        "apv",
+        "fte",
+        "quando-usar-cada-um"
+      ],
+      "fluency": true,
+      "sources": [
+        "berk pp.659-691"
+      ],
+      "covers": "Os três métodos"
+    },
+    {
+      "id": "4.9",
+      "title": "Modelagem financeira: um caso completo",
+      "kind": "lesson",
+      "module": "4",
+      "milestones": [
+        "plano-de-negocios",
+        "modelo-financeiro",
+        "custo-de-capital-do-caso",
+        "valor-e-sensibilidade"
+      ],
+      "fluency": true,
+      "sources": [
+        "berk pp.707-733"
+      ],
+      "covers": "Do plano de negócios ao valor"
+    },
+    {
+      "id": "5.1",
+      "title": "Como se cria valor: ROIC, crescimento e caixa",
+      "kind": "lesson",
+      "module": "5",
+      "milestones": [
+        "value-drivers",
+        "roic-vs-custo-de-capital",
+        "crescimento-cria-ou-destroi",
+        "evidencias"
+      ],
+      "fluency": true,
+      "sources": [
+        "mck pp.37-74",
+        "mck pp.147-194",
+        "guia-roe-roic"
+      ],
+      "covers": "A fórmula dos value drivers"
+    },
+    {
+      "id": "5.2",
+      "title": "Modelos de valuation: DCF da firma, lucro econômico e APV",
+      "kind": "lesson",
+      "module": "5",
+      "milestones": [
+        "dcf-da-firma",
+        "lucro-economico",
+        "apv-e-fluxo-ao-acionista"
+      ],
+      "fluency": true,
+      "sources": [
+        "mck pp.197-224"
+      ],
+      "covers": "Enterprise DCF, lucro econômico, APV"
+    },
+    {
+      "id": "5.3",
+      "title": "Reorganizando os demonstrativos: NOPAT e capital investido",
+      "kind": "lesson",
+      "module": "5",
+      "milestones": [
+        "operacional-vs-nao-operacional",
+        "nopat",
+        "capital-investido",
+        "fcf"
+      ],
+      "fluency": true,
+      "sources": [
+        "mck pp.225-258"
+      ],
+      "covers": "NOPAT, capital investido, FCF"
+    },
+    {
+      "id": "5.4",
+      "title": "Analisando o desempenho",
+      "kind": "lesson",
+      "module": "5",
+      "milestones": [
+        "arvore-do-roic",
+        "analise-de-crescimento",
+        "saude-financeira"
+      ],
+      "fluency": true,
+      "sources": [
+        "mck pp.259-278"
+      ],
+      "covers": "Árvore do ROIC, crescimento, crédito"
+    },
+    {
+      "id": "5.5",
+      "title": "Projetando o desempenho",
+      "kind": "lesson",
+      "module": "5",
+      "milestones": [
+        "horizonte-e-estrutura",
+        "receita",
+        "custos-e-balanco",
+        "consistencia"
+      ],
+      "fluency": true,
+      "sources": [
+        "mck pp.279-304"
+      ],
+      "covers": "Projeção consistente"
+    },
+    {
+      "id": "5.6",
+      "title": "Valor terminal",
+      "kind": "lesson",
+      "module": "5",
+      "milestones": [
+        "formula-dos-value-drivers",
+        "gordon-vs-value-drivers",
+        "peso-do-valor-terminal",
+        "armadilhas"
+      ],
+      "fluency": true,
+      "sources": [
+        "mck pp.305-324"
+      ],
+      "covers": "Continuing value"
+    },
+    {
+      "id": "5.7",
+      "title": "Custo de capital no Brasil",
+      "kind": "lesson",
+      "module": "5",
+      "milestones": [
+        "componentes-do-wacc",
+        "custo-do-equity-no-brasil",
+        "risco-pais",
+        "real-vs-nominal-ntnb"
+      ],
+      "fluency": true,
+      "sources": [
+        "mck pp.325-354",
+        "mck pp.711-728",
+        "dam-cost-of-capital",
+        "guia-tir-real pp.1-6"
+      ],
+      "covers": "WACC, risco-país, NTN-B"
+    },
+    {
+      "id": "5.8",
+      "title": "Do valor da firma ao valor por ação",
+      "kind": "lesson",
+      "module": "5",
+      "milestones": [
+        "ponte-ev-equity",
+        "divida-e-equivalentes",
+        "valor-por-acao",
+        "analise-de-resultados"
+      ],
+      "fluency": true,
+      "sources": [
+        "mck pp.355-386"
+      ],
+      "covers": "Ponte EV → equity"
+    },
+    {
+      "id": "5.9",
+      "title": "Múltiplos e transações precedentes",
+      "kind": "lesson",
+      "module": "5",
+      "milestones": [
+        "escolha-de-pares",
+        "multiplo-certo",
+        "ev-ebitda-e-pl",
+        "transacoes-precedentes"
+      ],
+      "fluency": true,
+      "sources": [
+        "mck pp.387-410",
+        "dam-relative-valuation",
+        "rosen pp.46-147"
+      ],
+      "covers": "Múltiplos e precedentes"
+    },
+    {
+      "id": "5.10",
+      "title": "Soma das partes",
+      "kind": "lesson",
+      "module": "5",
+      "milestones": [
+        "quando-somar-partes",
+        "valor-por-segmento",
+        "desconto-de-holding"
+      ],
+      "fluency": true,
+      "sources": [
+        "mck pp.411-430",
+        "guia-sotp pp.1-6"
+      ],
+      "covers": "SOTP e desconto de holding"
+    },
+    {
+      "id": "P6",
+      "title": "Projeto I — escolher a empresa e reorganizar os demonstrativos",
+      "kind": "practice",
+      "module": "5",
+      "milestones": [
+        "escolha-da-empresa",
+        "reorganizacao",
+        "roic-historico"
+      ],
+      "fluency": true,
+      "sources": [
+        "mck pp.855-878",
+        "emp-ambev",
+        "emp-vivo",
+        "emp-embraer",
+        "emp-costco"
+      ],
+      "covers": "Planilha: NOPAT, capital investido, ROIC histórico"
+    },
+    {
+      "id": "P7",
+      "title": "Projeto II — projeção e custo de capital",
+      "kind": "practice",
+      "module": "5",
+      "milestones": [
+        "premissas",
+        "fcf-projetado",
+        "wacc-da-empresa"
+      ],
+      "fluency": true,
+      "sources": [
+        "mck pp.855-878",
+        "emp-ambev",
+        "emp-vivo",
+        "emp-embraer",
+        "emp-costco"
+      ],
+      "covers": "Premissas, FCF projetado, WACC"
+    },
+    {
+      "id": "P8",
+      "title": "Projeto III — valor, múltiplos e sensibilidade",
+      "kind": "practice",
+      "module": "5",
+      "milestones": [
+        "valor-por-acao",
+        "conferencia-por-multiplos",
+        "sensibilidade",
+        "tese"
+      ],
+      "fluency": true,
+      "sources": [
+        "mck pp.855-878",
+        "emp-ambev",
+        "emp-vivo",
+        "emp-embraer",
+        "emp-costco"
+      ],
+      "covers": "Valor por ação, múltiplos, sensibilidade e tese"
+    },
+    {
+      "id": "P9",
+      "title": "Entrevista — contabilidade",
+      "kind": "practice",
+      "module": "6",
+      "milestones": [
+        "perguntas-basicas",
+        "perguntas-avancadas",
+        "tres-demonstrativos"
+      ],
+      "fluency": true,
+      "sources": [
+        "redbook pp.12-43",
+        "ib400 pp.76-101"
+      ],
+      "covers": "Perguntas técnicas de contabilidade"
+    },
+    {
+      "id": "P10",
+      "title": "Entrevista — valuation e DCF",
+      "kind": "practice",
+      "module": "6",
+      "milestones": [
+        "conceitos-de-valuation",
+        "dcf",
+        "multiplos"
+      ],
+      "fluency": true,
+      "sources": [
+        "redbook pp.44-71",
+        "ib400 pp.102-130"
+      ],
+      "covers": "Perguntas de valuation"
+    },
+    {
+      "id": "P11",
+      "title": "Entrevista — M&A e LBO",
+      "kind": "practice",
+      "module": "6",
+      "milestones": [
+        "merger-model",
+        "lbo"
+      ],
+      "fluency": true,
+      "sources": [
+        "redbook pp.72-110",
+        "ib400 pp.131-161",
+        "rosen pp.202-249"
+      ],
+      "covers": "Perguntas de M&A e LBO"
+    }
+  ]
+}

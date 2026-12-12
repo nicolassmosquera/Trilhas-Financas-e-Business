@@ -1,0 +1,506 @@
+{
+  "phase": "writing",
+  "updated_at": "2026-12-12T12:00:00Z",
+  "creator_source_dir": "/home/nicolas-mosquera/Trilhas-Financas-e-Business (materiais já copiados em materials/raw/; extrações prontas em ../_extracoes/Trilha-F1-Fundamentos-de-Financas, já copiadas em materials/extracted/)",
+  "decisions": {
+    "structure": "design-from-book (híbrido). Contabilidade segue os slides do Wharton W1–W4 (decks pequenos fundidos, casos como práticas) com Marion para o vocabulário BR; gestão com Financial Intelligence + Boyd + Berk 26-27; matemática financeira com o Treinamento ITA; corporate finance com Berk; valuation com McKinsey, fechando com o projeto; IB opcional. Ordem: Contab → Gestão → MatFin → CF → Valuation → IB. Proposta completa em .builder/work/ementa-proposta.md. Aprovada sem cortes (54 unidades).",
+    "source_roles": {
+      "wharton w1-1..w4-5": "primary (contabilidade)",
+      "marion": "secondary (vocabulário BR da contabilidade)",
+      "ita-3dem, ita-ifrs16*, ita-jcp, br-vs-us-gaap, merrill": "secondary",
+      "fi (Financial Intelligence)": "primary (gestão)",
+      "boyd (Cost Accounting for Dummies, copiado da B1 como 07_APOIO-GESTAO_...)": "secondary (gestão)",
+      "matfin (Treinamento ITA)": "primary (matemática financeira)",
+      "aula01-07, poli": "secondary",
+      "matfin-lista + gabarito xlsx": "exercises",
+      "berk": "primary (corporate finance)",
+      "mck": "primary (valuation)",
+      "dam-* notas, guias ITA, rosen": "secondary",
+      "damodaran-investment-valuation, damodaran-applied-cf": "reference",
+      "casos (relic spotter, plainview, atlas)": "exercises",
+      "redbook, ib400": "exercises (módulo opcional)",
+      "dicionario": "reference",
+      "ps-2025-1": "reference (mais F2)"
+    },
+    "exercises": "aulas com problema novo no espírito da unidade (números verificados); contabilidade = lançar transações de empresa nova e fechar demonstrativos; exercícios prontos (lista ITA Q1-Q15, Poli, problemas do Berk, atividades do Marion) alocados a uma só unidade; planilhas por arquivo ou print, contas à mão por foto.",
+    "practice_units": "P1-P2 Relic Spotter, P3 Plainview, P4 Case Atlas, P5 lista matfin ITA, P6-P8 projeto de valuation (empresa real da B2), P9-P11 IB opcional.",
+    "exercise_allocation": {
+      "matfin-lista Q1": "3.2 fluency",
+      "matfin-lista Q5": "3.3 fluency",
+      "matfin-lista Q7": "3.4 fluency",
+      "matfin-lista Q4": "3.5 fluency",
+      "matfin-lista Q10": "3.6 fluency",
+      "matfin-lista Q14": "4.1 fluency",
+      "matfin-lista Q8": "5.7 fluency",
+      "matfin-lista Q2, Q3, Q6, Q9, Q11, Q12, Q13, Q15": "P5",
+      "poli 5.14 ex.1-9 (pp.49-50)": "P5",
+      "poli 7.5 ex.6 (p.69)": "1.5 fluency",
+      "poli 7.5 ex.8 (p.71)": "2.5 fluency",
+      "poli 8.7 ex.1 (p.84)": "5.2 fluency",
+      "poli 8.7 ex.3 (p.85)": "5.7 segunda tentativa",
+      "poli 8.7 ex.2 (p.85)": "P10",
+      "wharton Relic Spotter 1-3 (w1-4a, w1-4b, w2-2)": "P1",
+      "wharton Relic Spotter 4 (w2-4a, w2-4b)": "P2",
+      "wharton Relic Spotter SCF (w3-x, w3-rs-scf-solucao)": "1.7 fluency",
+      "wharton Plainview (w4-2, w4-3, w4-4)": "P3",
+      "ita-case-atlas + ita-case-atlas-xlsx (todas as abas)": "P4",
+      "ita-ifrs16-xlsx": "1.10",
+      "redbook pp.12-43; ib400 pp.76-101": "P9",
+      "redbook pp.44-71; ib400 pp.102-130": "P10",
+      "redbook pp.72-110; ib400 pp.131-161": "P11",
+      "REGRA berk problemas de fim de capítulo": "cada problema pertence à unidade que cita a seção do capítulo a que ele se refere (ex.: problemas da seção 4.8 → 3.5). O redator usa no máximo um como fluência e informa o número; o builder registra aqui.",
+      "REGRA marion atividades sugeridas / perguntas e respostas": "pertencem à unidade que cita o capítulo.",
+      "mck App H (Costco)": "exemplo resolvido das P6-P8, não é exercício",
+      "emp-ambev, emp-vivo, emp-embraer, emp-costco": "P6-P8 (projeto); nenhuma outra unidade usa estes relatórios como exercício",
+      "poli 6.6 ex.1 (p.61); poli 7.5 ex.1, 2, 5, 9": "P4 (ex.5 = segunda tentativa)",
+      "poli 7.5 ex.3, 4, 7 (pp.67, 70)": "livres (não usados na P4; ex.7 tem erro nos lucros acumulados de 2021)"
+    },
+    "languages": [
+      "pt",
+      "en"
+    ],
+    "authoring_language": "pt",
+    "own_knowledge": "moderate",
+    "extraction": {
+      "probe": "não rodado: extrações feitas pelo criador antes do build (MinerU local + pdftotext), ver ../_extracoes/README.md",
+      "install_offer": "not offered (desnecessário)",
+      "routes": "MinerU: berk, marion, mck, rosen, poli, ps-2025, matfin*, aula0*, guias, dam notas. pdftotext: fi, boyd, wharton, ita-*, merrill, br-vs-us-gaap, 3m-2012, dam-iv, dam-acf, ib400, redbook, dicionario. pptx (ita-3dem-p1) via LibreOffice → build.js text. xlsx (4) via openpyxl, uma página por aba com valor e fórmula. build.js check em tudo; amostra visual de 10 páginas por transcriber: 3 transcritas (marion 6, 95; berk 146), resto ok."
+    },
+    "models": {
+      "orchestrator": "opus (este chat; o único Opus)",
+      "transcriber": "sonnet",
+      "lesson_writer": "sonnet",
+      "reviewer": "sonnet",
+      "animation_writer": "sonnet",
+      "animator": "sonnet",
+      "mechanical": "haiku"
+    },
+    "judge": {
+      "model": "sonnet",
+      "effort": null
+    },
+    "animations": "Depois de tudo revisado (fase 7), decidido pelo criador em 2026-12-12. Candidatas marcadas ◐ na ementa. Manim instalado na máquina do criador (segundo ele); uv e latex presentes.",
+    "audience_and_scope": "Do LEIA-ME: Nicolas quer gerir empresas, as próprias finanças e entender o mercado. F1 = contabilidade → (gestão) → matemática financeira → corporate finance → valuation (termina num projeto: avaliar empresa real em planilha, com relatórios da B2) → IB opcional.",
+    "other": [
+      "Decisões já tomadas no 00_LEIA-ME_Fontes-das-Trilhas.md (pai do repo): F1 ganha módulo de finanças para gestores com Financial Intelligence como principal, apoiado por Marion, Berk (giro e planejamento) e Cost Accounting for Dummies (arquivo na B1: 09_FRAMEWORK_Boyd_Cost-Accounting-for-Dummies.pdf — copiar para F1 se usado).",
+      "Módulo de entrevista de IB (400 IB, Red Book) é prática opcional, não o fechamento da trilha.",
+      "Valuation termina num projeto: avaliar uma empresa real numa planilha com os relatórios da B2; o aluno manda o arquivo ou um print.",
+      "SAC × Price, taxa over e 252 dias úteis, CDI e NTN-B entram conforme a ementa; o tutor completa onde o material for raso.",
+      "Quatro trilhas no total (F1, F2, B1, B2); cada uma é construída num chat próprio aberto na pasta dela. Este chat constrói só a F1.",
+      "2026-12-12: criador aprovou a ementa sem enxugar e pediu que o material deixado de fora da F1 (Berk caps. 6, 10-11, 13, 20-25, 28-31; McKinsey Partes 3-5 fora leases/emergentes; Damodaran grandes) seja incluído na F2 para não perder conteúdo.",
+      "2026-12-12: projeto de valuation (P6-P8) usa empresas copiadas da B2: Ambev, Telefônica Brasil (Vivo), Embraer (20-F FY2025) e Costco (10-K FY2026). O aluno escolhe uma; pode avaliar mais de uma.",
+      "2026-12-12: P1 movida para depois da 1.3 (a parte 3 do Relic Spotter exige competência, como no Wharton, onde w2-2 vem depois de w2-1)."
+    ],
+    "animation_candidates": "1.1, 1.2, 1.4, 1.7, 1.10, 2.2, 2.5, 3.1, 3.3, 3.4, 3.5, 3.6, 4.5, 4.6, 5.1, 5.6 (decisão final na fase 7)"
+  },
+  "syllabus_approved_at": "2026-12-12T12:30:00Z",
+  "vision_pages": {
+    "marion": "6, 95",
+    "berk": "146",
+    "matfin": "13",
+    "matfin-lista": "3",
+    "mck": "292",
+    "poli": "43",
+    "rosen": "216-217",
+    "ita-ifrs16-disc": "15"
+  },
+  "open_questions": [],
+  "survey": {
+    "chapter_maps": {
+      "berk": "1141 pp, bookmarks. PDF pages: Part1 p34 (ch1 p35, ch2 p54, ch3 p92); Part2 p128 (ch4 p129, ch5 p174, ch6 p202); Part3 p238 (ch7 p239, ch8 p266, ch9 p304); Part4 p344 (ch10 p345, ch11 p384, ch12 p433, ch13 p470); Part5 p510 (ch14 p511, ch15 p541, ch16 p572, ch17 p617); Part6 p658 (ch18 p659, ch19 p707); Part7 options p738 (ch20-22 p739-837); Part8 p838 (ch23 p839, ch24 p869, ch25 leasing p892); Part9 p918 (ch26 working capital p919, ch27 short-term planning p941); Part10 p962 (ch28 M&A p963, ch29 p994, ch30 p1018, ch31 p1059); glossary p1079.",
+      "marion": "262 pp, sem bookmarks. PDF = impresso − 5. Sumário pp.6-9. Parte I: ch1 p22, ch2 p31, ch3 p40, ch4 p50, ch5 p60, ch6 (resultado, competência) p78, ch7 (DRE) p92. Parte II: ch8 (DFC, plano de contas) p112, ch9 p127, ch10 (débito/crédito) p139, ch11 (balancete, partidas dobradas) p153, ch12 (contas de resultado) p166, ch13 p181, ch14 p196, ch15 (imobilizado, depreciação) p211, ch16 (ciclo contábil) p233-262.",
+      "berman-knight": "304 pp, bookmarks. Part1 p18 (ch1-4 p20-52); Part2 income statement p58 (ch5-9 p60-99); Part3 balance sheet p104 (ch10-14 p106-135); Part4 cash p140 (ch15-19 p142-168); Part5 ratios p172 (ch20-25 p174-207); Part6 ROI p212 (ch26-27 p214-232); Part7 working capital p240 (ch28-30 p242-255); Part8 p258; sample financials p278.",
+      "mckinsey": "899 pp, bookmarks. Part1 p21: ch1 p23, ch2 p37, ch3 p47, ch4 p75, ch5 p89, ch6 p103, ch7 p119, ch8 ROIC p147, ch9 growth p175; Part2 p195: ch10 frameworks p197, ch11 reorganizing p225, ch12 analyzing p259, ch13 forecasting p279, ch14 continuing value p305, ch15 cost of capital p325, ch16 EV→equity p355, ch17 p377, ch18 multiples p387, ch19 by parts p411; Part3 p431: ch20 taxes p433, ch21 p447, ch22 leases p463 … ch26 inflation p513, ch27 cross-border p527; Part4 p545 (ch31 M&A p605, ch33 capital structure p653); Part5 p709 (ch35 emerging markets p711, ch36 high growth p729, ch37 cyclical p745, ch38 banks p753); App H Costco p855.",
+      "rosenbaum": "512 pp. ch1 comps p46, ch2 precedents p108, ch3 DCF p148, ch4 LBO p202, ch5 LBO analysis p250, ch6 sell-side p308, ch8-9 IPO p408-481.",
+      "damodaran-investment-valuation": "993 pp, bookmarks por capítulo (ch1 p20 … ch34 p944).",
+      "poli-finance": "86 pp. 2 mercado p6; 3 investimentos I p13; 4 investimentos II p23; 5 matemática financeira p35-49 (exercícios p49); 6 demonstrativos p50-61 (exerc. p61); 7 análise p62-72 (exerc. p66-72); 8 valuation p73-86 (exerc. p84).",
+      "matfin-treinamento": "14 pp, ITA 2026: valor do dinheiro, regimes, taxa nominal × real, VP, séries, perpetuidade/Gordon, taxa de desconto, risco, TIR/VPL, duration (pp.11-14).",
+      "matfin-lista": "6 pp, Q1–Q15 em três blocos; gabarito em 21_..._Gabarito-Lista-Matematica-Financeira.xlsx.",
+      "matfin-aulas": "aula01 conceitos, aula02 simples, aula03 composta, (aula04 falta), aula05 VPL, aula06 TIR, aula07 amortização.",
+      "wharton": "slides em 4 semanas: W1-1 financial reporting, W1-2 BS equation, W1-3 debit/credit (+summary), W1-4 Relic Spotter 1-2, W2-1 revenue/expenses, W2-2 RS3, W2-3 adjusting entries, W2-4 RS4, W2-5 closing, W3-1 CF classification, W3-2 SCF, W3-3 SCF+EBITDA, W4-1 ratios, W4-2..4 Plainview, W4-5 3M ratios (+ 3M annual report 2012, RS SCF solution xlsx).",
+      "ps-2025-1": "17 pp: macro/BC, renda fixa, renda variável — mais F2 que F1."
+    }
+  },
+  "lessons": [
+    {
+      "id": "1.1",
+      "title": "Para que servem os relatórios e a equação do balanço",
+      "status": "reviewed",
+      "animations": "none",
+      "notes": "Fluência: Casa Aurora Comércio, com aporte de 70.000 (caixa 97.000, ativo 207.000, lucro 14.000). Revisão 2 → fix → diff check: P1 e 1.4 pass; P2 e 1.1 tinham sobras de vazamento, corrigidas pelo builder (pontuais)."
+    },
+    {
+      "id": "1.2",
+      "title": "Débito e crédito: as partidas dobradas",
+      "status": "reviewed",
+      "animations": "none",
+      "notes": "Fluência: Oficina Bike Verde, 8 transações, balancete de saldos de R$ 253.000. Defeitos anotados no skill: o extract do Marion perdeu os razonetes das pp.139-144; a p.161 tem o subtotal embaralhado; o w1-3-summary p.18 traz o razonete de garantias rotulado 'Wages Payable' por engano. | Fluência trocada: Papelaria Girassol, balancete de 131.000. No diff check, a troca de ativo por ativo foi tirada dos exemplos pelo builder."
+    },
+    {
+      "id": "1.3",
+      "title": "Receitas, despesas e regime de competência",
+      "status": "reviewed",
+      "animations": "none",
+      "notes": "Erros do material corrigidos no skill: em marion p.106 a despesa deveria ser 48.990.400; a tabela de marion p.168 sai embaralhada no extract. O IPI na receita bruta e as 'despesas não operacionais' do Marion ficam marcados como convenção didática. | Revisão 1 → fix; diff check: pass."
+    },
+    {
+      "id": "P1",
+      "title": "Prática — Relic Spotter, partes 1 a 3",
+      "status": "reviewed",
+      "animations": "none",
+      "notes": "Fluência: transações 9 a 14 (w1-4b pp.5-16), resolvidas sem ajuda. As contas dos slides conferem. O marco receitas-e-despesas-do-caso isola a parte 3 (transações 15-20). Ordem 1.2 → 1.3 → P1, decidida pelo builder. | Revisão 2 → fix → diff check: P1 e 1.4 pass; P2 e 1.1 tinham sobras de vazamento, corrigidas pelo builder (pontuais)."
+    },
+    {
+      "id": "1.4",
+      "title": "Lançamentos de ajuste e depreciação",
+      "status": "reviewed",
+      "animations": "none",
+      "notes": "Fluência: Gráfica Nortada, 5 fatos de fim de período; o lucro cai de 50.000 para 19.800 e o balancete ajustado soma 838.200. As pp.217-218 do Marion perderam quadros no extract; a correção está no skill. | Revisão 2 → fix → diff check: P1 e 1.4 pass; P2 e 1.1 tinham sobras de vazamento, corrigidas pelo builder (pontuais)."
+    },
+    {
+      "id": "P2",
+      "title": "Prática — Relic Spotter, parte 4",
+      "status": "reviewed",
+      "animations": "none",
+      "notes": "Fluência: ajustes 25-27, com efeito no lucro de −3.650. O builder calculou à mão o balancete ajustado (573.780) e os demonstrativos (lucro 2.370, ativo 382.500), marcados como fora do material. A prévia dos lucros acumulados (−130) foi aceita: o encerramento formal fica na 1.5. | Revisão 2 → fix → diff check: P1 e 1.4 pass; P2 e 1.1 tinham sobras de vazamento, corrigidas pelo builder (pontuais)."
+    },
+    {
+      "id": "1.5",
+      "title": "Fechamento e as demonstrações financeiras",
+      "status": "reviewed",
+      "animations": "none",
+      "notes": "Fluência: poli p.69, ex.6, com o pedido adaptado (sem DFC). Lucro 66.000, variação do caixa −11.000, balanço de 270.000. Erros do Marion anotados no skill: lucro de 18.845 na p.249 e de 48.475 na p.252, quando o certo é 18.475. | Revisão 3 → fix → diff check: pass."
+    },
+    {
+      "id": "1.6",
+      "title": "A DFC: operação, investimento e financiamento",
+      "status": "reviewed",
+      "animations": "none",
+      "notes": "Fluência: Cafés Monte Claro, 11 movimentos; operacional −17.000, investimento −46.000, financiamento +263.000. Erros do Marion corrigidos no skill (p.123 e p.116). Usa só as linhas 1, 3, 14 e 15 do Relic Spotter em w3-1b. A revisão deve checar a sobreposição com a fluência da 1.7. O w3-1b classifica um empréstimo concedido como operacional e lança um financiamento pelo valor bruto: a 1.7 decide qual tratamento seguir. | Revisão 3 → fix → diff check: pass."
+    },
+    {
+      "id": "1.7",
+      "title": "A DFC pelo método indireto e o EBITDA",
+      "status": "reviewed",
+      "animations": "none",
+      "notes": "Fluência: DFC indireta do Relic Spotter, com enunciado autocontido. O empréstimo ao Park fica como operacional, como na planilha; a hipoteca pode ser apresentada bruta ou como transação não caixa, desde que justificada. Marcos reordenados: os ajustes não caixa vêm antes do capital de giro. | Revisão 3 → fix → diff check: pass."
+    },
+    {
+      "id": "1.8",
+      "title": "Análise por índices",
+      "status": "written",
+      "animations": "none",
+      "notes": "Fluência: Casa Prumo × Obra Certa; ROE de 31,3% contra 17,6%, puxado por giro e alavancagem. Armadilhas anotadas no skill: a DuPont do Morningstar não fecha exatamente; o ROA do Berk é calculado de outro jeito que o do Wharton. | Revisão 4: fix (.builder/work/fix-1.8-p3.md)."
+    },
+    {
+      "id": "P3",
+      "title": "Prática — Caso Plainview",
+      "status": "written",
+      "animations": "none",
+      "notes": "Fluência: bloco de liquidez e alavancagem do w4-4 (7 índices + veredito); segunda tentativa com a empresa inventada Alfa. Achados do material tratados no skill: a DuPont do w4-2 p.12 usa alíquota de 34%; a conclusão do w4-4 p.8 é otimista demais. | Revisão 4: fix (.builder/work/fix-1.8-p3.md)."
+    },
+    {
+      "id": "1.9",
+      "title": "Contabilidade no Brasil: tributos, JCP e BR × US GAAP",
+      "status": "reviewed",
+      "animations": "none",
+      "notes": "Erratas do ita-jcp tratadas no skill. O br-vs-us-gaap é da PwC de 2004 (catálogo corrigido). O builder acrescentou uma nota sobre a Lei 15.270/2025 (retenção sobre dividendos), com aviso para conferir a lei vigente. | Revisão 5: pass (o builder deixou mais claro o enunciado do crédito de PIS/COFINS)."
+    },
+    {
+      "id": "1.10",
+      "title": "Leases, IFRS 16 e EBITDA ajustado",
+      "status": "written",
+      "animations": "none",
+      "notes": "Marco novo ifrs-16-x-us-gaap. Erros do material corrigidos no skill: ita-ifrs16 p.15 põe o principal em CFO; o EBIT da p.18 está errado; os anos do xlsx estão errados; o ROU de ita-ifrs16-disc p.28 e o DCF da p.24 não fecham. | Revisão 5: fix aplicado pelo builder (a ponte do EBITDA parte de 4.710; quadro do US GAAP; o marco ebitda-ajustado só julga as quatro combinações, não calcula). Falta o diff check."
+    },
+    {
+      "id": "P4",
+      "title": "Prática — Case Atlas (integrado)",
+      "status": "written",
+      "animations": "none",
+      "notes": "Fluência: Parte III do Atlas (2026), com gabarito calculado pelo redator (balanço 5.258, caixa 1.307, CFO 848,75). As abas Tech, Retail e Energy são exemplos resolvidos. Erros do material corrigidos no skill: a aba Retail soma a dívida de curto prazo ao giro; o poli 7.5 ex.7 tem os lucros acumulados de 2021 inconsistentes."
+    },
+    {
+      "id": "2.1",
+      "title": "Lucro é estimativa; caixa é realidade",
+      "status": "written",
+      "animations": "none",
+      "notes": "Fluência: Móveis Tramontana S.A. Notas no skill: o critério de receita do FI é o do US GAAP antigo; a previsão de que os EUA adotariam o IFRS está desatualizada."
+    },
+    {
+      "id": "2.2",
+      "title": "Custos: fixo, variável, margem de contribuição e ponto de equilíbrio",
+      "status": "written",
+      "animations": "none",
+      "notes": "Fluência: Doces Pitanga (CV 10,80, fixos 18.000, equilíbrio em 2.500 potes, indiferença entre comissão e salário fixo em 4.000). Erros do Boyd corrigidos no skill (pp.53, 56, 62, 64, 66)."
+    },
+    {
+      "id": "2.3",
+      "title": "Decidir com informação relevante e formar preço",
+      "status": "written",
+      "animations": "none",
+      "notes": "Fluência: Esquadrias Pinheirinho (pedido especial, fazer ou comprar do puxador, preço mínimo). Erros do Boyd corrigidos no skill: Tab. 11-6 p.205 (a diferença é 80.000); Tab. 11-1; Tab. 11-8 (o valor é por hora)."
+    },
+    {
+      "id": "2.4",
+      "title": "Orçamento e controle",
+      "status": "written",
+      "animations": "none",
+      "notes": "Fluência: Ferragens Quaresmeira (caixa do trimestre com recebimento 60/40, falta de 20.000 em fevereiro, variação estático/flexível de março). Fonte acrescentada: boyd pp.123-132. Defasagens marcadas *(fora do material)*."
+    },
+    {
+      "id": "2.5",
+      "title": "Capital de giro e ciclo de caixa",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "2.6",
+      "title": "Planejamento financeiro de curto prazo",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "2.7",
+      "title": "ROI e os indicadores para decidir",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "3.1",
+      "title": "O valor do dinheiro no tempo: juros simples e compostos",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "3.2",
+      "title": "Taxas: equivalentes, nominal × efetiva, real × nominal, CDI e 252 dias úteis",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "3.3",
+      "title": "Séries uniformes e perpetuidades",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "3.4",
+      "title": "VPL, TIR e payback",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "3.5",
+      "title": "Sistemas de amortização: SAC × Price",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "3.6",
+      "title": "Duration e sensibilidade a juros",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "P5",
+      "title": "Prática — Lista de matemática financeira da ITA",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "4.1",
+      "title": "Decisões de investimento e a lei do preço único",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "4.2",
+      "title": "Orçamento de capital: do lucro projetado ao fluxo de caixa livre",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "4.3",
+      "title": "Quanto vale uma ação",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "4.4",
+      "title": "Risco e custo de capital",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "4.5",
+      "title": "Estrutura de capital num mercado perfeito (MM)",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "4.6",
+      "title": "Dívida, impostos e o custo da dificuldade financeira",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "4.7",
+      "title": "Política de dividendos e recompra",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "4.8",
+      "title": "Avaliação com alavancagem: WACC, APV e FTE",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "4.9",
+      "title": "Modelagem financeira: um caso completo",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "5.1",
+      "title": "Como se cria valor: ROIC, crescimento e caixa",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "5.2",
+      "title": "Modelos de valuation: DCF da firma, lucro econômico e APV",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "5.3",
+      "title": "Reorganizando os demonstrativos: NOPAT e capital investido",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "5.4",
+      "title": "Analisando o desempenho",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "5.5",
+      "title": "Projetando o desempenho",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "5.6",
+      "title": "Valor terminal",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "5.7",
+      "title": "Custo de capital no Brasil",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "5.8",
+      "title": "Do valor da firma ao valor por ação",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "5.9",
+      "title": "Múltiplos e transações precedentes",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "5.10",
+      "title": "Soma das partes",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "P6",
+      "title": "Projeto I — escolher a empresa e reorganizar os demonstrativos",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "P7",
+      "title": "Projeto II — projeção e custo de capital",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "P8",
+      "title": "Projeto III — valor, múltiplos e sensibilidade",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "P9",
+      "title": "Entrevista — contabilidade",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "P10",
+      "title": "Entrevista — valuation e DCF",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "P11",
+      "title": "Entrevista — M&A e LBO",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    }
+  ],
+  "known_issues": [
+    "Aula 04 de matemática financeira básica não existe no Drive.",
+    "marion p.6: o MinerU alucinou um parágrafo ('Theorem 1.2…') no lugar do sumário; o sumário real está legível nas pp.6-9.",
+    "MinerU perde conteúdo de figuras e às vezes inventa texto em páginas de layout pesado (3 de 10 páginas da amostra). Redatores devem abrir o PDF quando a página parecer incompleta e transcrever de volta.",
+    "ita-jcp: a parte de reforma tributária (pp.22-27) é anterior à EC 132/LC 214.",
+    "Slugs dos extracts renomeados para curtos (berk, fi, mck, w1-1a…) em 2026-12-12; a cópia em ../_extracoes mantém os nomes antigos.",
+    "marion p.24: o MinerU inseriu um parágrafo espúrio ('Theorem 1.2…'), como na p.6; o resto da página está íntegro. Transcrever no próximo lote do transcriber.",
+    "marion pp.235 e 240: extract ilegível (balancetes). Transcrever num lote do transcriber."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$comment": "Identity and policies of the course. Filled by the builder during the creation chat; read by the hooks, the CLI, the tutor and the judge. mode: build (CLAUDE.md is the builder) or classroom (CLAUDE.md is the tutor); only `course.js finalize` and `course.js mode` change it. languages: the languages the learner may choose to be taught in. authoring_language: the language the lesson skills are written in. own_knowledge: how far the tutor may go beyond the materials (see the tutor skill). exercises: the exercise policy agreed in the creation chat, in prose. evaluator: the fluency judge, a separate `claude -p` run.",
+  "mode": "build",
+  "title": "Trilha F1 — Fundamentos de Finanças",
+  "subject": "Contabilidade, finanças para gestores, matemática financeira, corporate finance e valuation",
+  "description": "Um curso completo de fundamentos de finanças, do lançamento contábil ao valuation de uma empresa real. Começa pela contabilidade (slides do curso de contabilidade financeira do Wharton, com o Marion para o padrão brasileiro e os casos Relic Spotter, Plainview e Atlas), passa por finanças para gestores (Financial Intelligence e custos), matemática financeira (treinamento da ITA Finance), corporate finance (Berk & DeMarzo) e valuation (McKinsey), e termina num projeto: avaliar uma empresa real numa planilha. Um módulo final, opcional, treina perguntas de entrevista de investment banking. Serve a quem quer gerir empresas, as próprias finanças e entender o mercado; mercados, investimentos e finanças pessoais ficam na Trilha F2.",
+  "audience": "Estudante de engenharia (ITA) que quer gerir empresas e as próprias finanças, entender o mercado financeiro e se preparar para processos de finanças (ITA Finance, investment banking). Sem formação prévia em contabilidade ou finanças.",
+  "prerequisites": [
+    "Álgebra do ensino médio: porcentagem, potências, progressões geométricas",
+    "Planilha eletrônica (Excel ou Google Sheets) no nível básico: fórmulas e referências",
+    "Inglês de leitura (a maior parte dos livros e slides está em inglês)"
+  ],
+  "languages": [
+    "pt",
+    "en"
+  ],
+  "authoring_language": "pt",
+  "own_knowledge": "moderate",
+  "exercises": "Cada aula termina com uma tarefa de transferência feita pelo aluno sozinho: um caso novo no espírito da unidade (na contabilidade, lançar as transações de uma empresa nova e fechar os demonstrativos; nas unidades quantitativas, um problema com números novos, que o tutor resolve antes para conferir), ou um exercício pronto quando a unidade tem um alocado (lista de matemática financeira da ITA, exercícios do Poli, problemas de fim de capítulo do Berk, atividades do Marion). Cada exercício pronto pertence a uma só unidade. As práticas resolvem os casos (Relic Spotter, Plainview, Atlas), a lista da ITA, o projeto de valuation em três partes e perguntas de entrevista de IB; a fluência delas é um item do conjunto resolvido sem ajuda. Contas à mão vão por foto; planilhas, pelo arquivo ou por um print. O tutor completa e sinaliza o que não está no material, sobretudo as convenções brasileiras (CDI, taxa over, 252 dias úteis, NTN-B, JCP, SAC × Price).",
+  "evaluator": {
+    "model": "sonnet",
+    "effort": null,
+    "timeout_seconds": 300
+  },
+  "harness_version": "0.1.0"
+}

@@ -1,0 +1,46 @@
+{
+  "$comment": "Course harness. Hooks are Node scripts so they run on Windows, macOS and Linux. session-start injects the course state (classroom) or the build progress (build); prompt is a safety net for clients that reopen a chat without SessionStart; guard keeps a lesson chat from rewriting the course (classroom mode only — in build mode it allows everything). None of them ever blocks a lesson by failing: a broken hook stays silent. autoMemoryEnabled is off because the tutor's only memory of the learner is course/learner.md, which the learner can read. The allow list covers what a lesson needs without prompts: the course CLI, reading the course and materials, and writing the learner's notes.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          { "type": "command", "command": "node .claude/hooks/session-start.js", "timeout": 15 }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          { "type": "command", "command": "node .claude/hooks/prompt.js", "timeout": 10 }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit|NotebookEdit|Bash|PowerShell",
+        "hooks": [
+          { "type": "command", "command": "node .claude/hooks/guard.js", "timeout": 5 }
+        ]
+      }
+    ]
+  },
+  "autoMemoryEnabled": false,
+  "permissions": {
+    "allow": [
+      "Bash(node .claude/scripts/course.js:*)",
+      "PowerShell(node .claude/scripts/course.js *)",
+      "Bash(node .builder/scripts/build.js:*)",
+      "PowerShell(node .builder/scripts/build.js *)",
+      "Read(./course/**)",
+      "Read(./materials/**)",
+      "Read(./notes/**)",
+      "Edit(./notes/**)",
+      "Edit(./course/tmp/**)",
+      "mcp__Claude_Browser__preview_start",
+      "mcp__Claude_Browser__preview_list",
+      "mcp__Claude_Browser__tabs_context",
+      "mcp__Claude_Browser__navigate",
+      "mcp__Claude_Browser__javascript_tool"
+    ]
+  }
+}

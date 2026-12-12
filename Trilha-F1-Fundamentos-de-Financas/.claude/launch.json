@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "course-media",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [".claude/scripts/serve-media.js", "8765"],
+      "port": 8765
+    }
+  ]
+}

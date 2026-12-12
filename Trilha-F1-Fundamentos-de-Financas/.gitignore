@@ -1,0 +1,27 @@
+# The learner's data stays on the learner's machine.
+course/state.json
+course/state.json.*
+course/learner.md
+course/learner.md.*
+course/tmp/
+notes/*
+!notes/.gitkeep
+
+# Builder scratch (rendered pages, intermediate extraction output).
+.builder/work/
+
+# Tooling.
+node_modules/
+__pycache__/
+.venv/
+*.tmp
+.DS_Store
+
+# The source files (copyrighted books, slides, exams) are not committed.
+# The extracts still are; if they should be private too, uncomment:
+materials/raw/*
+!materials/raw/.gitkeep
+# materials/extracted/
+
+# Render lock (parallel renders of one lesson).
+media/*/.visuals.lock

@@ -1,0 +1,19 @@
+{
+  "$comment": "Identity and policies of the course. Filled by the builder during the creation chat; read by the hooks, the CLI, the tutor and the judge. mode: build (CLAUDE.md is the builder) or classroom (CLAUDE.md is the tutor); only `course.js finalize` and `course.js mode` change it. languages: the languages the learner may choose to be taught in. authoring_language: the language the lesson skills are written in. own_knowledge: how far the tutor may go beyond the materials (see the tutor skill). exercises: the exercise policy agreed in the creation chat, in prose. evaluator: the fluency judge, a separate `claude -p` run.",
+  "mode": "build",
+  "title": null,
+  "subject": null,
+  "description": null,
+  "audience": null,
+  "prerequisites": [],
+  "languages": ["pt", "en"],
+  "authoring_language": null,
+  "own_knowledge": "moderate",
+  "exercises": null,
+  "evaluator": {
+    "model": "opus",
+    "effort": null,
+    "timeout_seconds": 300
+  },
+  "harness_version": "0.1.0"
+}
