@@ -62,7 +62,9 @@
       "berk cap.9 problemas 4, 12, 17, 25, 30 (aula) e 15, 20, 28 (segunda tentativa)": "4.3",
       "berk cap.12 problemas 1, 3, 10, 14, 17a, 21 (aula) e 22 (segunda tentativa)": "4.4",
       "berk cap.14 problemas 3, 5, 15, 22 (aula) e 20 a-d (segunda tentativa)": "4.5",
-      "berk cap.15 problemas 3, 11, 22 e cap.16 problemas 10, 14, 15 (aula); cap.15 problema 19 e cap.16 problema 13 (segunda tentativa)": "4.6"
+      "berk cap.15 problemas 3, 11, 22 e cap.16 problemas 10, 14, 15 (aula); cap.15 problema 19 e cap.16 problema 13 (segunda tentativa)": "4.6",
+      "berk cap.17 problemas 2, 5, 6, 11, 19, 24, 29 (aula) e 30 (segunda tentativa)": "4.7",
+      "berk cap.18 problemas 7, 8, 16, 20a (aula) e 5, 9, 10 (segunda tentativa)": "4.8"
     },
     "languages": [
       "pt",
@@ -351,37 +353,37 @@
     {
       "id": "4.4",
       "title": "Risco e custo de capital",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: Engenharia Pitangueira (β_U médio de 0,85, β_E de 1,20, r_E de 13,0%, r_D de 6,68%, WACC ≈ 10,2%). Segunda tentativa: berk cap.12 problema 22. As fontes dam-* são notas do UBS (catálogo corrigido). Aqui o realavancamento é só a eq. 12.9; a versão com imposto e as políticas de dívida ficam para a 4.8."
+      "notes": "Fluência: Engenharia Pitangueira (β_U médio de 0,85, β_E de 1,20, r_E de 13,0%, r_D de 6,68%, WACC ≈ 10,2%). Segunda tentativa: berk cap.12 problema 22. As fontes dam-* são notas do UBS (catálogo corrigido). Aqui o realavancamento é só a eq. 12.9; a versão com imposto e as políticas de dívida ficam para a 4.8. | Revisão 13: pass."
     },
     {
       "id": "4.5",
       "title": "Estrutura de capital num mercado perfeito (MM)",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: Metalúrgica Capivari (3 cenários; LPA, ROE e retorno; MM I e II; WACC; a fala falsa do diretor sobre 8,5%). Segunda tentativa: berk cap.14 problema 20 (a-d). A Fig. 14.1(b) (p.523) está embaralhada no extract; o skill a corrige pelas contas do texto. O enunciado do problema 7 está desfigurado e não é usado."
+      "notes": "Fluência: Metalúrgica Capivari (3 cenários; LPA, ROE e retorno; MM I e II; WACC; a fala falsa do diretor sobre 8,5%). Segunda tentativa: berk cap.14 problema 20 (a-d). A Fig. 14.1(b) (p.523) está embaralhada no extract; o skill a corrige pelas contas do texto. O enunciado do problema 7 está desfigurado e não é usado. | Revisão 13: fix (.builder/work/fix-4.5.md): a fluência espelhava o 14.1 e o LVI. | Fluência reescrita (Vidraçaria Taquaruçu) → diff check: só a linha do Goal, corrigida pelo builder."
     },
     {
       "id": "4.6",
       "title": "Dívida, impostos e o custo da dificuldade financeira",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: Siderúrgica Angelim (R$ 300 mi de dívida permanente a 34%, recompra, trade-off entre dois níveis). Segunda tentativa: berk cap.15 problema 19 e cap.16 problema 13. Marco novo: recapitalizacao. Midco e Greenleaf do Berk só como leitura (mesma estrutura da fluência)."
+      "notes": "Fluência: Siderúrgica Angelim (R$ 300 mi de dívida permanente a 34%, recompra, trade-off entre dois níveis). Segunda tentativa: berk cap.15 problema 19 e cap.16 problema 13. Marco novo: recapitalizacao. Midco e Greenleaf do Berk só como leitura (mesma estrutura da fluência). | Revisão 14: fix (.builder/work/fix-4.6-4.7.md, aplicado pelo builder). → diff check: pass (a 4.6 teve uma referência ajustada pelo builder)."
     },
     {
       "id": "4.7",
       "title": "Política de dividendos e recompra",
-      "status": "planned",
+      "status": "reviewed",
       "animations": "none",
-      "notes": ""
+      "notes": "Fluência: Fiação Jatobá (dividendo × JCP mais dividendo × recompra). Segunda tentativa: berk cap.17 problema 30 (AMC). Marco novo: payout-na-pratica. Dividendo mínimo: 25% ou o que diz o estatuto, e 50% quando o estatuto é omisso. | Revisão 14: fix (.builder/work/fix-4.6-4.7.md, aplicado pelo builder). → diff check: pass."
     },
     {
       "id": "4.8",
       "title": "Avaliação com alavancagem: WACC, APV e FTE",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": " Nota para o redator: ensinar o realavancamento do beta com imposto e as políticas de alavancagem (D/E constante × dívida fixa), retomando a eq. 12.9 da 4.4."
+      "notes": " Nota para o redator: ensinar o realavancamento do beta com imposto e as políticas de alavancagem (D/E constante × dívida fixa), retomando a eq. 12.9 da 4.4. | Escrita. Fluência: Laticínios Aroeira (3 anos, FCF 30/45/60, D/E 0,5). Segunda tentativa: berk cap.18 problemas 5, 9 e 10 (Alcatel-Lucent). Marco novo: custo-de-capital-do-projeto. O Ex. 18.2 do Berk cita a si mesmo onde deveria citar o 18.1."
     },
     {
       "id": "4.9",

@@ -708,7 +708,8 @@
         "dividendos-vs-recompra",
         "impostos-e-jcp",
         "reter-ou-distribuir",
-        "sinalizacao"
+        "sinalizacao",
+        "payout-na-pratica"
       ],
       "fluency": true,
       "sources": [
@@ -727,6 +728,7 @@
         "wacc",
         "apv",
         "fte",
+        "custo-de-capital-do-projeto",
         "quando-usar-cada-um"
       ],
       "fluency": true,
