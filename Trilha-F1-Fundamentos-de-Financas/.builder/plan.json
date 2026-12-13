@@ -410,37 +410,37 @@
     {
       "id": "5.3",
       "title": "Reorganizando os demonstrativos: NOPAT e capital investido",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Escrita. Fluência: Equipamentos Jequitibá (capital investido 610/690, NOPAT 165, FCF 85). Segunda tentativa: Papéis Tamboril. Marcos reordenados (capital investido antes do NOPAT)."
+      "notes": "Escrita. Fluência: Equipamentos Jequitibá (capital investido 610/690, NOPAT 165, FCF 85). Segunda tentativa: Papéis Tamboril. Marcos reordenados (capital investido antes do NOPAT). | Revisada (fix-5.3-5.4.md), diff check passou; ajustes finais do orquestrador."
     },
     {
       "id": "5.4",
       "title": "Analisando o desempenho",
-      "status": "planned",
+      "status": "reviewed",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita. Fluência: Usinagem Umbuzeiro (renomeada pelo orquestrador; Sucupira já usado na 4.9), dois anos, ROIC com/sem ágio, crescimento orgânico, cobertura e dívida/EBITDA. Segunda tentativa: Conservas Piracema. Índice de reinvestimento definido fora do material; texto recomenda capital médio mas Exh. 12.3 usa capital inicial. | Revisada (fix-5.3-5.4.md), diff check passou; ajustes finais do orquestrador."
     },
     {
       "id": "5.5",
       "title": "Projetando o desempenho",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita. Fluência: Sorveterias Guabiroba. Segunda tentativa: Cedrilho Monitoramento. Erratas: Exh. 13.11 rotula fornecedores como days' sales mas calcula em dias de CMV; p.300 diz zerar a dívida de curto prazo, mas zera-se a dívida nova."
     },
     {
       "id": "5.6",
       "title": "Valor terminal",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita. Fluência: Sementes Gralha-Azul (Gordon sobre FCF do ano 5 subestima). Segunda tentativa: Fertilizantes Tucano (superestima). Erratas: p.313 diz ROIC 14% mas Exh. 14.3/14.5 usam RONIC 12%; CV5 do Exh. 14.4 = 1.246,7 (livro 1.246,9)."
     },
     {
       "id": "5.7",
       "title": "Custo de capital no Brasil",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita. Fluência: matfin-lista Q8 [p.3] + itens (d) nominal à taxa real (VPL ≈ 592,2) e (e) NTN-B; gabarito VPL 346,42, Fisher 8,571%. Segunda tentativa: Poli 8.7 ex.3, WACC ≈ 4,96% (conferido pelo orquestrador). Exemplo de aula: Concessões Caviúna e Exh. 35.3 do mck. Ensina as duas escolas do risco-país (McKinsey contra prêmio na taxa; mercado brasileiro soma)."
     },
     {
       "id": "5.8",
