@@ -1,6 +1,6 @@
 {
   "phase": "writing",
-  "updated_at": "2026-12-13T21:24:55.599Z",
+  "updated_at": "2026-12-13T21:25:47.362Z",
   "creator_source_dir": "/home/nicolas-mosquera/Trilhas-Financas-e-Business/_extracoes/Trilha-B1-Como-Funcionam-os-Negocios (extrações); PDFs já em materials/raw/",
   "decisions": {
     "structure": "design-from-book (híbrido): ementa desenhada pela estrutura dos materiais e aprovada como está em 2026-12-13 (.builder/work/ementa-proposta.md). Ordem: receber e pagar → documento fiscal e giro → pessoas, forma jurídica e quebra → comex e operações → impostos → lentes → empreender (opcional). Sempre Brasil × EUA.",
@@ -302,9 +302,9 @@
     {
       "id": "6.3",
       "title": "Vantagem competitiva e barreiras de entrada",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita (5 marcos). Fluência: software para clínicas de fisioterapia, participação e ROIC 2017-2024, WACC 12%. Tabelas vazias no extrato: greenwald p.49 (3.1), p.66 (4.2), p.68 (4.4). Errata: greenwald p.67 Tab.4.3 Gateway \".6%\" = 6,6% (inferido pela média, imagem não conferida); patente 17 anos (hoje 20); besanko p.67 \"375 milhões de dólares\" = latas; dados início dos anos 2000. moat pp.40-55 cobre value stick e ROIC margem×giro, não ROIC−WACC no tempo (usado greenwald pp.55-57)."
     },
     {
       "id": "6.4",

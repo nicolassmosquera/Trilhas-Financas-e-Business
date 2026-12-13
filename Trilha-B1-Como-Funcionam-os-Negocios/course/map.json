@@ -641,7 +641,13 @@
       "title": "Vantagem competitiva e barreiras de entrada",
       "kind": "lesson",
       "module": "6",
-      "milestones": [],
+      "milestones": [
+        "entrada-livre",
+        "vantagens-de-oferta",
+        "cativeiro-do-cliente",
+        "escala-com-cativeiro",
+        "medir-a-vantagem"
+      ],
       "fluency": true,
       "sources": [
         "greenwald pp.29-74",
