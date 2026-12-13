@@ -1,6 +1,6 @@
 {
   "phase": "writing",
-  "updated_at": "2026-12-13T21:24:16.192Z",
+  "updated_at": "2026-12-13T21:24:55.599Z",
   "creator_source_dir": "/home/nicolas-mosquera/Trilhas-Financas-e-Business/_extracoes/Trilha-B1-Como-Funcionam-os-Negocios (extrações); PDFs já em materials/raw/",
   "decisions": {
     "structure": "design-from-book (híbrido): ementa desenhada pela estrutura dos materiais e aprovada como está em 2026-12-13 (.builder/work/ementa-proposta.md). Ordem: receber e pagar → documento fiscal e giro → pessoas, forma jurídica e quebra → comex e operações → impostos → lentes → empreender (opcional). Sempre Brasil × EUA.",
@@ -309,9 +309,9 @@
     {
       "id": "6.4",
       "title": "Os 7 Powers e o fosso",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita (5 marcos). Fluência: diagnóstico dos 7 powers e estágio da Airbnb (Spotify/Magazine Luiza na 2ª tentativa). Avisos: dados do helmer ~2016; helmer p.67 quase sem texto; moat pp.58-61 (teoria dos jogos) ficam para 6.5. O erro \"Morningstar\" veio do prompt do builder, não do catálogo; linha do skill corrigida pelo builder."
     },
     {
       "id": "6.5",

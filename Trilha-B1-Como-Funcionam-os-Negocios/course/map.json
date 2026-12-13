@@ -655,7 +655,13 @@
       "title": "Os 7 Powers e o fosso",
       "kind": "lesson",
       "module": "6",
-      "milestones": [],
+      "milestones": [
+        "poder-e-barreira",
+        "escala-rede-troca",
+        "contraposicionamento",
+        "marca-recurso-processo",
+        "progressao"
+      ],
       "fluency": true,
       "sources": [
         "helmer pp.28-180 (partes)",
