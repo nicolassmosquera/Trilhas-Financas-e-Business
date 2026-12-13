@@ -1,6 +1,6 @@
 {
   "phase": "writing",
-  "updated_at": "2026-12-13T21:29:03.547Z",
+  "updated_at": "2026-12-13T21:31:27.217Z",
   "creator_source_dir": "/home/nicolas-mosquera/Trilhas-Financas-e-Business/_extracoes/Trilha-B1-Como-Funcionam-os-Negocios (extrações); PDFs já em materials/raw/",
   "decisions": {
     "structure": "design-from-book (híbrido): ementa desenhada pela estrutura dos materiais e aprovada como está em 2026-12-13 (.builder/work/ementa-proposta.md). Ordem: receber e pagar → documento fiscal e giro → pessoas, forma jurídica e quebra → comex e operações → impostos → lentes → empreender (opcional). Sempre Brasil × EUA.",
@@ -337,9 +337,9 @@
     {
       "id": "6.8",
       "title": "Marketing: segmento, posicionamento, marca e preço",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita (6 marcos). Fluência: Brisa, ventilador de pescoço, 3 segmentos, posicionamento POD/POP e preço (markup × valor percebido). Brand equity (cap. 11) citado em kotler p.504 e pp.512-513, adicionadas ao map. Fórmulas da torradeira pp.776-778 ausentes no extrato e Fig.16.2 p.770 sem texto (recalculado: US$16, US$20, equilíbrio 30.000). Errata: Fig.16.1 numerada \"6.1\"; Tab.9.1 \"64+\"."
     },
     {
       "id": "6.9",

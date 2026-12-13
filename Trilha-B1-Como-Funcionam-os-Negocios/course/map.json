@@ -737,10 +737,18 @@
       "title": "Marketing: segmento, posicionamento, marca e preço",
       "kind": "lesson",
       "module": "6",
-      "milestones": [],
+      "milestones": [
+        "segmentar-e-escolher",
+        "posicionar",
+        "marca-sustenta-preco",
+        "demanda-e-custo",
+        "metodos-de-preco",
+        "adaptar-e-reagir"
+      ],
       "fluency": true,
       "sources": [
-        "kotler pp.410-496, 751-800"
+        "kotler pp.410-496, 751-800",
+        "kotler p.504, pp.512-513 (cap. 11, brand equity)"
       ],
       "covers": "Segmentação, posicionamento, brand equity, estratégias de preço"
     },
