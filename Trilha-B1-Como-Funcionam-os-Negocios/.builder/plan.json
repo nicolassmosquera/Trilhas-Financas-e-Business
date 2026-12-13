@@ -1,6 +1,6 @@
 {
   "phase": "writing",
-  "updated_at": "2026-12-13T21:28:56.584Z",
+  "updated_at": "2026-12-13T21:29:03.547Z",
   "creator_source_dir": "/home/nicolas-mosquera/Trilhas-Financas-e-Business/_extracoes/Trilha-B1-Como-Funcionam-os-Negocios (extrações); PDFs já em materials/raw/",
   "decisions": {
     "structure": "design-from-book (híbrido): ementa desenhada pela estrutura dos materiais e aprovada como está em 2026-12-13 (.builder/work/ementa-proposta.md). Ordem: receber e pagar → documento fiscal e giro → pessoas, forma jurídica e quebra → comex e operações → impostos → lentes → empreender (opcional). Sempre Brasil × EUA.",
@@ -332,7 +332,7 @@
       "title": "Economia de plataformas e unit economics",
       "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita (5 marcos). Fluência: AgendaVet SaaS veterinário, coorte de 200 (CAC 2.400, payback 8m, LTV 14.400, NRR 81,25%, GRR 73,75%, canal pago payback 17,3m LTV/CAC 2,77). ms-meli é relatório MS de 2018 com recomendação de venda (avisado); take rate MELI 7,1% conferido (839/11.750). helmer pp.47 e 50 quase sem texto. Unit economics e take rates de iFood/DoorDash/Amazon fora do material."
     },
     {
       "id": "6.8",
