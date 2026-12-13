@@ -1,6 +1,6 @@
 {
   "phase": "writing",
-  "updated_at": "2026-12-13T21:25:47.362Z",
+  "updated_at": "2026-12-13T21:27:22.126Z",
   "creator_source_dir": "/home/nicolas-mosquera/Trilhas-Financas-e-Business/_extracoes/Trilha-B1-Como-Funcionam-os-Negocios (extrações); PDFs já em materials/raw/",
   "decisions": {
     "structure": "design-from-book (híbrido): ementa desenhada pela estrutura dos materiais e aprovada como está em 2026-12-13 (.builder/work/ementa-proposta.md). Ordem: receber e pagar → documento fiscal e giro → pessoas, forma jurídica e quebra → comex e operações → impostos → lentes → empreender (opcional). Sempre Brasil × EUA.",
@@ -323,9 +323,9 @@
     {
       "id": "6.6",
       "title": "As fronteiras da empresa: fazer, comprar ou diversificar",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita (5 marcos). Fluência: Volta Mobilidade, patinetes, fazer/comprar bateria (R$ 920 × 840 × 780). besanko lido só em trechos dos caps. 5-7. Marco de hold-up usa o exemplo Audi do livro. PARA O REVISOR: alguns exemplos (Ex. 5.1, 5.3, 6.6, GHM) estão com página aproximada \"p.~N\" — conferir."
     },
     {
       "id": "6.7",

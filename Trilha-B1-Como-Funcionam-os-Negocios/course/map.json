@@ -693,7 +693,13 @@
       "title": "As fronteiras da empresa: fazer, comprar ou diversificar",
       "kind": "lesson",
       "module": "6",
-      "milestones": [],
+      "milestones": [
+        "cadeia-e-continuum",
+        "custos-e-beneficios-do-mercado",
+        "ativos-especificos-e-apropriacao",
+        "formas-intermediarias",
+        "diversificacao"
+      ],
       "fluency": true,
       "sources": [
         "besanko pp.134-211"
