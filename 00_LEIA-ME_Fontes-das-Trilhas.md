@@ -1,7 +1,31 @@
-# Trilhas de Finanças e Business
+# Trilhas de Finanças e Business: fontes e estado do build
 
-Quatro cursos independentes, cada um uma cópia do esqueleto `trail-creator` (em build mode, sem `plan.json`).
-Para construir um deles: abrir a pasta da trilha no Claude Code e começar o build (o hook de sessão leva à fase 1, survey).
+Notas de trabalho do build: de onde veio cada material, como os arquivos estão nomeados, o que falta baixar e as decisões já tomadas.
+A apresentação do repositório está no [`README.md`](README.md).
+
+Quatro cursos independentes, cada um uma cópia do esqueleto `trail-creator`.
+Para construir um deles: abrir a pasta da trilha no Claude Code e começar o build. Sem `plan.json`, o hook de sessão leva à fase 1 (survey).
+
+## Estado do build (2026-12-13)
+
+| Trilha | Estado | Ementa | Tamanho |
+|---|---|---|---|
+| F1 Fundamentos de Finanças | Todas as unidades escritas e revisadas; `validate` sem erros. Falta decidir entre animar (fase 7) ou finalizar sem animações | Aprovada em 2026-12-12: [`course/map.json`](Trilha-F1-Fundamentos-de-Financas/course/map.json) (a versão legível fica em `.builder/work/ementa-proposta.md`, fora do git) | 54 unidades |
+| F2 Mercados e Investimentos | Ementa aprovada; o build ainda não começou | [`EMENTA.md`](Trilha-F2-Mercados-e-Investimentos/EMENTA.md) | 67 unidades (52 aulas no núcleo + 2 módulos opcionais) |
+| B1 Como Funcionam os Negócios | Ementa aprovada; o build ainda não começou | [`EMENTA.md`](Trilha-B1-Como-Funcionam-os-Negocios/EMENTA.md) | 47 unidades |
+| B2 Setores da Economia | Ementa aprovada; o build ainda não começou | [`EMENTA.md`](Trilha-B2-Setores-da-Economia/EMENTA.md) | 36 unidades |
+
+As ementas da F2, da B1 e da B2 foram aprovadas pelo Nicolas em 2026-12-13, como estão.
+Elas foram desenhadas pela estrutura dos materiais (bookmarks, sumários, localização dos Items nos 10-K e dos artigos nas leis), sem ler o conteúdo.
+Cada uma traz módulos, unidades, fontes com páginas do PDF, fluência, candidatas a animação, políticas e os pontos que ainda podem ser revistos.
+
+**Para o builder de cada uma:** não desenhe a ementa do zero. Na fase 1 (survey), confira a estrutura com o `build.js outline`. Na fase 2, parta da `EMENTA.md`:
+- as decisões dela valem;
+- a conversa com o Nicolas cobre só os "Pontos em aberto" do fim do arquivo e as escolhas que a ementa não fixa (extração e animações);
+- registre `syllabus_approved_at: 2026-12-13` no `plan.json`.
+
+**Ordem sugerida:** F1 → B1 → B2 → F2. A B1 pede a contabilidade da F1; a B2 reaproveita as lentes da B1; a F2 pede a F1 inteira (e a Trilha-02 para CAPM e fatores).
+O projeto de valuation da F1 (P6–P8) usa os relatórios da B2, que já estão baixados: dá para fazê-lo antes de cursar a B2.
 
 Fontes: Notion e Drive da ITA Finance (pasta "Recursos/Books", "Treinamento 2026", curso Wharton de contabilidade)
 e a apostila do curso Poli Finance 2022.1. Baixado em 2026-12-11.
@@ -30,7 +54,8 @@ Contabilidade → matemática financeira → corporate finance → valuation →
 
 ## Trilha F2: Mercados e Investimentos (24 arquivos, ~119 MB)
 
-SFN e produtos → renda fixa → ações e portfólio (CAPM, fatores) → derivativos → crédito.
+SFN e macro → renda fixa → ações e portfólio (CAPM, fatores) → derivativos → crédito, captação e bancos → finanças pessoais; leituras (Graham, Munger) e aprofundamento de valuation como módulos opcionais.
+Ementa proposta: [`EMENTA.md`](Trilha-F2-Mercados-e-Investimentos/EMENTA.md).
 A Trilha-02 (Regressão e Análise de Dados) é pré-requisito natural dos módulos de CAPM, fatores e séries de retornos.
 
 | Faixa | O que é |
@@ -59,6 +84,7 @@ Trilha transversal, sempre comparando **Brasil × EUA**. A ordem dos blocos:
 
 Os setores ficam todos na B2.
 Pré-requisito: o módulo de contabilidade da F1.
+Ementa proposta: [`EMENTA.md`](Trilha-B1-Como-Funcionam-os-Negocios/EMENTA.md), em sete módulos (pagamentos; documento fiscal e giro; folha, forma jurídica e falência; comex e operações; impostos; lentes; empreender).
 Documentos oficiais baixados em 2026-12-11 (os mais recentes disponíveis). Roteiro de busca: `01_ROTEIRO-DE-BUSCA_Documentos-Oficiais.md`.
 
 | Faixa | O que é |
@@ -89,6 +115,7 @@ Esta trilha vem depois da B1 e reaproveita as lentes. Cobre todos os setores, ca
 - **Saúde, logística, imóveis e infraestrutura:** planos/hospitais, farmacêutico, logística, mobilidade/aviação, construção/imóveis, saneamento/concessões.
 
 A lista de empresas e fontes de cada setor está em `01_ROTEIRO-DE-BUSCA_Documentos-Oficiais.md`.
+Ementa proposta: [`EMENTA.md`](Trilha-B2-Setores-da-Economia/EMENTA.md), uma aula por setor (29) mais práticas e um projeto final comparando um par Brasil × EUA.
 
 Aqui o nome começa pelo código do setor (`10-varejo`, `31-eletrico`, …) e depois vem o tipo:
 
@@ -147,7 +174,7 @@ A ANM entrou pelo Sumário Mineral 2026 e o INEP por um espelho da ABMES.
       Consórcio de pessoa física e alugar × comprar quase não aparecem: o tutor ensina com o próprio conhecimento.
 - **F1: valuation termina num projeto.** Avaliar uma empresa real numa planilha, com os relatórios da B2; o aluno manda o arquivo ou um print.
 - **F1 e F2: SAC × Price, taxa over e 252 dias úteis, CDI e NTN-B** entram conforme a ementa. O tutor completa onde o material for raso.
-- **Extração:** os livros com fórmulas de F1 e F2 já estão extraídos (ou em extração) em `_extracoes/`; ver o README de lá.
+- **Extração:** os livros com fórmulas de F1 e F2 estão extraídos em `_extracoes/` (a fila terminou em 2026-12-12, inclusive o research escaneado do Mercado Livre, pelo MinerU); ver o README de lá.
   B1 e B2 usam a camada de texto.
 
 ## O que ficou de fora e por quê
