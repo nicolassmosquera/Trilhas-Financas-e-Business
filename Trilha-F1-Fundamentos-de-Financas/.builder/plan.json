@@ -102,7 +102,8 @@
       "2026-12-12: criador aprovou a ementa sem enxugar e pediu que o material deixado de fora da F1 (Berk caps. 6, 10-11, 13, 20-25, 28-31; McKinsey Partes 3-5 fora leases/emergentes; Damodaran grandes) seja incluído na F2 para não perder conteúdo.",
       "2026-12-12: projeto de valuation (P6-P8) usa empresas copiadas da B2: Ambev, Telefônica Brasil (Vivo), Embraer (20-F FY2025) e Costco (10-K FY2026). O aluno escolhe uma; pode avaliar mais de uma.",
       "2026-12-12: P1 movida para depois da 1.3 (a parte 3 do Relic Spotter exige competência, como no Wharton, onde w2-2 vem depois de w2-1).",
-      "2026-12-13: o criador dispensou os revisores subagentes para as práticas P6-P11 (economia de tokens); o orquestrador revisa cada uma por amostragem (contas da fluência, vazamento entre marcos e fluência, critérios que reprovariam resposta certa, validate)."
+      "2026-12-13: o criador dispensou os revisores subagentes para as práticas P6-P11 (economia de tokens); o orquestrador revisa cada uma por amostragem (contas da fluência, vazamento entre marcos e fluência, critérios que reprovariam resposta certa, validate).",
+      "2026-12-13: memória do projeto de valuation numa única nota do aluno (`projeto`), reescrita por P6, P7 e P8."
     ],
     "animation_candidates": "1.1, 1.2, 1.4, 1.7, 1.10, 2.2, 2.5, 3.1, 3.3, 3.4, 3.5, 3.6, 4.5, 4.6, 5.1, 5.6 (decisão final na fase 7)"
   },
@@ -474,9 +475,9 @@
     {
       "id": "P7",
       "title": "Projeto II — projeção e custo de capital",
-      "status": "planned",
+      "status": "reviewed",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita e revisada pelo orquestrador (sem reviewer, por decisão do criador). Fluência: aba WACC feita sozinha; critérios de consistência (fórmula, moeda e inflação, pesos a mercado, beta de pares realavancado, custo da dívida de mercado, risco-país explicado, fonte e data). App. H H.14-H.16, H.18 e o WACC da p.860 proibidos na aula. Memória do projeto unificada pelo orquestrador numa só nota `projeto` (P6-P8), por causa do limite de sete notas."
     },
     {
       "id": "P8",
