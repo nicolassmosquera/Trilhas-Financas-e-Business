@@ -1,6 +1,6 @@
 {
   "phase": "writing",
-  "updated_at": "2026-12-13T21:18:29.733Z",
+  "updated_at": "2026-12-13T21:21:09.908Z",
   "creator_source_dir": "/home/nicolas-mosquera/Trilhas-Financas-e-Business/_extracoes/Trilha-B1-Como-Funcionam-os-Negocios (extrações); PDFs já em materials/raw/",
   "decisions": {
     "structure": "design-from-book (híbrido): ementa desenhada pela estrutura dos materiais e aprovada como está em 2026-12-13 (.builder/work/ementa-proposta.md). Ordem: receber e pagar → documento fiscal e giro → pessoas, forma jurídica e quebra → comex e operações → impostos → lentes → empreender (opcional). Sempre Brasil × EUA.",
@@ -288,9 +288,9 @@
     {
       "id": "6.1",
       "title": "As cinco forças e a análise setorial",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita (5 marcos). Fluência: drogarias no Brasil, 5 forças + profit pool inventado (3,2/−0,2/1,5 = 4,5 R$ bi). Errata: porter-5f p.6 gráfico ROIC embaralhado no extrato; p.5 \"almost six times\" × gráfico ~6,4×; besanko p.333 \"distribuidor\" onde é fornecedor. Fatos BR (Cielo/Rede, Pix, Ch.11 Gol/Azul, CMED) fora do material. PARA O REVISOR: avaliar se o marco mapa-do-setor-e-profit-pool vaza a parte 3 da fluência."
     },
     {
       "id": "6.2",

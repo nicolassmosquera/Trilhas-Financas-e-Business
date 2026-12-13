@@ -594,7 +594,13 @@
       "title": "As cinco forças e a análise setorial",
       "kind": "lesson",
       "module": "6",
-      "milestones": [],
+      "milestones": [
+        "estrutura-define-o-lucro",
+        "entrantes-e-substitutos",
+        "fornecedores-compradores-e-rivalidade",
+        "fatores-nao-sao-forcas",
+        "mapa-do-setor-e-profit-pool"
+      ],
       "fluency": true,
       "sources": [
         "porter-5f pp.1-17",
