@@ -521,11 +521,19 @@
       "title": "Regimes diferenciados, Simples, Imposto Seletivo e a transição",
       "kind": "lesson",
       "module": "5",
-      "milestones": [],
+      "milestones": [
+        "reducoes-e-cashback",
+        "simples-por-dentro-e-por-fora",
+        "imposto-seletivo",
+        "calendario-2026-2033",
+        "comite-gestor"
+      ],
       "fluency": true,
       "sources": [
         "lc214 pp.39-57 (arts. 125-182), 93-114 (transição, a partir do art. 342), 114-137 (IS, arts. 409-494)",
-        "lc227 pp.1-114 (partes: o Comitê Gestor)"
+        "lc227 pp.1-114 (partes: o Comitê Gestor)",
+        "lc214 pp.143-146 (LC 123 arts. 13, 13-A, 23)",
+        "ec132 p.3"
       ],
       "covers": "Reduções de 30% e 60%, Simples e o \"por fora\", cashback, o calendário 2026–2033"
     },

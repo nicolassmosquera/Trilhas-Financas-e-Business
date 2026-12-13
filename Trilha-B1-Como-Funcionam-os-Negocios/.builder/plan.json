@@ -1,6 +1,6 @@
 {
   "phase": "writing",
-  "updated_at": "2026-12-13T21:15:26.882Z",
+  "updated_at": "2026-12-13T21:17:09.126Z",
   "creator_source_dir": "/home/nicolas-mosquera/Trilhas-Financas-e-Business/_extracoes/Trilha-B1-Como-Funcionam-os-Negocios (extrações); PDFs já em materials/raw/",
   "decisions": {
     "structure": "design-from-book (híbrido): ementa desenhada pela estrutura dos materiais e aprovada como está em 2026-12-13 (.builder/work/ementa-proposta.md). Ordem: receber e pagar → documento fiscal e giro → pessoas, forma jurídica e quebra → comex e operações → impostos → lentes → empreender (opcional). Sempre Brasil × EUA.",
@@ -260,9 +260,9 @@
     {
       "id": "5.4",
       "title": "Regimes diferenciados, Simples, Imposto Seletivo e a transição",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita (5 marcos). Fluência: Caixas Boa Vista, Simples × regular com 70% B2B/30% B2C (55,89 × 60; virada ≈50,4%). Compilado lc214 com redações antiga e nova lado a lado (vale LC 227). Data de início do IS não está nas fontes. IS na base pela EC 132 §6º IV. Fontes extras: lc214 pp.143-146 (LC 123), ec132 p.3 — adicionadas ao map. pp.119-137 não usadas. Alíquota de referência 2027 ilustrativa 26%."
     },
     {
       "id": "5.5",
