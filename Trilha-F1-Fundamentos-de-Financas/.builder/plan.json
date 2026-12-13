@@ -1,6 +1,6 @@
 {
-  "phase": "writing",
-  "updated_at": "2026-12-12T12:00:00Z",
+  "phase": "review",
+  "updated_at": "2026-12-13",
   "creator_source_dir": "/home/nicolas-mosquera/Trilhas-Financas-e-Business (materiais já copiados em materials/raw/; extrações prontas em ../_extracoes/Trilha-F1-Fundamentos-de-Financas, já copiadas em materials/extracted/)",
   "decisions": {
     "structure": "design-from-book (híbrido). Contabilidade segue os slides do Wharton W1–W4 (decks pequenos fundidos, casos como práticas) com Marion para o vocabulário BR; gestão com Financial Intelligence + Boyd + Berk 26-27; matemática financeira com o Treinamento ITA; corporate finance com Berk; valuation com McKinsey, fechando com o projeto; IB opcional. Ordem: Contab → Gestão → MatFin → CF → Valuation → IB. Proposta completa em .builder/work/ementa-proposta.md. Aprovada sem cortes (54 unidades).",
@@ -118,7 +118,9 @@
     "rosen": "216-217",
     "ita-ifrs16-disc": "15"
   },
-  "open_questions": [],
+  "open_questions": [
+    "2026-12-13: todas as 53 unidades revisadas; validate sem erros. Próximo passo, com o Nicolas: fase 7 (animações; candidatas ◐ na ementa: 1.1, 1.2, 1.4, 1.7, 1.10, 2.2, 2.5, 3.1, 3.3, 3.4, 3.5, 3.6, 4.5, 4.6, 5.1, 5.6 — marcar visuals: true no map) ou finalize sem animações."
+  ],
   "survey": {
     "chapter_maps": {
       "berk": "1141 pp, bookmarks. PDF pages: Part1 p34 (ch1 p35, ch2 p54, ch3 p92); Part2 p128 (ch4 p129, ch5 p174, ch6 p202); Part3 p238 (ch7 p239, ch8 p266, ch9 p304); Part4 p344 (ch10 p345, ch11 p384, ch12 p433, ch13 p470); Part5 p510 (ch14 p511, ch15 p541, ch16 p572, ch17 p617); Part6 p658 (ch18 p659, ch19 p707); Part7 options p738 (ch20-22 p739-837); Part8 p838 (ch23 p839, ch24 p869, ch25 leasing p892); Part9 p918 (ch26 working capital p919, ch27 short-term planning p941); Part10 p962 (ch28 M&A p963, ch29 p994, ch30 p1018, ch31 p1059); glossary p1079.",
