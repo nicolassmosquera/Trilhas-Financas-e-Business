@@ -1,102 +1,119 @@
-# trail-creator
+# Setores da Economia
 
-A skeleton that turns course materials into a **Socratic course that runs inside Claude Code**. You bring the materials (a professor's slides, books, handouts, exercise lists), you talk with the builder about how the course should work, and the builder writes the course. Then you open the folder, say hello, and Claude teaches you, one unit per chat, asking more than telling, remembering how you learn, and with a second Claude judging whether you can transfer what you learned.
+Trilha de *Finanças e Business* (B2) que vem depois da B1 e aplica as lentes dela a cada setor da economia, sempre com empresas e regulação do Brasil e dos EUA.
+São 29 setores em quatro blocos:
+- consumo e serviços;
+- tecnologia, mídia e telecom;
+- energia, commodities e indústria;
+- saúde, logística, imóveis e infraestrutura.
 
-## Make a course
+Cada aula mostra quatro coisas:
+- como o setor ganha dinheiro e onde está o custo;
+- o caminho do dinheiro numa transação típica;
+- a regulação em cada país;
+- as métricas que o mercado olha.
 
-```bash
-git clone <this repo> my-course
-cd my-course
-claude
-```
+As empresas são lidas lado a lado, pelos relatórios anuais que elas mesmas entregam à SEC e pelos releases de resultados: Walmart e Magazine Luiza, JPMorgan e Itaú, Ambev e Coca-Cola, Petrobras e ExxonMobil, Sabesp e American Water.
+O curso fecha com um projeto comparando um par Brasil × EUA do setor que você escolher.
 
-Then say hello. The repository starts in **build mode**: `CLAUDE.md` holds the builder's instructions. The builder will:
+Um curso socrático que roda dentro do [Claude Code](https://code.claude.com). O Claude é o tutor: ensina unidade por unidade, pergunta mais do que explica, acompanha seu progresso e lembra como você aprende.
 
-1. **Survey** your materials: where they are, what kind each file is, how they're organized.
-2. **Talk it through with you** (the creation chat): follow the existing lesson structure or design one from a book, what each source is for, how exercises and fluency checks work for this subject, languages, how far Claude's own knowledge may go beyond the materials. You approve the syllabus before anything gets written.
-3. **Ingest** the materials into Markdown with page anchors, using whatever extraction tool you prefer (or Claude Code's own PDF reading as the universal fallback). It checks extraction quality and reads the real page wherever the extracted text is doubtful.
-4. **Write one skill per unit** with subagents (goal, sources, the spine to derive, misconceptions, milestones with targeted questions, a judged fluency task), then **review** each one with a fresh subagent.
-5. **Validate and finalize**: the repository turns into a classroom.
+## Começar
 
-Open a new chat and say hello: unit 0 (onboarding) starts.
+1. Instale o [Node.js](https://nodejs.org) 20+ e o Claude Code.
+2. Abra esta pasta no Claude Code (`claude` num terminal dentro dela, ou o app desktop).
+3. Diga oi. Na primeira vez, o tutor pergunta em que idioma você quer estudar (português ou inglês) e faz uma breve apresentação.
 
-## What's in the skeleton
+## Como funciona
 
-The **engine** is fixed and tested. The builder doesn't rewrite it:
+- **Uma unidade por chat.** Quando uma unidade termina, abra um chat novo (ou digite `/clear`) e diga oi: a próxima começa. Pode parar a qualquer momento; o próximo chat retoma de onde você parou.
+- **Quem pensa é você.** O tutor pergunta antes de explicar, porque o que você produz é o que fica. Quando quiser uma resposta direta, diga "só me fala".
+- **Ler o relatório da empresa.** Cada aula parte do Item 1 (o negócio) e do Item 7 (a análise da administração) dos 10-K e 20-F, ou do release de resultados das brasileiras. O tutor completa com a economia do setor, que quase nunca está escrita, e avisa quando a informação é dele.
+- **Fluências.** Quase toda unidade termina com uma tarefa nova que você faz sozinho, sem resposta única. Pode ser:
+  - seguir o dinheiro numa transação do setor;
+  - fazer um *market sizing*;
+  - ler o Item 1 de uma empresa que a aula não usou e desenhar o modelo de negócio;
+  - responder um caso no formato do *Case in Point*.
 
-| Path | Role |
-|---|---|
-| `.claude/hooks/session-start.js` | Injects the course state (classroom) or the build progress (build) into every new chat. |
-| `.claude/hooks/prompt.js` | Safety net: registers a reopened chat the client didn't announce. |
-| `.claude/hooks/guard.js` | In classroom mode, keeps a lesson chat from rewriting the course. |
-| `.claude/scripts/course.js` | The progress CLI: milestones, notes, fluency judging, conclude, validate, finalize, modes. |
-| `.claude/evaluator/rubric.md` | Instructions for the fluency judge, a separate `claude -p` run that never saw the lesson. |
-| `.claude/skills/tutor/` | How the tutor teaches: Socratic method, question types, giving in when asked, closing. |
-| `.claude/skills/lesson-0/` | Onboarding: maps the learner's background, goals and preferred style into the learner notes. |
-| `.claude/skills/unit-summary/` | The end-of-unit summary the learner keeps. |
-| `.claude/skills/language/`, `revisit/` | `/language` (pt/en) and `/revisit` (spaced reconstruction of past units). |
+  Um segundo Claude, que não deu a aula, avalia o raciocínio contra uma condição fixa. Não passar nunca trava o curso.
+- **Resumos.** Cada unidade deixa um resumo em `notes/`, com onde você tropeçou e o que revisar.
+- **Comandos:** `/language` troca o idioma; `/revisit` reconstrói de memória uma unidade passada, começando pelas mais fracas.
+- **Seus dados ficam aqui.** Progresso (`course/state.json`), as notas do tutor sobre você (`course/learner.md`) e seus resumos (`notes/`) são locais e não vão para o git.
 
-The **builder** lives in `CLAUDE.md` (build mode) and `.builder/`:
+## Pré-requisitos
 
-| Path | Role |
-|---|---|
-| `CLAUDE.md` | The builder's protocol: phases, the creation chat's decisions, rules. |
-| `.builder/guide/ingestion.md` | The extraction contract (page anchors, catalog), the routes (local GPU extractor → text layer → vision in small batches) and quality checks. |
-| `.builder/scripts/build.js` | Builder tools that spend no tokens: PDF outlines for the survey, text-layer extraction, mechanical extract checks (KaTeX, ligatures, torn formulas), the local-extractor probe/installer, and a token-usage report from the session logs. |
-| `.builder/extractor/` | The optional local GPU extractor: model registry (`models.json`, no model chosen yet) and the runner contract. |
-| `.claude/agents/` | Builder subagents, all on Sonnet: `transcriber`, `lesson-writer`, `reviewer` (two or three units per review), `animation-writer` (designs one unit's animations) and `animator` (renders them). The first chat, the orchestrator/builder, is the only Opus run: it decides with the creator, checks coherence and delegates to them. |
-| `.builder/guide/syllabus.md` | `course.json` and `map.json` schemas, unit sizing. |
-| `.builder/guide/lesson-authoring.md` | How to write a unit skill that teaches well. |
-| `.builder/guide/review.md` | The reviewer's checklist. |
-| `.builder/guide/plan.md` | `plan.json`, the builder's memory across chats. |
-| `.builder/templates/` | Unit skill, references, classroom `CLAUDE.md`, course README. |
+- A trilha B1 inteira (pagamentos, impostos, giro e as lentes de análise)
+- O módulo de contabilidade da trilha F1, incluindo a análise por índices
+- Inglês de leitura (os relatórios americanos estão em inglês)
 
-The **content** the builder generates: `course/course.json`, `course/map.json`, `materials/` (raw files, extracts, `index.json`), `.claude/skills/lesson-<id>/`, the course `README.md`, and `.builder/plan.json`.
+## Unidades
 
-## Modes
+| Id | Título | O que cobre |
+|---|---|---|
+| 0 | Boas-vindas | Como o curso funciona; seu histórico, objetivos e ritmo. |
+| **1** | **Consumo e serviços** | |
+| 1.1 | Varejo: margem fina, giro alto e o ciclo de caixa | Margem bruta × giro, ciclo de caixa negativo, clube de assinatura (Costco), o varejo brasileiro e o crédito ao consumidor. |
+| 1.2 | E-commerce e marketplaces | 1P × 3P, take rate, logística própria, publicidade e fintech embutida, AWS como outro negócio. |
+| 1.3 | Bancos: spread, risco de crédito e capital | Captação × aplicação, PDD, Basileia, receita de tarifas; concentração bancária no Brasil × pulverização nos EUA. |
+| 1.4 | Pagamentos e fintechs | Adquirência, carteiras digitais, neobancos; de onde vem a receita (MDR, float, crédito); o Pix contra o cartão. |
+| 1.5 | Seguros: float, sinistralidade e índice combinado | Prêmio, sinistro, índice combinado, float investido, resseguro; regulação estadual nos EUA × SUSEP. |
+| 1.6 | Bebidas: escala, distribuição e o three-tier system | Concentrado × engarrafador, distribuição direta no Brasil × fabricante-distribuidor-varejista nos EUA, marca e escala. |
+| 1.7 | Alimentos e proteína animal | Ciclo do boi e do frango, spread entre gado e carne, câmbio e exportação; marcas de alimentos × commodity. |
+| 1.8 | Moda: coleção, estoque e remarcação | Fast fashion × marca × off-price, giro de estoque, markdown, crediário próprio no Brasil. |
+| 1.9 | Restaurantes e franquias | Economia da loja, royalties e aluguel (o McDonald's imobiliário), próprias × franqueadas; a regra de franquias da FTC. |
+| 1.10 | Educação | Captação, evasão, ticket médio, EAD × presencial, financiamento estudantil (FIES × Direct Loans), assinatura no ed-tech. |
+| P1 | Prática — consumo: um filing que a trilha não estudou | Ler o Item 1, desenhar o modelo de negócio, seguir o dinheiro e fazer um *market sizing*. |
+| **2** | **Tecnologia, mídia e telecom** | |
+| 2.1 | Software e nuvem | Licença × assinatura × consumo, métricas de SaaS (ARR, NRR, churn), margem da nuvem, ERP no Brasil. |
+| 2.2 | Publicidade digital e plataformas | Leilão de anúncios, CPM e CPC, efeito de rede, capex de IA. |
+| 2.3 | Semicondutores e a cadeia da IA | Projeto × fabricação (fabless × foundry), ciclos de capex, data centers e energia. |
+| 2.4 | Telecom | Espectro, capex, ARPU, churn, pós × pré-pago, fibra; a consolidação no Brasil × três operadoras nos EUA. |
+| 2.5 | Mídia e streaming | Assinatura × publicidade, custo do conteúdo e amortização, bundling, o declínio da TV a cabo. |
+| P2 | Prática — TMT: comparar dois modelos | Comparar unit economics e intensidade de capital de dois negócios de TMT. |
+| **3** | **Energia, commodities e indústria** | |
+| 3.1 | Petróleo e gás | Upstream × downstream, lifting cost, reservas, preço internacional × política de preços da Petrobras, royalties e partilha. |
+| 3.2 | Setor elétrico no Brasil | Geração, transmissão, distribuição e comercialização; leilões, mercado livre × cativo, tarifa e perdas. |
+| 3.3 | Setor elétrico nos EUA e a demanda dos data centers | Utility regulada × gerador merchant, renováveis, nuclear e o contrato com as big techs. |
+| 3.4 | Mineração | Custo-caixa e curva de custo, ciclo de preço, frete, royalties (CFEM), barragens. |
+| 3.5 | Agronegócio | Produtor, trading, insumos e máquinas; safra, preço em Chicago e câmbio; Plano Safra × Farm Bill. |
+| 3.6 | Aeroespacial e defesa | Backlog, certificação, aviação comercial × executiva × defesa, o governo como cliente. |
+| 3.7 | Automóveis | Montadora, concessionária e financeira cativa; leis de franquia de concessionárias nos EUA; o elétrico. |
+| P3 | Prática — commodities: o ciclo e o custo | Posicionar uma empresa na curva de custo e dizer o que acontece com ela quando o preço cai 30%. |
+| **4** | **Saúde, logística, imóveis e infraestrutura** | |
+| 4.1 | Saúde: planos, hospitais e verticalização | Sinistralidade (MLR), verticalização, PBMs, Medicare/Medicaid × SUS e saúde suplementar. |
+| 4.2 | Farmacêutico | P&D e pipeline, patente e genérico, o caso dos GLP-1, preço regulado (CMED) × livre nos EUA. |
+| 4.3 | Logística | Encomendas (hub and spoke), ferrovia e o operating ratio, concessão ferroviária no Brasil × ferrovia privada nos EUA. |
+| 4.4 | Mobilidade e aviação | CASK × RASK, combustível e câmbio, fidelidade como negócio; o marketplace de mobilidade. |
+| 4.5 | Construção e incorporação residencial | Landbank, VGV, venda na planta e POC, distrato; financiamento imobiliário (SFH, MCMV × Fannie/Freddie e a hipoteca de 30 anos). |
+| 4.6 | Imóveis para renda: REITs, shoppings e galpões | Aluguel, vacância, cap rate, FFO; REIT × FII. |
+| 4.7 | Saneamento e concessões | Tarifa e regulação por incentivo, metas de universalização, privatização da Sabesp, concessões de rodovias. |
+| P4 | Prática — infraestrutura: a tarifa e o retorno | Do investimento à tarifa: quanto a empresa precisa cobrar para remunerar o capital. |
+| **5** | **Síntese** | |
+| 5.1 | Revisão — o mapa dos setores | Margem, giro, intensidade de capital e ciclo lado a lado: por que o ROIC difere entre setores. |
+| P5 | Projeto — um par Brasil × EUA | Modelo de negócio, quem fica com quanto, regulação, métricas e riscos dos dois lados; a ponte para o projeto de valuation da F1. |
 
-```
-build      CLAUDE.md = builder        guard off        course is being written
-classroom  CLAUDE.md = tutor          guard on         course is being taught
-```
+## Materiais
 
-`course.js finalize` goes from build to classroom (only if `validate` passes). To change a finished course, type `! node .claude/scripts/course.js mode build` in Claude Code and open a new chat. Learner progress is kept, keyed by unit id.
+- **Relatórios anuais na SEC** (10-K ou 20-F, exercícios 2025 e 2026), de três a cinco empresas por setor, do Brasil e dos EUA:
+  - consumo: Walmart, Costco, Amazon, MercadoLibre, Shopify, JPMorgan, Itaú, Nu, StoneCo, PayPal, Block, Progressive, Berkshire Hathaway, Ambev, AB InBev, Coca-Cola, Molson Coors, Constellation Brands, JBS, Tyson, PepsiCo, Nike, TJX, Tapestry, Inditex, McDonald's, Starbucks, Chipotle, Grand Canyon e Duolingo;
+  - tecnologia, mídia e telecom: Microsoft, Alphabet, Meta, NVIDIA, TSMC, Vivo, TIM, AT&T, Verizon, T-Mobile, Netflix, Disney e Comcast;
+  - energia, commodities e indústria: Petrobras, ExxonMobil, Chevron, Duke, NextEra, Constellation, Vistra, Vale, BHP, Rio Tinto, Freeport, ADM, Bunge, Corteva, Deere, Embraer, Boeing, Lockheed Martin, RTX, Ford, GM e Tesla;
+  - saúde, logística, imóveis e infraestrutura: UnitedHealth, CVS, HCA, Eli Lilly, Pfizer, Novo Nordisk, FedEx, UPS, Union Pacific, Delta, Uber, D.R. Horton, Lennar, Simon Property, Prologis, Sabesp, American Water e Waste Management.
+- **Releases de resultados (3T26 ou 2T26)** das brasileiras sem 20-F: Magazine Luiza, Azzas 2154, Renner, Zamp, Cogna, Totvs, Equatorial, SLC Agrícola, Hapvida, Hypera, Rumo, Cyrela, Porto Seguro e Motiva.
+- **Dados oficiais de cada setor:**
+  - Brasil: IBGE, SUSEP, MAPA, Conab, ABIT, ABF, INEP, Anatel, EPE, ANM, Anfavea, ANS, ANAC e o SINISA;
+  - EUA: Census, FDIC, Brewers Association, USDA, FCC, EIA, USGS, FAA, CMS e BTS;
+  - globais: IEA e o AI Index de Stanford;
+  - leis do saneamento: Lei 11.445 e o Marco do Saneamento.
+- **Explicações do Congressional Research Service e da FTC** sobre o que é particular dos EUA: álcool em três camadas, franquias, crédito estudantil, PBMs, Farm Bill, defesa, Fannie Mae e Freddie Mac, REITs, data centers e a rede elétrica.
+- **Research:** Tegma (Safra), Burger King Brasil (BTG) e Odontoprev (Credit Suisse).
 
-## The learner's data
+Algumas fontes são antigas porque são as últimas disponíveis: SUSEP 2023, CRS sobre seguros (2016), sobre concessionárias (2010) e sobre streaming (2020). O tutor avisa quando o número é antigo.
 
-`course/state.json` (progress), `course/learner.md` (the tutor's notes about the learner, at most seven, readable by the learner) and `notes/` (unit summaries) are local and gitignored. Nothing is sent anywhere. The only network use is Claude Code itself and the judge's `claude -p` call.
+## Mudar o curso
 
-## Requirements
+Os arquivos do curso ficam somente leitura durante as aulas. Para mudar o curso (material novo, uma unidade fraca), digite `! node .claude/scripts/course.js mode build` no Claude Code e abra um chat novo: o construtor assume. Outro comando só do aluno: `! node .claude/scripts/course.js reset --yes` reinicia seu progresso (com backup).
 
-- Claude Code, with `claude` on the PATH (the fluency judge calls it).
-- Node.js 20+ (20.16 or newer for the builder tools).
-- For building: `npm install --prefix .builder/scripts` once (pdf.js and KaTeX; the classroom needs neither).
-- Optional, for building: an NVIDIA GPU with about 6 GB of VRAM runs the local extractor, which reads scanned or formula-heavy pages without spending tokens. The builder detects it and offers to install it (PyTorch + model weights, a few GB, shared by every course on the machine in `~/.trail-creator/`). Without it, pages the text layer gets wrong are transcribed by Claude in small batches.
+---
 
-## CLI reference
-
-```
-node .claude/scripts/course.js status [--json]
-node .claude/scripts/course.js language <pt|en>  |  name "<name>"
-node .claude/scripts/course.js milestone <unit> <id>
-node .claude/scripts/course.js note <key> "<text>"  |  note <key> --delete
-node .claude/scripts/course.js evaluate <unit> [--transcript <path>]
-node .claude/scripts/course.js fluency <unit> skip
-node .claude/scripts/course.js conclude <unit> [--force]
-node .claude/scripts/course.js goto <unit>
-node .claude/scripts/course.js validate  |  finalize
-node .claude/scripts/course.js mode build|classroom      (learner only)
-node .claude/scripts/course.js reset --yes               (learner only)
-```
-
-Builder tools (build mode):
-
-```
-node .builder/scripts/build.js outline <pdf>...                       structure for the survey (no tokens)
-node .builder/scripts/build.js text <pdf> --slug s [--pages 1-12,40-88]   text-layer extract
-node .builder/scripts/build.js check <extract.md>... [--cap 6]          flags + the visual sample
-node .builder/scripts/build.js probe                                   local GPU extractor: ready | installable | no-model | unavailable
-node .builder/scripts/build.js install-extractor --plan | --yes
-node .builder/scripts/build.js local <pdf> --slug s [--pages …]         extract with the local model (resumable)
-node .builder/scripts/build.js usage [<session.jsonl>] [--list]         where a build's tokens went
-```
+Feito com trail-creator.

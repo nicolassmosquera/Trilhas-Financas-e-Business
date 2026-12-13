@@ -1,102 +1,127 @@
-# trail-creator
+# Fundamentos de Finanças
 
-A skeleton that turns course materials into a **Socratic course that runs inside Claude Code**. You bring the materials (a professor's slides, books, handouts, exercise lists), you talk with the builder about how the course should work, and the builder writes the course. Then you open the folder, say hello, and Claude teaches you, one unit per chat, asking more than telling, remembering how you learn, and with a second Claude judging whether you can transfer what you learned.
+Primeira trilha de *Finanças e Business* (F1): do lançamento contábil ao valuation de uma empresa real.
+- **Contabilidade:** começa pelos slides de *Introduction to Financial Accounting* do Wharton, com o Marion para o padrão brasileiro e os casos Relic Spotter, Plainview e Atlas.
+- **Finanças para gestores:** *Financial Intelligence* e custos.
+- **Matemática financeira:** o treinamento da ITA Finance, com as convenções brasileiras (CDI, taxa over, 252 dias úteis, SAC × Price).
+- **Corporate finance:** Berk & DeMarzo.
+- **Valuation:** McKinsey.
 
-## Make a course
+Termina num projeto: avaliar uma empresa real numa planilha, com os relatórios anuais da trilha B2. Um módulo final, opcional, treina perguntas de entrevista de investment banking.
+Para quem quer gerir empresas e as próprias finanças e se preparar para processos de finanças, sem formação prévia em contabilidade ou finanças. Mercados, investimentos e finanças pessoais ficam na trilha F2.
 
-```bash
-git clone <this repo> my-course
-cd my-course
-claude
-```
+Um curso socrático que roda dentro do [Claude Code](https://code.claude.com). O Claude é o tutor: ensina unidade por unidade, pergunta mais do que explica, acompanha seu progresso e lembra como você aprende.
 
-Then say hello. The repository starts in **build mode**: `CLAUDE.md` holds the builder's instructions. The builder will:
+## Começar
 
-1. **Survey** your materials: where they are, what kind each file is, how they're organized.
-2. **Talk it through with you** (the creation chat): follow the existing lesson structure or design one from a book, what each source is for, how exercises and fluency checks work for this subject, languages, how far Claude's own knowledge may go beyond the materials. You approve the syllabus before anything gets written.
-3. **Ingest** the materials into Markdown with page anchors, using whatever extraction tool you prefer (or Claude Code's own PDF reading as the universal fallback). It checks extraction quality and reads the real page wherever the extracted text is doubtful.
-4. **Write one skill per unit** with subagents (goal, sources, the spine to derive, misconceptions, milestones with targeted questions, a judged fluency task), then **review** each one with a fresh subagent.
-5. **Validate and finalize**: the repository turns into a classroom.
+1. Instale o [Node.js](https://nodejs.org) 20+ e o Claude Code.
+2. Abra esta pasta no Claude Code (`claude` num terminal dentro dela, ou o app desktop).
+3. Diga oi. Na primeira vez, o tutor pergunta em que idioma você quer estudar (português ou inglês) e faz uma breve apresentação.
 
-Open a new chat and say hello: unit 0 (onboarding) starts.
+## Como funciona
 
-## What's in the skeleton
+- **Uma unidade por chat.** Quando uma unidade termina, abra um chat novo (ou digite `/clear`) e diga oi: a próxima começa. Pode parar a qualquer momento; o próximo chat retoma de onde você parou.
+- **Quem pensa é você.** O tutor pergunta antes de explicar, porque o que você produz é o que fica. Quando quiser uma resposta direta, diga "só me fala".
+- **Papel e planilha.** Lançamentos e contas à mão vão por foto; planilhas, pelo arquivo ou por um print.
+- **Fluências.** Quase toda unidade termina com uma tarefa nova que você faz sozinho. Na contabilidade, é lançar as transações de uma empresa nova e fechar os demonstrativos. Nas unidades quantitativas, é um problema com números novos, que o tutor resolve antes para conferir. Um segundo Claude, que não deu a aula, avalia contra uma condição fixa. Não passar nunca trava o curso.
+- **Práticas.** Unidades inteiras de exercício:
+  - os casos Relic Spotter, Plainview e Atlas;
+  - a lista de matemática financeira da ITA;
+  - o projeto de valuation em três partes;
+  - as perguntas de entrevista de IB.
+- **Resumos.** Cada unidade deixa um resumo em `notes/`, com onde você tropeçou e o que revisar.
+- **Comandos:** `/language` troca o idioma; `/revisit` reconstrói de memória uma unidade passada, começando pelas mais fracas.
+- **Seus dados ficam aqui.** Progresso (`course/state.json`), as notas do tutor sobre você (`course/learner.md`) e seus resumos (`notes/`) são locais e não vão para o git.
 
-The **engine** is fixed and tested. The builder doesn't rewrite it:
+## Pré-requisitos
 
-| Path | Role |
-|---|---|
-| `.claude/hooks/session-start.js` | Injects the course state (classroom) or the build progress (build) into every new chat. |
-| `.claude/hooks/prompt.js` | Safety net: registers a reopened chat the client didn't announce. |
-| `.claude/hooks/guard.js` | In classroom mode, keeps a lesson chat from rewriting the course. |
-| `.claude/scripts/course.js` | The progress CLI: milestones, notes, fluency judging, conclude, validate, finalize, modes. |
-| `.claude/evaluator/rubric.md` | Instructions for the fluency judge, a separate `claude -p` run that never saw the lesson. |
-| `.claude/skills/tutor/` | How the tutor teaches: Socratic method, question types, giving in when asked, closing. |
-| `.claude/skills/lesson-0/` | Onboarding: maps the learner's background, goals and preferred style into the learner notes. |
-| `.claude/skills/unit-summary/` | The end-of-unit summary the learner keeps. |
-| `.claude/skills/language/`, `revisit/` | `/language` (pt/en) and `/revisit` (spaced reconstruction of past units). |
+- Álgebra do ensino médio: porcentagem, potências, progressões geométricas
+- Planilha eletrônica (Excel ou Google Sheets) no nível básico: fórmulas e referências
+- Inglês de leitura (a maior parte dos livros e slides está em inglês)
 
-The **builder** lives in `CLAUDE.md` (build mode) and `.builder/`:
+## Unidades
 
-| Path | Role |
-|---|---|
-| `CLAUDE.md` | The builder's protocol: phases, the creation chat's decisions, rules. |
-| `.builder/guide/ingestion.md` | The extraction contract (page anchors, catalog), the routes (local GPU extractor → text layer → vision in small batches) and quality checks. |
-| `.builder/scripts/build.js` | Builder tools that spend no tokens: PDF outlines for the survey, text-layer extraction, mechanical extract checks (KaTeX, ligatures, torn formulas), the local-extractor probe/installer, and a token-usage report from the session logs. |
-| `.builder/extractor/` | The optional local GPU extractor: model registry (`models.json`, no model chosen yet) and the runner contract. |
-| `.claude/agents/` | Builder subagents, all on Sonnet: `transcriber`, `lesson-writer`, `reviewer` (two or three units per review), `animation-writer` (designs one unit's animations) and `animator` (renders them). The first chat, the orchestrator/builder, is the only Opus run: it decides with the creator, checks coherence and delegates to them. |
-| `.builder/guide/syllabus.md` | `course.json` and `map.json` schemas, unit sizing. |
-| `.builder/guide/lesson-authoring.md` | How to write a unit skill that teaches well. |
-| `.builder/guide/review.md` | The reviewer's checklist. |
-| `.builder/guide/plan.md` | `plan.json`, the builder's memory across chats. |
-| `.builder/templates/` | Unit skill, references, classroom `CLAUDE.md`, course README. |
+| Id | Título | O que cobre |
+|---|---|---|
+| 0 | Boas-vindas | Como o curso funciona; seu histórico, objetivos e ritmo. |
+| **1** | **Contabilidade** | |
+| 1.1 | Para que servem os relatórios e a equação do balanço | Usuários da informação, BP e a identidade A = P + PL; toda transação mantém a equação. |
+| 1.2 | Débito e crédito: as partidas dobradas | Razonetes, regras de débito e crédito, balancete. |
+| 1.3 | Receitas, despesas e regime de competência | Competência × caixa, DRE dedutiva, lucro e PL. |
+| P1 | Prática — Relic Spotter, partes 1 a 3 | Lançar as transações de abertura de uma empresa real em miniatura. |
+| 1.4 | Lançamentos de ajuste e depreciação | Diferimentos, apropriações, depreciação. |
+| P2 | Prática — Relic Spotter, parte 4 | Ajustes de fim de período no caso. |
+| 1.5 | Fechamento e as demonstrações financeiras | Encerramento das contas de resultado, ciclo contábil completo. |
+| 1.6 | A DFC: operação, investimento e financiamento | Classificar fluxos; método direto. |
+| 1.7 | A DFC pelo método indireto e o EBITDA | Ponte lucro → caixa, capital de giro, EBITDA e seus limites. |
+| 1.8 | Análise por índices | Rentabilidade, giro, liquidez, alavancagem, DuPont. |
+| P3 | Prática — Caso Plainview | Diagnóstico completo de uma empresa por índices. |
+| 1.9 | Contabilidade no Brasil: tributos, JCP e BR × US GAAP | Regimes (real, presumido, Simples), IR/CSLL, PIS/COFINS, imposto diferido, JCP e dividendo mínimo. |
+| 1.10 | Leases, IFRS 16 e EBITDA ajustado | Arrendamento como dívida, o efeito nos 3 demonstrativos, como corrigir o EBITDA. |
+| P4 | Prática — Case Atlas (integrado) | Montar e ligar os 3 demonstrativos de uma indústria. |
+| **2** | **Finanças para gestores** | |
+| 2.1 | Lucro é estimativa; caixa é realidade | Hipóteses e vieses nos números, por que lucro ≠ caixa. |
+| 2.2 | Custos: fixo, variável, margem de contribuição e ponto de equilíbrio | Comportamento de custos, análise custo-volume-lucro, alavancagem operacional. |
+| 2.3 | Decidir com informação relevante e formar preço | Custo relevante, fazer × comprar, pedido especial, preço por custo total e por mercado. |
+| 2.4 | Orçamento e controle | Orçamento mestre, de vendas a caixa; orçado × realizado. |
+| 2.5 | Capital de giro e ciclo de caixa | PMR, PME, PMP, ciclo operacional e de caixa, as alavancas do gestor. |
+| 2.6 | Planejamento financeiro de curto prazo | Projetar necessidade de caixa, casamento de prazos, formas de financiar o giro. |
+| 2.7 | ROI e os indicadores para decidir | ROI, ROE × ROIC, que indicador usar em cada decisão. |
+| **3** | **Matemática financeira** | |
+| 3.1 | O valor do dinheiro no tempo: juros simples e compostos | Linha do tempo, as três regras de "viagem no tempo", capitalização. |
+| 3.2 | Taxas: equivalentes, nominal × efetiva, real × nominal, CDI e 252 dias úteis | Equivalência, Fisher, taxa over, as convenções brasileiras. |
+| 3.3 | Séries uniformes e perpetuidades | Anuidades, perpetuidade com crescimento (Gordon). |
+| 3.4 | VPL, TIR e payback | Taxa de desconto, TMA, VPL × taxa, TIR, payback simples e descontado. |
+| 3.5 | Sistemas de amortização: SAC × Price | Tabelas, juros × amortização, custo efetivo. |
+| 3.6 | Duration e sensibilidade a juros | Duration de Macaulay e modificada, marcação a mercado (a introdução: o resto fica na F2). |
+| P5 | Prática — Lista de matemática financeira da ITA | Questões da lista não usadas na fluência das aulas. |
+| **4** | **Corporate finance** | |
+| 4.1 | Decisões de investimento e a lei do preço único | Arbitragem, regra do VPL, quando a TIR engana, projetos excludentes e restrição de recursos. |
+| 4.2 | Orçamento de capital: do lucro projetado ao fluxo de caixa livre | Lucro incremental, FCF, capital de giro, análise de sensibilidade e cenários. |
+| 4.3 | Quanto vale uma ação | Modelo de dividendos, payout total, FCF da firma, comparáveis. |
+| 4.4 | Risco e custo de capital | Prêmio de risco, beta, CAPM aplicado, custo da dívida e de um projeto. |
+| 4.5 | Estrutura de capital num mercado perfeito (MM) | MM I e II, a alavancagem não cria valor sem fricções. |
+| 4.6 | Dívida, impostos e o custo da dificuldade financeira | Benefício fiscal, teoria do trade-off. |
+| 4.7 | Política de dividendos e recompra | Dividendos × recompra, impostos, JCP no Brasil, sinalização. |
+| 4.8 | Avaliação com alavancagem: WACC, APV e FTE | Os três métodos e quando cada um serve. |
+| 4.9 | Modelagem financeira: um caso completo | Plano de negócios → modelo → custo de capital → valor → sensibilidade. |
+| **5** | **Valuation** | |
+| 5.1 | Como se cria valor: ROIC, crescimento e caixa | A fórmula dos value drivers; crescer só cria valor com ROIC > custo de capital. |
+| 5.2 | Modelos de valuation: DCF da firma, lucro econômico e APV | DCF da firma (enterprise DCF), lucro econômico, do valor da firma ao do acionista. |
+| 5.3 | Reorganizando os demonstrativos: NOPAT e capital investido | Operacional × não operacional, FCF da firma. |
+| 5.4 | Analisando o desempenho | Árvore do ROIC, crescimento, saúde financeira. |
+| 5.5 | Projetando o desempenho | Receita → custos → balanço → FCF; consistência. |
+| 5.6 | Valor terminal | Fórmula dos value drivers × Gordon; o peso do valor terminal. |
+| 5.7 | Custo de capital no Brasil | WACC, risco-país, taxa real × NTN-B, nominal × real. |
+| 5.8 | Do valor da firma ao valor por ação | Ponte EV → equity, dívida e equivalentes, opções, análise de resultados. |
+| 5.9 | Múltiplos e transações precedentes | EV/EBITDA, P/L, escolha de pares, precedentes. |
+| 5.10 | Soma das partes | Conglomerados, desconto de holding. |
+| P6 | Projeto I — escolher a empresa e reorganizar os demonstrativos | Planilha: NOPAT, capital investido, ROIC histórico. |
+| P7 | Projeto II — projeção e custo de capital | Premissas, FCF projetado, WACC. |
+| P8 | Projeto III — valor, múltiplos e sensibilidade | Valor por ação, conferência por múltiplos, tabela de sensibilidade, tese em uma página. |
+| **6** | **Prática de entrevista de IB (opcional)** | |
+| P9 | Entrevista — contabilidade | Perguntas técnicas de contabilidade do Red Book e do 400 IB Questions: os três demonstrativos ligados, depreciação, impostos diferidos. |
+| P10 | Entrevista — valuation e DCF | Perguntas de valuation: DCF, WACC, valor terminal, múltiplos, ponte EV → equity. |
+| P11 | Entrevista — M&A e LBO | Perguntas de M&A (acréscimo e diluição, sinergias) e de LBO (estrutura, retorno do fundo). |
 
-The **content** the builder generates: `course/course.json`, `course/map.json`, `materials/` (raw files, extracts, `index.json`), `.claude/skills/lesson-<id>/`, the course `README.md`, and `.builder/plan.json`.
+## Materiais
 
-## Modes
+- **Introduction to Financial Accounting** — Wharton (Brian Bushee). Slides das quatro semanas, o relatório anual da 3M usado nos casos e a solução do caso Relic Spotter. Principal da contabilidade.
+- **Contabilidade Básica**, 10ª ed. — José Carlos Marion. O vocabulário e o padrão brasileiros.
+- **Financial Intelligence**, ed. revista — Berman e Knight. Principal de finanças para gestores.
+- **Cost Accounting for Dummies** — Kenneth Boyd. Custos, orçamento e preço.
+- **Corporate Finance** — Berk e DeMarzo. Principal de corporate finance; matemática financeira e giro de apoio.
+- **Valuation** — McKinsey & Company (Koller, Goedhart e Wessels). Principal de valuation.
+- **Treinamento ITA Finance 2026** — os três demonstrativos e o Case Atlas, matemática financeira (material, lista e gabarito), IFRS 16, EBITDA ajustado e ROIC.
+- **Matemática financeira básica** — aulas 01 a 07 (falta a aula 04).
+- **Apostila Poli Finance 2022.1** e os guias internos da ITA Finance (ROE × ROIC, payout, soma das partes, TIR real × NTN-B).
+- Notas do **Damodaran** sobre custo de capital e múltiplos; **Investment Banking** — Rosenbaum e Pearl.
+- **The Red Book** e **The 400 IB Questions & Answers**. Módulo de entrevista.
 
-```
-build      CLAUDE.md = builder        guard off        course is being written
-classroom  CLAUDE.md = tutor          guard on         course is being taught
-```
+## Mudar o curso
 
-`course.js finalize` goes from build to classroom (only if `validate` passes). To change a finished course, type `! node .claude/scripts/course.js mode build` in Claude Code and open a new chat. Learner progress is kept, keyed by unit id.
+Os arquivos do curso ficam somente leitura durante as aulas. Para mudar o curso (material novo, uma unidade fraca), digite `! node .claude/scripts/course.js mode build` no Claude Code e abra um chat novo: o construtor assume. Outro comando só do aluno: `! node .claude/scripts/course.js reset --yes` reinicia seu progresso (com backup).
 
-## The learner's data
+---
 
-`course/state.json` (progress), `course/learner.md` (the tutor's notes about the learner, at most seven, readable by the learner) and `notes/` (unit summaries) are local and gitignored. Nothing is sent anywhere. The only network use is Claude Code itself and the judge's `claude -p` call.
-
-## Requirements
-
-- Claude Code, with `claude` on the PATH (the fluency judge calls it).
-- Node.js 20+ (20.16 or newer for the builder tools).
-- For building: `npm install --prefix .builder/scripts` once (pdf.js and KaTeX; the classroom needs neither).
-- Optional, for building: an NVIDIA GPU with about 6 GB of VRAM runs the local extractor, which reads scanned or formula-heavy pages without spending tokens. The builder detects it and offers to install it (PyTorch + model weights, a few GB, shared by every course on the machine in `~/.trail-creator/`). Without it, pages the text layer gets wrong are transcribed by Claude in small batches.
-
-## CLI reference
-
-```
-node .claude/scripts/course.js status [--json]
-node .claude/scripts/course.js language <pt|en>  |  name "<name>"
-node .claude/scripts/course.js milestone <unit> <id>
-node .claude/scripts/course.js note <key> "<text>"  |  note <key> --delete
-node .claude/scripts/course.js evaluate <unit> [--transcript <path>]
-node .claude/scripts/course.js fluency <unit> skip
-node .claude/scripts/course.js conclude <unit> [--force]
-node .claude/scripts/course.js goto <unit>
-node .claude/scripts/course.js validate  |  finalize
-node .claude/scripts/course.js mode build|classroom      (learner only)
-node .claude/scripts/course.js reset --yes               (learner only)
-```
-
-Builder tools (build mode):
-
-```
-node .builder/scripts/build.js outline <pdf>...                       structure for the survey (no tokens)
-node .builder/scripts/build.js text <pdf> --slug s [--pages 1-12,40-88]   text-layer extract
-node .builder/scripts/build.js check <extract.md>... [--cap 6]          flags + the visual sample
-node .builder/scripts/build.js probe                                   local GPU extractor: ready | installable | no-model | unavailable
-node .builder/scripts/build.js install-extractor --plan | --yes
-node .builder/scripts/build.js local <pdf> --slug s [--pages …]         extract with the local model (resumable)
-node .builder/scripts/build.js usage [<session.jsonl>] [--list]         where a build's tokens went
-```
+Feito com trail-creator.
