@@ -1,6 +1,6 @@
 {
   "phase": "writing",
-  "updated_at": "2026-12-13T21:17:09.126Z",
+  "updated_at": "2026-12-13T21:18:06.822Z",
   "creator_source_dir": "/home/nicolas-mosquera/Trilhas-Financas-e-Business/_extracoes/Trilha-B1-Como-Funcionam-os-Negocios (extrações); PDFs já em materials/raw/",
   "decisions": {
     "structure": "design-from-book (híbrido): ementa desenhada pela estrutura dos materiais e aprovada como está em 2026-12-13 (.builder/work/ementa-proposta.md). Ordem: receber e pagar → documento fiscal e giro → pessoas, forma jurídica e quebra → comex e operações → impostos → lentes → empreender (opcional). Sempre Brasil × EUA.",
@@ -274,9 +274,9 @@
     {
       "id": "5.6",
       "title": "Imposto de renda corporativo: EUA × Brasil",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita (5 marcos). Fluência: Distribuidora Pedra Azul, lucro real × presumido em 2 anos (equilíbrio 9,06%). crs-corp p.9 Tabela 1 \"(20018)\" = 2018; METR EUA 3,7/6/7,1% (medidas diferentes, explicado). Lado brasileiro fora do material; imposto estadual dedutível na base federal e METR alta no Brasil por falta de expensing marcados como fora do material/inferência."
     },
     {
       "id": "P2",

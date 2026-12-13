@@ -556,7 +556,13 @@
       "title": "Imposto de renda corporativo: EUA × Brasil",
       "kind": "lesson",
       "module": "5",
-      "milestones": [],
+      "milestones": [
+        "nominal-e-efetiva",
+        "dupla-tributacao",
+        "depreciacao-acelerada",
+        "obbba",
+        "irpj-csll-real-presumido"
+      ],
       "fluency": true,
       "sources": [
         "crs-corp pp.1-22",
