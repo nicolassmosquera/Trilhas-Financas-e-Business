@@ -1,6 +1,6 @@
 {
   "phase": "writing",
-  "updated_at": "2026-12-13T21:21:30.866Z",
+  "updated_at": "2026-12-13T21:24:16.192Z",
   "creator_source_dir": "/home/nicolas-mosquera/Trilhas-Financas-e-Business/_extracoes/Trilha-B1-Como-Funcionam-os-Negocios (extrações); PDFs já em materials/raw/",
   "decisions": {
     "structure": "design-from-book (híbrido): ementa desenhada pela estrutura dos materiais e aprovada como está em 2026-12-13 (.builder/work/ementa-proposta.md). Ordem: receber e pagar → documento fiscal e giro → pessoas, forma jurídica e quebra → comex e operações → impostos → lentes → empreender (opcional). Sempre Brasil × EUA.",
@@ -281,9 +281,9 @@
     {
       "id": "P2",
       "title": "Prática — a carga tributária de um produto",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita (6 marcos). Fluência: aparelho de pressão com redução de 60% e saldo credor no fabricante. Alíquotas atuais (ICMS 18%, PIS/COFINS 10%, IPI 10%) e referência 27% são premissas arredondadas, avisadas. EUA: estados hipotéticos X (7%) e Y (0%). Marcos e fluência compartilham a estrutura por design (prática integradora), com produto/números/twist novos — revisor avalia."
     },
     {
       "id": "6.1",

@@ -582,7 +582,14 @@
       "title": "Prática — a carga tributária de um produto",
       "kind": "practice",
       "module": "5",
-      "milestones": [],
+      "milestones": [
+        "cadeia-e-premissas",
+        "brasil-hoje",
+        "brasil-reforma",
+        "fornecedor-do-simples",
+        "eua-com-e-sem-sales-tax",
+        "quem-paga-a-conta"
+      ],
       "fluency": true,
       "sources": [
         "os materiais do módulo"
