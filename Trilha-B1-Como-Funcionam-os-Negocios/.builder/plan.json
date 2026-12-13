@@ -1,6 +1,6 @@
 {
   "phase": "writing",
-  "updated_at": "2026-12-13T21:27:22.126Z",
+  "updated_at": "2026-12-13T21:28:56.584Z",
   "creator_source_dir": "/home/nicolas-mosquera/Trilhas-Financas-e-Business/_extracoes/Trilha-B1-Como-Funcionam-os-Negocios (extrações); PDFs já em materials/raw/",
   "decisions": {
     "structure": "design-from-book (híbrido): ementa desenhada pela estrutura dos materiais e aprovada como está em 2026-12-13 (.builder/work/ementa-proposta.md). Ordem: receber e pagar → documento fiscal e giro → pessoas, forma jurídica e quebra → comex e operações → impostos → lentes → empreender (opcional). Sempre Brasil × EUA.",
@@ -316,9 +316,9 @@
     {
       "id": "6.5",
       "title": "Jogos competitivos: guerra de preços, entrada e cooperação",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita (5 marcos). Fluência: Cervejaria Serra × Brew & Co., entrada pequena × grande, árvore de 3 ações. besanko p.277 Eq.10.1 ausente no extrato (reconstruída e conferida); greenwald p.157 em branco no PDF; Nintendo pp.251-260 não usado. CADE/Lei 12.529, cimento, Sherman/FTC, Ethyl (anulado 1984), Brooke Group fora do material, de memória. PARA O REVISOR: a fluência usa entrada pequena × grande, que as milestones não ensinam explicitamente (só credibilidade/retroindução) — avaliar se é justo."
     },
     {
       "id": "6.6",
@@ -330,7 +330,7 @@
     {
       "id": "6.7",
       "title": "Economia de plataformas e unit economics",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
       "notes": ""
     },

@@ -680,7 +680,13 @@
       "title": "Jogos competitivos: guerra de preços, entrada e cooperação",
       "kind": "lesson",
       "module": "6",
-      "milestones": [],
+      "milestones": [
+        "dilema-do-prisioneiro",
+        "jogo-repetido-e-tit-for-tat",
+        "cooperacao-tacita-e-antitruste",
+        "comprometimento",
+        "dissuasao-de-entrada"
+      ],
       "fluency": true,
       "sources": [
         "greenwald pp.140-173, 235-274",
@@ -711,7 +717,13 @@
       "title": "Economia de plataformas e unit economics",
       "kind": "lesson",
       "module": "6",
-      "milestones": [],
+      "milestones": [
+        "dois-lados-ovo-galinha",
+        "take-rate",
+        "cac-ltv-payback",
+        "metricas-saas",
+        "crescer-cria-valor"
+      ],
       "fluency": true,
       "sources": [
         "helmer pp.41-50",
