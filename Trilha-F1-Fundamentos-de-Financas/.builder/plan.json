@@ -481,9 +481,9 @@
     {
       "id": "P8",
       "title": "Projeto III — valor, múltiplos e sensibilidade",
-      "status": "planned",
+      "status": "reviewed",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita e revisada pelo orquestrador (sem reviewer, por decisão do criador). Marcos: valor-continuo-e-dcf, valor-por-acao, conferencia-por-multiplos (sensibilidade e tese viraram a fluência). Nenhum número de mercado no skill; pares e fontes marcados fora do material. Lacunas: página das opções de ações da Ambev e das pensões da Embraer não localizadas (o aluno procura)."
     },
     {
       "id": "P9",
@@ -502,9 +502,9 @@
     {
       "id": "P11",
       "title": "Entrevista — M&A e LBO",
-      "status": "planned",
+      "status": "reviewed",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita e revisada pelo orquestrador (sem reviewer, por decisão do criador). Marcos merger-model e lbo. Fluência: 6 perguntas (redbook pp.83, 85, 100, 101; ib400 p.137, pp.160-161); contas conferidas (P/L pago 15,6x < 20x: acretiva; sinergias 75 × 30; 3x em 5 anos ≈ 24,6%). Segunda tentativa: 5 (redbook pp.101, 97, 85, 99; ib400 pp.145, 154). Ideko da 4.9 citado com os números do skill da 4.9 (conferido). Última unidade: o Next fecha a trilha."
     }
   ],
   "known_issues": [

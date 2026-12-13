@@ -978,10 +978,9 @@
       "kind": "practice",
       "module": "5",
       "milestones": [
+        "valor-continuo-e-dcf",
         "valor-por-acao",
-        "conferencia-por-multiplos",
-        "sensibilidade",
-        "tese"
+        "conferencia-por-multiplos"
       ],
       "fluency": true,
       "sources": [
