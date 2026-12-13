@@ -1,6 +1,6 @@
 {
   "phase": "writing",
-  "updated_at": "2026-12-13T21:18:06.822Z",
+  "updated_at": "2026-12-13T21:18:29.733Z",
   "creator_source_dir": "/home/nicolas-mosquera/Trilhas-Financas-e-Business/_extracoes/Trilha-B1-Como-Funcionam-os-Negocios (extrações); PDFs já em materials/raw/",
   "decisions": {
     "structure": "design-from-book (híbrido): ementa desenhada pela estrutura dos materiais e aprovada como está em 2026-12-13 (.builder/work/ementa-proposta.md). Ordem: receber e pagar → documento fiscal e giro → pessoas, forma jurídica e quebra → comex e operações → impostos → lentes → empreender (opcional). Sempre Brasil × EUA.",
@@ -267,9 +267,9 @@
     {
       "id": "5.5",
       "title": "Sales tax estadual e o caso Wayfair",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita (5 marcos). Fluência: Atelier Pinho, registro em 4 estados com contagem do marketplace. tf-sales Louisiana 10,13% (tabela p.3) × 10,11% (texto p.6); extrato wayfair com cabeçalho/rodapé web. Marketplace facilitator e limites estaduais fora do material. Fonte extra lc214 pp.10-12 (art. 22) adicionada ao map."
     },
     {
       "id": "5.6",

@@ -542,12 +542,19 @@
       "title": "Sales tax estadual e o caso Wayfair",
       "kind": "lesson",
       "module": "5",
-      "milestones": [],
+      "milestones": [
+        "estagio-unico-e-use-tax",
+        "nexus-antes-e-depois",
+        "patchwork-e-pyramiding",
+        "seguir-o-dinheiro-e-o-documento",
+        "destino-nos-dois-paises"
+      ],
       "fluency": true,
       "sources": [
         "wayfair pp.1-27",
         "tf-sales pp.1-9",
-        "tf-index pp.1-137 (partes)"
+        "tf-index pp.1-137 (partes)",
+        "lc214 pp.10-12 (art. 22)"
       ],
       "covers": "Imposto no consumo final, nexus econômico, alíquotas por estado e município, o marketplace facilitator"
     },
