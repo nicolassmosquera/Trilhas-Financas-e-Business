@@ -1,0 +1,802 @@
+{
+  "version": 1,
+  "modules": [
+    {
+      "id": "1",
+      "title": "Receber e pagar"
+    },
+    {
+      "id": "2",
+      "title": "O documento fiscal e o capital de giro"
+    },
+    {
+      "id": "3",
+      "title": "Pessoas, forma jurídica e quebra"
+    },
+    {
+      "id": "4",
+      "title": "Comércio exterior e operações"
+    },
+    {
+      "id": "5",
+      "title": "Impostos: Brasil × EUA"
+    },
+    {
+      "id": "6",
+      "title": "As lentes de análise"
+    },
+    {
+      "id": "7",
+      "title": "Empreender (leituras)"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "0",
+      "title": "Boas-vindas",
+      "kind": "onboarding",
+      "module": null,
+      "milestones": [
+        "welcome",
+        "how-it-works",
+        "background",
+        "goals-and-pace"
+      ],
+      "fluency": false
+    },
+    {
+      "id": "1.1",
+      "title": "O mapa dos pagamentos: quem move o dinheiro",
+      "kind": "lesson",
+      "module": "1",
+      "milestones": [
+        "bancos-e-instituicoes-de-pagamento",
+        "arranjo-e-instituidor",
+        "seguir-o-dinheiro-entre-bancos",
+        "meios-de-pagamento-por-volume",
+        "mapa-lado-a-lado"
+      ],
+      "fluency": true,
+      "sources": [
+        "fed-ps pp.1-3",
+        "fb-tec pp.1-89 (partes)",
+        "bcb-ip pp.1-2",
+        "bcb-150 pp.1-36 (partes)"
+      ],
+      "covers": "Bancos, instituições de pagamento, arranjos, câmaras de liquidação, reservas no BC; os meios de pagamento por volume, BR × EUA"
+    },
+    {
+      "id": "1.2",
+      "title": "Pagamento instantâneo: Pix × FedNow e RTP",
+      "kind": "lesson",
+      "module": "1",
+      "milestones": [
+        "tres-partes-e-dict",
+        "lbtr-e-sistema-spi",
+        "seguir-um-pix-de-r-100",
+        "quem-paga-a-conta",
+        "por-que-pegou-e-o-zelle"
+      ],
+      "fluency": true,
+      "sources": [
+        "pix-reg pp.1-81 (partes)",
+        "pix-gestao pp.1-27",
+        "spi pp.1-22",
+        "fednow-faq pp.1-9",
+        "fednow pp.1-4",
+        "crs-fednow pp.1-4",
+        "rtp pp.1-3"
+      ],
+      "covers": "DICT, SPI, liquidação bruta em tempo real, quem paga a conta; por que o Pix pegou e o FedNow não; Zelle. Marco: seguir um Pix de R$ 100"
+    },
+    {
+      "id": "1.3",
+      "title": "Débito recorrente: Pix Automático e ACH",
+      "kind": "lesson",
+      "module": "1",
+      "milestones": [
+        "autorizacao-e-quem-puxa",
+        "pix-automatico-de-100",
+        "quando-o-debito-falha",
+        "ach-de-100",
+        "espinha-do-b2b-e-o-cheque"
+      ],
+      "fluency": true,
+      "sources": [
+        "pix-auto pp.1-51 (partes)",
+        "ach pp.1-10",
+        "ach-vol pp.1-2"
+      ],
+      "covers": "Autorização, agendamento e liquidação em lote; o ACH como espinha do B2B e da folha nos EUA; o cheque que ainda existe"
+    },
+    {
+      "id": "1.4",
+      "title": "O boleto, do registro à liquidação",
+      "kind": "lesson",
+      "module": "1",
+      "milestones": [
+        "o-problema-da-cobranca",
+        "registro-e-codigo-de-barras",
+        "seguir-um-boleto-de-100",
+        "compensacao-float-e-excecoes",
+        "invoice-nos-eua"
+      ],
+      "fluency": true,
+      "sources": [
+        "fb-cobranca pp.1-39",
+        "fb-pcr pp.1-5"
+      ],
+      "covers": "Cobrança registrada, código de barras, CIP/Nuclea, compensação, float; a *invoice* paga por ACH ou cheque. Marco: seguir um boleto de R$ 100"
+    },
+    {
+      "id": "1.5",
+      "title": "Cartão: o arranjo de quatro partes",
+      "kind": "lesson",
+      "module": "1",
+      "milestones": [
+        "as-partes-do-arranjo",
+        "seguir-uma-compra-de-r-100",
+        "mdr-intercambio-bandeira",
+        "subcredenciador-e-o-pequeno-lojista",
+        "prazo-e-parcelamento",
+        "antecipacao-de-recebiveis"
+      ],
+      "fluency": true,
+      "sources": [
+        "visa pp.5-35",
+        "ma pp.8-37",
+        "bcb-cartoes pp.1-29",
+        "cmn-4734 pp.1-8"
+      ],
+      "covers": "Emissor, credenciadora, bandeira, subcredenciador; MDR, intercâmbio, taxa de bandeira; prazo de liquidação e antecipação de recebíveis. Marco: seguir uma compra de R$ 100 no crédito"
+    },
+    {
+      "id": "1.6",
+      "title": "Quem fica com quanto: intercâmbio e o Durbin Amendment",
+      "kind": "lesson",
+      "module": "1",
+      "milestones": [
+        "teto-do-debito",
+        "isentos-e-o-que-o-fed-mediu",
+        "roteamento",
+        "como-a-bandeira-ganha",
+        "brasil-e-seguir-o-dinheiro"
+      ],
+      "fluency": true,
+      "sources": [
+        "reg-ii pp.1-25 (partes)",
+        "reg-ii-rep pp.1-48 (partes)",
+        "visa pp.67-86 (partes)"
+      ],
+      "covers": "O teto do intercâmbio no débito americano, bancos isentos, roteamento; o modelo econômico das bandeiras"
+    },
+    {
+      "id": "1.7",
+      "title": "Crédito ao consumidor: score, Cadastro Positivo e BNPL",
+      "kind": "lesson",
+      "module": "1",
+      "milestones": [
+        "biro-e-score",
+        "positivo-x-negativo",
+        "seguir-o-dinheiro-parcelado",
+        "seguir-o-dinheiro-bnpl",
+        "quem-carrega-o-risco"
+      ],
+      "fluency": true,
+      "sources": [
+        "cad-pos pp.1-36",
+        "crs-score pp.1-23",
+        "bnpl-uso pp.1-35 (partes)",
+        "bnpl-mkt pp.1-15"
+      ],
+      "covers": "Birôs, score positivo × negativo, FICO; parcelado sem juros brasileiro × BNPL americano"
+    },
+    {
+      "id": "P1",
+      "title": "Prática — o fluxo de pagamentos de uma empresa nova",
+      "kind": "practice",
+      "module": "1",
+      "milestones": [
+        "mix-de-recebimento",
+        "taxa-por-meio",
+        "calendario-e-giro",
+        "antecipar-ou-emprestar",
+        "pagar-devolver-contestar"
+      ],
+      "fluency": true,
+      "sources": [
+        "os materiais do módulo"
+      ],
+      "covers": "Desenhar, para um e-commerce que vende no Brasil e nos EUA, por onde entra o dinheiro, quanto fica no caminho e em quantos dias"
+    },
+    {
+      "id": "2.1",
+      "title": "NF-e × invoice: o que o documento fiscal carrega",
+      "kind": "lesson",
+      "module": "2",
+      "milestones": [
+        "a-nf-e-so-vale-autorizada",
+        "chave-de-acesso",
+        "campos-do-documento",
+        "eventos-e-manifestacao",
+        "seguir-a-nf-e-de-venda"
+      ],
+      "fluency": true,
+      "sources": [
+        "moc pp.16-48",
+        "nt-ibs pp.1-96 (partes)"
+      ],
+      "covers": "Autorização pela SEFAZ, chave de acesso, DANFE, eventos (cancelamento, manifestação); a invoice privada e o EDI nos EUA. Marco: seguir uma NF-e de venda"
+    },
+    {
+      "id": "2.2",
+      "title": "Financiar o giro: duplicata, desconto, FIDC e factoring",
+      "kind": "lesson",
+      "module": "2",
+      "milestones": [
+        "da-nota-a-duplicata",
+        "duplicata-escritural",
+        "seguir-uma-duplicata-de-r-100",
+        "quem-financia-o-giro",
+        "custo-e-ciclo-de-caixa"
+      ],
+      "fluency": true,
+      "sources": [
+        "duplicata pp.1-4",
+        "bcb-ref pp.1-117 (partes: crédito às empresas e mercado de capitais)",
+        "anbima (xlsx)"
+      ],
+      "covers": "Duplicata escritural, desconto e antecipação, FIDC, factoring; quem financia o giro no Brasil"
+    },
+    {
+      "id": "2.3",
+      "title": "O giro nos EUA: crédito bancário, ABS e private credit",
+      "kind": "lesson",
+      "module": "2",
+      "milestones": [
+        "mapa-do-giro-americano",
+        "linha-rotativa-abl",
+        "commercial-paper-e-abs",
+        "seguir-100-dolares",
+        "private-credit-e-riscos"
+      ],
+      "fluency": true,
+      "sources": [
+        "sifma pp.39-72",
+        "fed-fsr pp.6-37 (partes)"
+      ],
+      "covers": "Linhas rotativas, commercial paper, ABS, o crescimento do private credit; por que o mercado de capitais pesa mais lá"
+    },
+    {
+      "id": "3.1",
+      "title": "A folha de pagamento: eSocial × payroll americano",
+      "kind": "lesson",
+      "module": "3",
+      "milestones": [
+        "quem-retem-e-quem-paga",
+        "encargos-clt-e-provisoes",
+        "custo-nos-eua",
+        "custo-total-r10mil-e-us10mil",
+        "seguir-o-dinheiro-e-o-documento"
+      ],
+      "fluency": true,
+      "sources": [
+        "esocial pp.13-40",
+        "irs15 pp.11-35 (partes)"
+      ],
+      "covers": "CLT, encargos, FGTS, 13º e férias, eventos do eSocial; withholding, FICA, FUTA, W-2, Form 941, 401(k) e seguro-saúde. Marco: o custo total de um salário de R$ 10.000 e de US$ 10.000"
+    },
+    {
+      "id": "3.2",
+      "title": "Forma jurídica e governança: S.A. e Ltda. × Delaware",
+      "kind": "lesson",
+      "module": "3",
+      "milestones": [
+        "ltda-e-sociedade-anonima",
+        "quem-manda-e-quem-protege",
+        "seguir-o-lucro",
+        "por-que-delaware",
+        "escolher-a-forma"
+      ],
+      "fluency": true,
+      "sources": [
+        "l6404 pp.1-4, 29-55, 63-65",
+        "delaware pp.1-6"
+      ],
+      "covers": "Sociedade por ações, direitos do acionista, assembleia, administração, dividendo mínimo; C-corp e LLC, por que Delaware"
+    },
+    {
+      "id": "3.3",
+      "title": "Quando a empresa quebra: recuperação judicial × Chapter 11",
+      "kind": "lesson",
+      "module": "3",
+      "milestones": [
+        "pedido-e-suspensao",
+        "plano-e-assembleia",
+        "cram-down",
+        "dinheiro-novo",
+        "seguir-o-dinheiro"
+      ],
+      "fluency": true,
+      "sources": [
+        "l11101 pp.16-50 (arts. 47-160, partes)",
+        "ch11 pp.1-19"
+      ],
+      "covers": "Plano, assembleia de credores, stay period, classes e prioridade (art. 83), DIP financing; cram-down"
+    },
+    {
+      "id": "4.1",
+      "title": "Câmbio e comércio exterior: marco cambial × tarifas",
+      "kind": "lesson",
+      "module": "4",
+      "milestones": [
+        "marco-cambial",
+        "incoterms-e-valor-aduaneiro",
+        "seguir-o-dinheiro-br",
+        "espelho-americano",
+        "base-legal-e-disputa"
+      ],
+      "fluency": true,
+      "sources": [
+        "l14286 pp.1-10",
+        "crs-tar-auth pp.1-38 (partes)",
+        "crs-ieepa pp.1-7",
+        "crs-tar-ativas pp.1-7",
+        "chopra pp.193-226 (partes)"
+      ],
+      "covers": "Contrato de câmbio, Siscomex, Incoterms; a política tarifária americana (232, 301, IEEPA) e a disputa judicial. Marco: seguir uma importação de US$ 10.000"
+    },
+    {
+      "id": "4.2",
+      "title": "Processos de negócio e ERP: do pedido ao caixa",
+      "kind": "lesson",
+      "module": "4",
+      "milestones": [
+        "processo-e-integracao",
+        "documentos-do-pedido",
+        "seguir-os-r-100",
+        "compras-ao-pagamento",
+        "registrar-e-reportar"
+      ],
+      "fluency": true,
+      "sources": [
+        "erp pp.21-38, 69-96, 137-178"
+      ],
+      "covers": "Order-to-cash, procure-to-pay, record-to-report; como o ERP integra vendas, estoque e contabilidade"
+    },
+    {
+      "id": "4.3",
+      "title": "Produção e gargalos",
+      "kind": "lesson",
+      "module": "4",
+      "milestones": [
+        "tres-medidas",
+        "eventos-dependentes",
+        "gargalo-e-cinco-passos",
+        "do-plano-a-ordem",
+        "seguir-o-dinheiro-e-o-documento"
+      ],
+      "fluency": true,
+      "sources": [
+        "goal pp.10-346 (capítulos escolhidos pelo redator)",
+        "erp pp.97-136"
+      ],
+      "covers": "Teoria das restrições, throughput, estoque e despesa operacional; MRP e planejamento da produção"
+    },
+    {
+      "id": "4.4",
+      "title": "Supply chain: ajuste estratégico, drivers e métricas",
+      "kind": "lesson",
+      "module": "4",
+      "milestones": [
+        "cadeia-e-excedente",
+        "incerteza-implicita",
+        "ajuste-estrategico",
+        "seis-drivers",
+        "metricas-da-cadeia",
+        "seguir-o-dinheiro-e-o-documento"
+      ],
+      "fluency": true,
+      "sources": [
+        "chopra pp.22-103"
+      ],
+      "covers": "Responsividade × eficiência, os seis drivers, métricas da cadeia"
+    },
+    {
+      "id": "4.5",
+      "title": "Estoque e disponibilidade",
+      "kind": "lesson",
+      "module": "4",
+      "milestones": [
+        "lote-e-estoque-de-ciclo",
+        "estoque-de-seguranca-e-nivel-de-servico",
+        "variabilidade-e-agregacao",
+        "seguir-o-dinheiro-e-o-documento"
+      ],
+      "fluency": true,
+      "sources": [
+        "chopra pp.323-418"
+      ],
+      "covers": "Lote econômico, estoque de ciclo e de segurança, nível de serviço"
+    },
+    {
+      "id": "4.6",
+      "title": "Distribuição, e-commerce e transporte",
+      "kind": "lesson",
+      "module": "4",
+      "milestones": [
+        "desenho-da-rede",
+        "rede-certa-para-cada-produto",
+        "ultima-milha-e-frete-do-e-commerce",
+        "modais-e-custo-total",
+        "seguir-o-dinheiro-e-o-documento"
+      ],
+      "fluency": true,
+      "sources": [
+        "chopra pp.104-150, 460-503"
+      ],
+      "covers": "Redes de distribuição, última milha, modais e o custo do frete"
+    },
+    {
+      "id": "4.7",
+      "title": "Custeio para decidir: por ordem, ABC e rateio",
+      "kind": "lesson",
+      "module": "4",
+      "milestones": [
+        "custeio-por-ordem",
+        "seguir-o-dinheiro-e-o-documento",
+        "abc-pools-e-direcionadores",
+        "quando-o-metodo-muda-a-decisao",
+        "custos-de-suporte-e-comuns"
+      ],
+      "fluency": true,
+      "sources": [
+        "boyd pp.67-100, 233-274"
+      ],
+      "covers": "Custeio por ordem, ABC, custos de suporte e comuns, rentabilidade por cliente e produto"
+    },
+    {
+      "id": "5.1",
+      "title": "O sistema que está saindo e por que reformar",
+      "kind": "lesson",
+      "module": "5",
+      "milestones": [
+        "cinco-tributos",
+        "cumulatividade",
+        "guerra-fiscal-e-st",
+        "desenho-da-reforma",
+        "brasil-e-eua"
+      ],
+      "fluency": true,
+      "sources": [
+        "ec132 pp.1-30 (partes: art. 156-A p.4, art. 195 p.11, art. 153 p.3)",
+        "ref-pr pp.1-25"
+      ],
+      "covers": "ICMS, ISS, PIS, COFINS e IPI; cumulatividade, guerra fiscal, substituição tributária; o desenho do IVA dual (IBS + CBS) e do Imposto Seletivo"
+    },
+    {
+      "id": "5.2",
+      "title": "Como funciona o IVA dual",
+      "kind": "lesson",
+      "module": "5",
+      "milestones": [
+        "fato-gerador-e-local",
+        "base-e-aliquota",
+        "debito-credito-e-saldo",
+        "credito-financeiro",
+        "brasil-e-eua"
+      ],
+      "fluency": true,
+      "sources": [
+        "lc214 pp.1-22 (arts. 1-57)",
+        "cbs-man pp.1-51 (partes)",
+        "cbs-pr pp.1-12",
+        "lc214 pp.93-94",
+        "ref-pr pp.5-8, 19"
+      ],
+      "covers": "Fato gerador, base, alíquota de referência, não cumulatividade plena e crédito financeiro"
+    },
+    {
+      "id": "5.3",
+      "title": "Split payment e a nota fiscal da reforma",
+      "kind": "lesson",
+      "module": "5",
+      "milestones": [
+        "split-na-liquidacao",
+        "seguir-a-venda-de-100",
+        "padrao-simplificado-e-credito",
+        "campos-ibs-cbs-na-nfe",
+        "brasil-e-eua"
+      ],
+      "fluency": true,
+      "sources": [
+        "lc214 pp.16-21 (arts. 31-46)",
+        "nt-ibs pp.1-96 (partes)",
+        "moc (revisão)"
+      ],
+      "covers": "O recolhimento na liquidação financeira, os campos de IBS/CBS na NF-e. Marco: seguir uma venda de R$ 100 com split payment"
+    },
+    {
+      "id": "5.4",
+      "title": "Regimes diferenciados, Simples, Imposto Seletivo e a transição",
+      "kind": "lesson",
+      "module": "5",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "lc214 pp.39-57 (arts. 125-182), 93-114 (transição, a partir do art. 342), 114-137 (IS, arts. 409-494)",
+        "lc227 pp.1-114 (partes: o Comitê Gestor)"
+      ],
+      "covers": "Reduções de 30% e 60%, Simples e o \"por fora\", cashback, o calendário 2026–2033"
+    },
+    {
+      "id": "5.5",
+      "title": "Sales tax estadual e o caso Wayfair",
+      "kind": "lesson",
+      "module": "5",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "wayfair pp.1-27",
+        "tf-sales pp.1-9",
+        "tf-index pp.1-137 (partes)"
+      ],
+      "covers": "Imposto no consumo final, nexus econômico, alíquotas por estado e município, o marketplace facilitator"
+    },
+    {
+      "id": "5.6",
+      "title": "Imposto de renda corporativo: EUA × Brasil",
+      "kind": "lesson",
+      "module": "5",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "crs-corp pp.1-22",
+        "crs-obbba pp.1-71 (partes)"
+      ],
+      "covers": "Os 21% federais, impostos estaduais, depreciação acelerada e a OBBBA; IRPJ/CSLL e lucro real × presumido (revisão da F1 1.9)"
+    },
+    {
+      "id": "P2",
+      "title": "Prática — a carga tributária de um produto",
+      "kind": "practice",
+      "module": "5",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "os materiais do módulo"
+      ],
+      "covers": "O imposto embutido num produto vendido no Brasil (antes e depois da reforma) e nos EUA (estado com e sem sales tax)"
+    },
+    {
+      "id": "6.1",
+      "title": "As cinco forças e a análise setorial",
+      "kind": "lesson",
+      "module": "6",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "porter-5f pp.1-17",
+        "porter-cs pp.33-63",
+        "besanko pp.332-359",
+        "moat pp.13-32"
+      ],
+      "covers": "Rivalidade, entrantes, substitutos, poder de compradores e fornecedores; mapa do setor, profit pool"
+    },
+    {
+      "id": "6.2",
+      "title": "Estratégias genéricas e posicionamento",
+      "kind": "lesson",
+      "module": "6",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "porter-cs pp.64-76",
+        "besanko pp.361-409"
+      ],
+      "covers": "Custo × diferenciação × foco, \"preso no meio\", criação de valor"
+    },
+    {
+      "id": "6.3",
+      "title": "Vantagem competitiva e barreiras de entrada",
+      "kind": "lesson",
+      "module": "6",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "greenwald pp.29-74",
+        "besanko pp.62-92",
+        "moat pp.40-55"
+      ],
+      "covers": "Vantagens de oferta e de demanda, economias de escala, como medir a vantagem"
+    },
+    {
+      "id": "6.4",
+      "title": "Os 7 Powers e o fosso",
+      "kind": "lesson",
+      "module": "6",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "helmer pp.28-180 (partes)",
+        "moat pp.55-69"
+      ],
+      "covers": "Escala, rede, contraposicionamento, custo de troca, marca, recurso exclusivo, processo; quando cada poder surge"
+    },
+    {
+      "id": "6.5",
+      "title": "Jogos competitivos: guerra de preços, entrada e cooperação",
+      "kind": "lesson",
+      "module": "6",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "greenwald pp.140-173, 235-274",
+        "besanko pp.246-331 (partes)"
+      ],
+      "covers": "Dilema do prisioneiro, comprometimento, dissuasão de entrada, cooperação tácita"
+    },
+    {
+      "id": "6.6",
+      "title": "As fronteiras da empresa: fazer, comprar ou diversificar",
+      "kind": "lesson",
+      "module": "6",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "besanko pp.134-211"
+      ],
+      "covers": "Integração vertical, terceirização, contratos, diversificação"
+    },
+    {
+      "id": "6.7",
+      "title": "Economia de plataformas e unit economics",
+      "kind": "lesson",
+      "module": "6",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "helmer pp.41-50",
+        "ms-meli pp.1-72 (partes, escaneado)",
+        "conhecimento do tutor"
+      ],
+      "covers": "Take rate, efeito de rede, CAC, LTV, payback, métricas de SaaS (ARR, churn, NRR)"
+    },
+    {
+      "id": "6.8",
+      "title": "Marketing: segmento, posicionamento, marca e preço",
+      "kind": "lesson",
+      "module": "6",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "kotler pp.410-496, 751-800"
+      ],
+      "covers": "Segmentação, posicionamento, brand equity, estratégias de preço"
+    },
+    {
+      "id": "6.9",
+      "title": "Ler um 10-K e entender o negócio",
+      "kind": "lesson",
+      "module": "6",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "visa pp.5-66 (Items 1 e 1A)",
+        "shearn pp.43-194 (partes)",
+        "ey-gaap pp.1-63 (partes)"
+      ],
+      "covers": "Items 1, 1A e 7; o que perguntar sobre o negócio, o cliente e o caixa; as diferenças de GAAP × IFRS que mudam os números"
+    },
+    {
+      "id": "6.10",
+      "title": "Avaliar a gestão e a alocação de capital",
+      "kind": "lesson",
+      "module": "6",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "shearn pp.195-344 (partes)",
+        "collins (caps. sobre liderança nível 5 e o conceito do porco-espinho)"
+      ],
+      "covers": "Histórico, incentivos, alocação de capital, crescimento e M&A"
+    },
+    {
+      "id": "6.11",
+      "title": "Market sizing e o método de caso",
+      "kind": "lesson",
+      "module": "6",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "cip pp.30-97"
+      ],
+      "covers": "Estimativas de mercado, perguntas de fatores, o Ivy Case System"
+    },
+    {
+      "id": "P3",
+      "title": "Prática — Case in Point I",
+      "kind": "practice",
+      "module": "6",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "cip pp.100-123, 139-145"
+      ],
+      "covers": "Harley-Davidson, Coors e Netflix"
+    },
+    {
+      "id": "P4",
+      "title": "Prática — Case in Point II",
+      "kind": "practice",
+      "module": "6",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "cip pp.146-322 (três ou quatro casos escolhidos pelo redator)"
+      ],
+      "covers": "Casos de lucratividade, entrada em mercado e M&A"
+    },
+    {
+      "id": "P5",
+      "title": "Projeto — o modelo de negócio de uma empresa real",
+      "kind": "practice",
+      "module": "6",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "um 10-K da B2 escolhido pelo aluno",
+        "ms-meli (exemplo)"
+      ],
+      "covers": "Ler o Item 1, desenhar o modelo de negócio, as forças, o poder e o fluxo do dinheiro"
+    },
+    {
+      "id": "7.1",
+      "title": "De zero a um: monopólio, segredos e distribuição",
+      "kind": "lesson",
+      "module": "7",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "thiel pp.21-45, 61-103"
+      ],
+      "covers": "Monopólio × competição, vantagem do último a chegar, lei de potência, distribuição"
+    },
+    {
+      "id": "7.2",
+      "title": "Financiar uma startup: rodadas, diluição e preferências",
+      "kind": "lesson",
+      "module": "7",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "vc pp.6-64, 66-102"
+      ],
+      "covers": "Ações, opções, notas conversíveis, pre/post-money, pool de opções, liquidation preference e waterfall"
+    },
+    {
+      "id": "P6",
+      "title": "Prática — a tabela de capitalização",
+      "kind": "practice",
+      "module": "7",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "vc pp.106-124"
+      ],
+      "covers": "Os três exemplos passo a passo do livro, com números novos"
+    },
+    {
+      "id": "7.3",
+      "title": "Gerir quando dá errado",
+      "kind": "lesson",
+      "module": "7",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "horowitz pp.52-199 (partes)"
+      ],
+      "covers": "Demissões, cultura, contratar executivos, decidir sem informação completa"
+    }
+  ]
+}

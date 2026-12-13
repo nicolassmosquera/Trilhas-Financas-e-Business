@@ -1,17 +1,25 @@
 {
   "$comment": "Identity and policies of the course. Filled by the builder during the creation chat; read by the hooks, the CLI, the tutor and the judge. mode: build (CLAUDE.md is the builder) or classroom (CLAUDE.md is the tutor); only `course.js finalize` and `course.js mode` change it. languages: the languages the learner may choose to be taught in. authoring_language: the language the lesson skills are written in. own_knowledge: how far the tutor may go beyond the materials (see the tutor skill). exercises: the exercise policy agreed in the creation chat, in prose. evaluator: the fluency judge, a separate `claude -p` run.",
   "mode": "build",
-  "title": null,
-  "subject": null,
-  "description": null,
-  "audience": null,
-  "prerequisites": [],
-  "languages": ["pt", "en"],
-  "authoring_language": null,
-  "own_knowledge": "moderate",
-  "exercises": null,
+  "title": "Trilha B1 — Como Funcionam os Negócios",
+  "subject": "A infraestrutura comum a toda empresa (pagamentos, documento fiscal, capital de giro, folha, forma jurídica, falência, câmbio e operações), os impostos e as lentes para analisar um negócio, sempre Brasil × EUA",
+  "description": "Este curso mostra como uma empresa funciona por dentro, sempre comparando o Brasil com os EUA. Começa pela infraestrutura que toda empresa usa — receber e pagar (Pix, boleto, cartão, ACH, FedNow), a nota fiscal, o financiamento do giro, a folha, a forma jurídica, a falência, o câmbio e as operações — seguindo o dinheiro e o documento em cada caso: por onde passa, quem fica com quanto e em quantos dias. Depois vêm os impostos (a reforma tributária brasileira × sales tax e imposto de renda corporativo americano) e, por fim, as lentes de análise: cinco forças, vantagem competitiva, 7 Powers, plataformas e unit economics, como ler um 10-K, market sizing e casos no formato do Case in Point. As regras e os números vêm de fontes oficiais (Bacen, Febraban, Fed, Nacha, Receita, IRS, leis e 10-K) e dos livros clássicos de estratégia e operações; o funcionamento por dentro, que raramente está nas referências, o tutor ensina com o próprio conhecimento. Um módulo opcional fecha com empreender: Zero to One, rodadas e diluição.",
+  "audience": "Quem quer gerir empresas, entender o mercado e as próprias finanças, sem formação prévia em administração; vem da Trilha F1.",
+  "prerequisites": [
+    "Módulo de contabilidade da Trilha F1 (balanço, DRE, DFC, competência, índices)",
+    "Porcentagem e álgebra do ensino médio",
+    "Planilha eletrônica no nível básico",
+    "Inglês de leitura (relatórios e livros americanos)"
+  ],
+  "languages": [
+    "pt",
+    "en"
+  ],
+  "authoring_language": "pt",
+  "own_knowledge": "free",
+  "exercises": "Não há resposta única: o julgamento é pelo raciocínio. Infraestrutura (módulos 1–4): a fluência é explicar o fluxo do dinheiro e do documento numa situação nova (outra empresa, outro meio de pagamento, outro país), com quem fica com quanto e em quantos dias; toda unidade de infraestrutura tem um marco de seguir o dinheiro e o documento. Impostos (módulo 5): um cálculo com números novos, que o tutor confere antes de julgar. Lentes (módulo 6): aplicar a lente a uma empresa que a unidade não usou (de preferência um 10-K da B2), um market sizing ou um caso no formato do Case in Point. Práticas: fluxo de pagamentos de uma empresa nova, carga tributária de um produto, Case in Point, o modelo de negócio de uma empresa real e a tabela de capitalização. Contas à mão por foto; planilhas pelo arquivo ou por print.",
   "evaluator": {
-    "model": "opus",
+    "model": "sonnet",
     "effort": null,
     "timeout_seconds": 300
   },

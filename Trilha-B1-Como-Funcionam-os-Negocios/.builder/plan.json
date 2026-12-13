@@ -1,0 +1,421 @@
+{
+  "phase": "writing",
+  "updated_at": "2026-12-13T21:15:26.882Z",
+  "creator_source_dir": "/home/nicolas-mosquera/Trilhas-Financas-e-Business/_extracoes/Trilha-B1-Como-Funcionam-os-Negocios (extrações); PDFs já em materials/raw/",
+  "decisions": {
+    "structure": "design-from-book (híbrido): ementa desenhada pela estrutura dos materiais e aprovada como está em 2026-12-13 (.builder/work/ementa-proposta.md). Ordem: receber e pagar → documento fiscal e giro → pessoas, forma jurídica e quebra → comex e operações → impostos → lentes → empreender (opcional). Sempre Brasil × EUA.",
+    "source_roles": {
+      "fontes oficiais (Bacen, Febraban, Fed, Nacha, TCH, CMN, eCFR, CFPB, CRS, ENCAT, Planalto, RFB, Fazenda, IRS, eSocial, Delaware, USCourts, Tax Foundation, SIFMA, ANBIMA, EY)": "primary para regras e números da infraestrutura e dos impostos (módulos 1–5)",
+      "visa, ma (10-K)": "primary (cartão, 1.5–1.6) e exemplo de leitura de 10-K (6.9)",
+      "erp, goal, chopra, boyd": "primary (módulo 4, operações)",
+      "porter-5f, porter-cs, besanko, greenwald, helmer, moat, shearn, kotler": "primary (módulo 6, lentes)",
+      "cip": "primary + exercises (6.11, P3, P4)",
+      "ms-meli": "secondary (6.7 e exemplo do P5; escaneado)",
+      "collins": "secondary (6.10)",
+      "thiel, vc, horowitz": "primary (módulo 7, opcional)",
+      "bcg-br, rb": "background (só contexto histórico)"
+    },
+    "exercises": "Não há resposta única. Infraestrutura (mód. 1–4): explicar o fluxo do dinheiro e do documento numa situação nova (outra empresa, outro meio, outro país), com quem fica com quanto e em quantos dias. Impostos (mód. 5): cálculo com números novos, conferido pelo tutor antes de julgar. Lentes (mód. 6): aplicar a lente a uma empresa que a unidade não usou (de preferência um 10-K da B2), market sizing, caso no formato do Case in Point. Toda unidade de infraestrutura tem um marco de 'seguir o dinheiro e o documento'. Planilhas por arquivo ou print, contas à mão por foto.",
+    "practice_units": "P1 fluxo de pagamentos de uma empresa nova (fim do mód. 1); P2 carga tributária de um produto (fim do mód. 5); P3–P4 Case in Point; P5 projeto: modelo de negócio de uma empresa real (10-K da B2); P6 tabela de capitalização (mód. 7, opcional).",
+    "exercise_allocation": {
+      "cip pp.33-61 (exemplos de market sizing, factor questions, notas)": "6.11 (ensino)",
+      "cip pp.124-136 (Case Starts)": "6.11 (exercícios dentro da aula; nunca a fluência)",
+      "cip pp.100-112 Harley-Davidson; pp.113-123 Coors; pp.139-145 Netflix": "P3",
+      "cip pp.146-255 (Xhead … The Best Shot)": "P4 escolhe 3 ou 4 (lucratividade, entrada em mercado, M&A) e registra quais; os não escolhidos ficam livres para nada",
+      "cip pp.256-322 (partner cases)": "reservados, sem uso",
+      "6.11 fluência": "market sizing novo, inventado pelo redator (mercado brasileiro), fora de qualquer exemplo do cip",
+      "vc pp.106-124 (três exemplos passo a passo de cap table)": "P6 (com números novos); 7.2 não usa essas páginas",
+      "chopra exercícios/questões de fim de capítulo": "cada unidade só os do capítulo que cita (cap.1-3 → 4.4; cap.11-12 → 4.5; caps. 4, 13 → 4.6)",
+      "fluências dos módulos 1-4, 5 e das práticas P1, P2": "cenários inventados pelo redator; cada unidade usa empresa/produto próprio, sem repetir o da unidade vizinha",
+      "fluências do módulo 6": "empresa diferente das usadas na aula; P5 é o projeto em que o aluno escolhe o 10-K da B2"
+    },
+    "languages": [
+      "pt",
+      "en"
+    ],
+    "authoring_language": "pt",
+    "own_knowledge": "free",
+    "extraction": {
+      "probe": "não rodado: extrações feitas pelo criador antes do build (camada de texto, _scripts/texto_extract.py; ms-meli pelo MinerU), ver ../_extracoes/README.md",
+      "install_offer": "not offered (desnecessário)",
+      "routes": "Camada de texto (pdftotext -layout, feita pelo criador) para todos os PDFs; ms-meli (escaneado) pelo MinerU; anbima (xlsx) via openpyxl, uma página por aba, sem as abas Anexo. Extratos renomeados para os slugs curtos da ementa em 2026-12-13. build.js check em tudo: leis/normas/relatórios com alertas falsos (layout largo, notas de redação repetidas, & em nomes), quality good; collins e ms-meli fair; chopra fair. Transcritas da imagem: fórmulas do Chopra no cap. de estoque e do Helmer."
+    },
+    "models": {
+      "orchestrator": "opus (este chat; o único Opus)",
+      "transcriber": "sonnet",
+      "lesson_writer": "sonnet",
+      "reviewer": "sonnet",
+      "animation_writer": "sonnet",
+      "animator": "sonnet",
+      "mechanical": "haiku"
+    },
+    "judge": {
+      "model": "sonnet",
+      "effort": null,
+      "rubric_note": "Julgamento pelo raciocínio, não por resposta única: o fluxo fecha? as premissas do sizing são defensáveis? o cálculo de imposto bate?"
+    },
+    "animations": "Depois de tudo revisado (fase 7), como na F1. Candidatas marcadas ◐ na ementa (diagramas de fluxo: dinheiro, documento, imposto). Manim, uv e LaTeX presentes na máquina do criador (registrado no build da F1).",
+    "audience_and_scope": "Nicolas: quer gerir empresas, as próprias finanças e entender o mercado. Pré-requisito: módulo de contabilidade da F1 (1.1–1.10). A B2 reaproveita as lentes do módulo 6.",
+    "other": [
+      "2026-12-13: ementa aprovada como está (pontos em aberto resolvidos na creation chat, abaixo).",
+      "2026-12-13: Módulo 7 (empreender) fica, opcional.",
+      "2026-12-13: ordem mantida: impostos (mód. 5) antes das lentes (mód. 6).",
+      "2026-12-13: seguir sem os dados da ABECS e sem o McKinsey Global Payments Report; a 1.5 usa Bacen e os 10-K. Podem entrar depois, em manutenção.",
+      "O tutor precisa ser adaptado: não é trilha de exatas. Redatores escrevem marcos de 'seguir o dinheiro e o documento' e fluências de resposta aberta.",
+      "Fora da B1, de propósito: setores (B2); Kotler fora dos caps. 9, 10 e 16; Chopra fora dos caps. 1–4, 6, 11–12 e 14; Besanko parte V; Greenwald caps. 5–7 e 10–13 como leitura opcional; Boyd nos caps. que a F1 já usou (3, 6, 11, 12).",
+      "Copyright: materials/raw/ já está no .gitignore; materials/extracted/ é commitado (o repositório é do criador).",
+      "2026-12-13: o criador pediu para escrever todas as unidades antes de revisar, e revisão leve: a B1 quase não tem números e as fluências são abertas, então ele espera que a revisão mude pouco. Sem piloto de calibração.",
+      "2026-12-13: o criador decidiu que a revisão é feita no fim por reviewer(s) Sonnet (revisão geral), não pelo orquestrador; o orquestrador só escreve tudo e depois lança a revisão."
+    ]
+  },
+  "syllabus_approved_at": "2026-12-13",
+  "vision_pages": {
+    "chopra": "323, 336, 339-340, 342-347, 360, 370-371, 376, 378-379, 382, 402, 413, 415-417",
+    "helmer": "40, 45, 48, 68, 71-72, 82, 95-96, 112, 126, 166"
+  },
+  "open_questions": [
+    "1.6: teto brasileiro de intercâmbio no débito/pré-pago (0,5% médio, 0,8% máx., desde 2018) e a proposta americana de 2023 (14,4¢ + 4 bp + 1,3¢) vêm do conhecimento do redator, marcados fora do material; confirmar valores vigentes.",
+    "3.1: vencimento do FGTS Digital ainda é dia 20? (marcado para o tutor conferir)",
+    "3.2: manter os números da Lei 15.270/2025 (retenção de 10% sobre dividendos acima de R$ 50 mil/mês, de memória) ou só mencionar que 2026 mudou a tributação de dividendos?",
+    "4.1: IOF-câmbio importação ~0,38% e AFRMM 8% são de memória — confirmar.",
+    "4.1: reembolsos da IEEPA após a decisão da Suprema Corte não estão no material (marcado fora do material) — ok?",
+    "3.3: o marco dos R$ 100 usa a leitura literal do art. 83 (trabalhista até 150 SM antes do crédito com garantia real), sinalizada como discutível — ok?"
+  ],
+  "lessons": [
+    {
+      "id": "0",
+      "title": "Boas-vindas",
+      "status": "reviewed",
+      "animations": "none",
+      "notes": "lesson-0 estático do esqueleto."
+    },
+    {
+      "id": "1.1",
+      "title": "O mapa dos pagamentos: quem move o dinheiro",
+      "status": "written",
+      "animations": "none",
+      "notes": "Marcos 5; fluência Lakeview Blooms × Casa Flora (fornecedor com saldo em IP). Material: fb-tec p.74 rotula milhões onde são bilhões; p.75 gráfico ruim. Cita ach-vol p.1 (mantido). Revisão: conferir se o Background (d) sobre fintech sem conta no Fed não antecipa a fluência."
+    },
+    {
+      "id": "1.2",
+      "title": "Pagamento instantâneo: Pix × FedNow e RTP",
+      "status": "written",
+      "animations": "none",
+      "notes": "Marcos 5; fluência Pix de R$ 4.800 sábado à noite com participante indireto + FedNow/RTP sem interoperabilidade. Material: pix-gestao p.14 \"R$ 3,7 tri em um dia\" incompatível com recorde R$ 193 bi (p.15). Limite do FedNow (US$ 500 mil) é pré-lançamento: conferir na revisão."
+    },
+    {
+      "id": "1.3",
+      "title": "Débito recorrente: Pix Automático e ACH",
+      "status": "written",
+      "animations": "none",
+      "notes": "Marcos 5; fluência Clínica Sorriso Certo (BH × Ohio), set/2026 com feriados de 7/9 (datas conferidas pelo builder). Material: ach p.5 \"just under 50%\" × ach-vol 44/56%; +9,9% B2B arredondado."
+    },
+    {
+      "id": "1.4",
+      "title": "O boleto, do registro à liquidação",
+      "status": "written",
+      "animations": "none",
+      "notes": "Marcos 5; fluência Serra Verde (R$ 3.600 vencido, outro banco) + invoice Ohio Tile; R$ 3.682,80 cobrados / R$ 3.680,30 creditados. Material: remissões erradas na FB-0061 (Anexo V→VI, Anexo III art.13→15), nome do Siloc varia; layout dos 44 dígitos e D+1 do Siloc fora do material."
+    },
+    {
+      "id": "1.5",
+      "title": "Cartão: o arranjo de quatro partes",
+      "status": "written",
+      "animations": "none",
+      "notes": "Marcos 6; fluência Ateliê Tramas (R$ 1.800 3x lojista + antecipação) × Ridge Outfitters (US$ 450 via PSP); contas conferidas pelo redator. MDR/intercâmbio ilustrativos fora do material (sem ABECS)."
+    },
+    {
+      "id": "1.6",
+      "title": "Quem fica com quanto: intercâmbio e o Durbin Amendment",
+      "status": "written",
+      "animations": "none",
+      "notes": "Marcos 5; teto conferido com reg-ii-rep p.21; soma do 10-K fecha. Valores BR e proposta 2023 fora do material (ver open_questions)."
+    },
+    {
+      "id": "1.7",
+      "title": "Crédito ao consumidor: score, Cadastro Positivo e BNPL",
+      "status": "written",
+      "animations": "none",
+      "notes": "Marcos 5; fluência crediário próprio com boleto (R$ 2.400 em 6x) × BNPL pay-in-four US$ 500. cad-pos pp.5,6,8 são gráficos; FICO e desconto do BNPL fora do material."
+    },
+    {
+      "id": "P1",
+      "title": "Prática — o fluxo de pagamentos de uma empresa nova",
+      "status": "written",
+      "animations": "none",
+      "notes": "Marcos 5; caso Torra Nova (cafés BR+EUA); fluência Cantil Co. (mapa mensal, prazo médio ponderado, caixa até o dia 30), contas conferidas pelo redator. Taxas de PSP/MDR/antecipação são premissas marcadas."
+    },
+    {
+      "id": "2.1",
+      "title": "NF-e × invoice: o que o documento fiscal carrega",
+      "status": "written",
+      "animations": "none",
+      "notes": "Marcos 5. Material: moc p.19 exemplo de DV com 43 dígitos; numeração do anexo de contingência inconsistente; evento 610511 autorreferente; NT p.8 desatualizada. Prazo de cancelamento e leiaute do Anexo I fora do material."
+    },
+    {
+      "id": "2.2",
+      "title": "Financiar o giro: duplicata, desconto, FIDC e factoring",
+      "status": "written",
+      "animations": "none",
+      "notes": "Marcos 5. Volumes de FIDC/debêntures são somas do redator sobre anbima p.4 (fluxo; bcb-ref p.28 é estoque).  Builder corrigiu: marco seguir-uma-duplicata virou rota única de factoring (R$ 94,00), a comparação banco × FIDC ficou só na fluência."
+    },
+    {
+      "id": "2.3",
+      "title": "O giro nos EUA: crédito bancário, ABS e private credit",
+      "status": "written",
+      "animations": "none",
+      "notes": "Marcos 5; fluência Millhaven Supply (ABL × securitização).  Builder corrigiu: marco seguir-100-dolares virou factoring americano com notificação (85 + 12 = 97); comparação ABL × ABS só na fluência."
+    },
+    {
+      "id": "3.1",
+      "title": "A folha de pagamento: eSocial × payroll americano",
+      "status": "written",
+      "animations": "none",
+      "notes": "Marcos 5; fluência R$ 25.000/mês × US$ 240.000/ano (testa o teto do social security; marcos abaixo do teto). irs15 confirma 2026: wage base US$ 184.500, FUTA 6,0% com crédito 5,4% sobre US$ 7.000. Alíquotas BR e 5º dia útil fora do material."
+    },
+    {
+      "id": "3.2",
+      "title": "Forma jurídica e governança: S.A. e Ltda. × Delaware",
+      "status": "written",
+      "animations": "none",
+      "notes": "Marcos 5. art. 202 padrão 50% (25% só em dois casos); tag along legal 80%. Lei 15.270/2025, IRRF do JCP 15%, Novo Mercado fora do material."
+    },
+    {
+      "id": "3.3",
+      "title": "Quando a empresa quebra: recuperação judicial × Chapter 11",
+      "status": "written",
+      "animations": "none",
+      "notes": "Escrita. Fluência: voto/cram-down/DIP em caso inventado. Errata: extrato ch11 repete parágrafo da revogação sob The Final Decree; extrato da lei tem versões antigas e novas do mesmo artigo (usada a de 2020). §1129(b), prioridade absoluta e §507 fora do material."
+    },
+    {
+      "id": "4.1",
+      "title": "Câmbio e comércio exterior: marco cambial × tarifas",
+      "status": "written",
+      "animations": "none",
+      "notes": "Escrita. Fluência: exportação Móveis Aroeira→Savannah US$60k FOB, Seção 301 25%. Errata: crs-ieepa (set/2025) desatualizado (SCOTUS decidiu 20/fev/2026); crs-tar-ativas × crs-tar-auth divergem na decisão; crs-tar-auth p.29 diz Trade Act em vez de Tariff Act de 1930; Lei 14.286 art.14 §4º duplicado. Cascata de tributos, Incoterms, Siscomex/DUIMP, IOF, AFRMM fora do material."
+    },
+    {
+      "id": "4.2",
+      "title": "Processos de negócio e ERP: do pedido ao caixa",
+      "status": "written",
+      "animations": "none",
+      "notes": "Escrita. Fluência: Casa Alvorada, 200 cadeiras pedidas/180 recebidas/NF-e de 200 (three-way match). Errata: erp p.86 diz que West Hills pagou US$ 4.815 (é o líquido a receber); livro omite CMV/estoque na venda; livro de 2012 (SAP ECC). Fora do material: CMV, GR/IR, NF-e, CNAB, SPED, MDR 2% ilustrativo; conferir nomes de transações TOTVS/SAP Brasil."
+    },
+    {
+      "id": "4.3",
+      "title": "Produção e gargalos",
+      "status": "written",
+      "animations": "none",
+      "notes": "Escrita (5 marcos). Fluência: Roda Livre bicicletas, restrição na Pintura (166,7h > 150h), próxima restrição Corte. Errata: goal numeração impressa = PDF−3; erp 6.999 caixas = arredondamento de 7.000; erp p.115 cita Figure 4-10 para tela 4-12. Valores do marco de dinheiro hipotéticos (aveia R$ 40k/caminhão, D+30/D+40). Fora do material: CPC 16/ASC 330 exigem absorção."
+    },
+    {
+      "id": "4.4",
+      "title": "Supply chain: ajuste estratégico, drivers e métricas",
+      "status": "written",
+      "animations": "none",
+      "notes": "Escrita (6 marcos). Fluência: Lume Cosméticos (60 dias de estoque × edição de 49 dias, 6.600 un. encalhadas). chopra p.74 transcrita da imagem. Errata sinalizadas: p.74 margem com EBIT × ROA com NI+juros(1−t) (inconsistente); ROA definido com ativo médio mas exemplos usam saldo de fim de ano; Tabela 3-2 giro 43,8 eletrônicos suspeito. Prazos de cartão D+30 marcados fora do material (já cobertos na 1.5 — o revisor pode trocar por remissão à 1.5/cmn-4734)."
+    },
+    {
+      "id": "4.5",
+      "title": "Estoque e disponibilidade",
+      "status": "written",
+      "animations": "none",
+      "notes": "Escrita (4 marcos). Fluência: Pedal Sul, capacetes; Q*≈333, ss/ROP a 90/95/99%. Errata Chopra sinalizadas (Eq.12.6 p.379, p.382 D3/E3, p.336 linhas repetidas, p.345 q_0=O, pp.343/346 lacunas, App.12D σ²). pp.388-399 lidas por alto; alegação p.390 não verificada. Sem Selic/Fed fixos (tutor pede consulta); descontos por quantidade só como background. Decisão do builder: manter assim."
+    },
+    {
+      "id": "4.6",
+      "title": "Distribuição, e-commerce e transporte",
+      "status": "written",
+      "animations": "none",
+      "notes": "Escrita (5 marcos). Fluência: Curadoria Canastra (vans próprias × transportadora, SP e Rio; breakeven 1.125 e ~427 pedidos/mês). chopra p.478 fórmulas truncadas no extrato (Exemplos 14-2/3/4 recalculados, conferem); Tabela 4-11 OCR \"11\" deveria ser +1. Dados de transporte de 2002/2009. Incoterms ficam na 4.1 (decisão do builder)."
+    },
+    {
+      "id": "4.7",
+      "title": "Custeio para decidir: por ordem, ABC e rateio",
+      "status": "written",
+      "animations": "none",
+      "notes": "Escrita (5 marcos). Fluência: Café Serra Alta, 3 clientes/3 pools (por receita 78k/16k/46k; ABC 133,8k/−11k/17,2k; encerrar Empório perde R$ 9.400). boyd pp.84 e 274 sem texto (não usadas). Errata: Tab.14-4 p.256 cabeçalho Fixed onde é variável; Tab.14-7 p.263 545.555→545.455; p.100 % sobre custo chamado de sobre vendas; Tab.4-2 p.77 sem total (1.591). Fora do material: CPC 16, IRC §263A, BDI, SPED Bloco K (conferir)."
+    },
+    {
+      "id": "5.1",
+      "title": "O sistema que está saindo e por que reformar",
+      "status": "written",
+      "animations": "none",
+      "notes": "Escrita (5 marcos). Fluência: cadeia de móveis em 3 etapas (verticalização, localização, IVA; 168×144, 90, 11,2%). Errata: ref-pr p.6 sinais Débito/Crédito trocados (confecção e loja); ref-pr pp.12-13 seguem texto da Câmara 2023 (Conselho Federativo, 60%, alíquotas 25,45-27%, 40% regimes) e não a EC 132 promulgada (Comitê Gestor, 50%, ec132 p.8)."
+    },
+    {
+      "id": "5.2",
+      "title": "Como funciona o IVA dual",
+      "status": "written",
+      "animations": "none",
+      "notes": "Escrita (5 marcos). Fluência: estúdio de design, alíquota ilustrativa 26%, item de uso pessoal, saldo R$ 10.700. Extrato lc214 mistura redação pré e pós LC 227/2026 (tutor usa a posterior). cbs-pr só trata do Piloto 2025. Fontes extras citadas (lc214 pp.93-94, ref-pr pp.5-8,19) adicionadas ao map. Unidade densa: tutor pode comprimir os marcos 3 e 4."
+    },
+    {
+      "id": "5.3",
+      "title": "Split payment e a nota fiscal da reforma",
+      "status": "written",
+      "animations": "none",
+      "notes": "Escrita (5 marcos). Fluência: óptica, consumidora, cartão 3x, split simplificado com percentuais fictícios (CBS 0,70%/IBS 0,05%, marcados no enunciado — mantido pelo builder). NT-IBS não menciona split; data de entrada e percentuais do simplificado fora das fontes. PARA O REVISOR: 2.1 cita [nt-ibs p.75] para a dispensa de recolhimento em 2026, o correto é art. 348 §1 LC 214 [lc214 p.94]; conferir se 5.2 usa os mesmos termos (débito extinto / crédito só com extinção, art. 47) que a 5.3."
+    },
+    {
+      "id": "5.4",
+      "title": "Regimes diferenciados, Simples, Imposto Seletivo e a transição",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "5.5",
+      "title": "Sales tax estadual e o caso Wayfair",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "5.6",
+      "title": "Imposto de renda corporativo: EUA × Brasil",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "P2",
+      "title": "Prática — a carga tributária de um produto",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "6.1",
+      "title": "As cinco forças e a análise setorial",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "6.2",
+      "title": "Estratégias genéricas e posicionamento",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "6.3",
+      "title": "Vantagem competitiva e barreiras de entrada",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "6.4",
+      "title": "Os 7 Powers e o fosso",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "6.5",
+      "title": "Jogos competitivos: guerra de preços, entrada e cooperação",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "6.6",
+      "title": "As fronteiras da empresa: fazer, comprar ou diversificar",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "6.7",
+      "title": "Economia de plataformas e unit economics",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "6.8",
+      "title": "Marketing: segmento, posicionamento, marca e preço",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "6.9",
+      "title": "Ler um 10-K e entender o negócio",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "6.10",
+      "title": "Avaliar a gestão e a alocação de capital",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "6.11",
+      "title": "Market sizing e o método de caso",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "P3",
+      "title": "Prática — Case in Point I",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "P4",
+      "title": "Prática — Case in Point II",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "P5",
+      "title": "Projeto — o modelo de negócio de uma empresa real",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "7.1",
+      "title": "De zero a um: monopólio, segredos e distribuição",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "7.2",
+      "title": "Financiar uma startup: rodadas, diluição e preferências",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "P6",
+      "title": "Prática — a tabela de capitalização",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "7.3",
+      "title": "Gerir quando dá errado",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    }
+  ],
+  "known_issues": [
+    "ms-meli é escaneado (MinerU): conferir no PDF qualquer número que a 6.7 use.",
+    "collins: OCR antigo, palavras às vezes coladas; legível.",
+    "chopra: fórmulas de transporte (pp.460, 462, 477, 499) não transcritas; pp.228-229 com texto cifrado (fora das faixas citadas); erros do próprio livro listados no catálogo.",
+    "Sem dados da ABECS e sem o McKinsey Global Payments Report (decisão de 2026-12-13)."
+  ]
+}
