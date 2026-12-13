@@ -452,16 +452,16 @@
     {
       "id": "5.9",
       "title": "Múltiplos e transações precedentes",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Escrita. Fluência: Rolamentos Tipuana + 5 pares (Sapucaia, Pitomba, Ximbuva, Guatambu…). Segunda tentativa: Cartonagem Tapiá (transações precedentes). Erratas: Exh. 18.12 imprime 17,0x (recálculo ≈ 16,7x); Exh. 18.1 usa EV bruto."
+      "notes": "Escrita. Fluência: Rolamentos Tipuana + 5 pares (Sapucaia, Pitomba, Ximbuva, Guatambu…). Segunda tentativa: Cartonagem Tapiá (transações precedentes). Erratas: Exh. 18.12 imprime 17,0x (recálculo ≈ 16,7x); Exh. 18.1 usa EV bruto. | Revisada (fix-5.9-5.10.md), diff check passou; resíduos finais corrigidos pelo orquestrador."
     },
     {
       "id": "5.10",
       "title": "Soma das partes",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Escrita. mck cap.19 (Valuation by Parts) pp.411-429 + guia-sotp. Marco novo: separar-segmentos. Erratas: Exh. 19.10 (6.883 no texto × 6.833 na tabela), Exh. 19.1/19.6 truncados no extract, UTX 107+36+52 = 195 (livro 194), beta alavancado do Exh. 19.8 corrigido no skill."
+      "notes": "Escrita. mck cap.19 (Valuation by Parts) pp.411-429 + guia-sotp. Marco novo: separar-segmentos. Erratas: Exh. 19.10 (6.883 no texto × 6.833 na tabela), Exh. 19.1/19.6 truncados no extract, UTX 107+36+52 = 195 (livro 194), beta alavancado do Exh. 19.8 corrigido no skill. | Revisada (fix-5.9-5.10.md), diff check passou; resíduos finais corrigidos pelo orquestrador. Fluência refeita: Grupo Jenipapo (D/E 0,40, kd 6%; EV 2.556, R$ 18,56, desconto 24,6%)."
     },
     {
       "id": "P6",
