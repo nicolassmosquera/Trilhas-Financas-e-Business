@@ -615,7 +615,13 @@
       "title": "Estratégias genéricas e posicionamento",
       "kind": "lesson",
       "module": "6",
-      "milestones": [],
+      "milestones": [
+        "valor-criado",
+        "mapa-de-valor",
+        "custo-ou-beneficio",
+        "foco",
+        "preso-no-meio"
+      ],
       "fluency": true,
       "sources": [
         "porter-cs pp.64-76",

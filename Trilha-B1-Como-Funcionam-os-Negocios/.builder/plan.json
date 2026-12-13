@@ -1,6 +1,6 @@
 {
   "phase": "writing",
-  "updated_at": "2026-12-13T21:21:09.908Z",
+  "updated_at": "2026-12-13T21:21:30.866Z",
   "creator_source_dir": "/home/nicolas-mosquera/Trilhas-Financas-e-Business/_extracoes/Trilha-B1-Como-Funcionam-os-Negocios (extrações); PDFs já em materials/raw/",
   "decisions": {
     "structure": "design-from-book (híbrido): ementa desenhada pela estrutura dos materiais e aprovada como está em 2026-12-13 (.builder/work/ementa-proposta.md). Ordem: receber e pagar → documento fiscal e giro → pessoas, forma jurídica e quebra → comex e operações → impostos → lentes → empreender (opcional). Sempre Brasil × EUA.",
@@ -295,9 +295,9 @@
     {
       "id": "6.2",
       "title": "Estratégias genéricas e posicionamento",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita (5 marcos). Fluência: jaqueta básica no Brasil, três empresas genéricas (B−C, classificação, lucro absoluto, saída). Errata: besanko p.370 \"produto D\" por C; p.380 Fig.13.12 por 13.11; Fig.13.1 legenda 1999 × título 2008; porter-cs p.68 Fig.2-1 vazia na extração. Questão 3 do cap.13 (besanko p.399) não usada."
     },
     {
       "id": "6.3",
