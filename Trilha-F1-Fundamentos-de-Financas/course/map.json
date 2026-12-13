@@ -921,6 +921,7 @@
       "module": "5",
       "milestones": [
         "quando-somar-partes",
+        "separar-segmentos",
         "valor-por-segmento",
         "desconto-de-holding"
       ],

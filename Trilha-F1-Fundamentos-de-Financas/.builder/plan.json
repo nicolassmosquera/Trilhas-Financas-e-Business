@@ -438,30 +438,30 @@
     {
       "id": "5.7",
       "title": "Custo de capital no Brasil",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Escrita. Fluência: matfin-lista Q8 [p.3] + itens (d) nominal à taxa real (VPL ≈ 592,2) e (e) NTN-B; gabarito VPL 346,42, Fisher 8,571%. Segunda tentativa: Poli 8.7 ex.3, WACC ≈ 4,96% (conferido pelo orquestrador). Exemplo de aula: Concessões Caviúna e Exh. 35.3 do mck. Ensina as duas escolas do risco-país (McKinsey contra prêmio na taxa; mercado brasileiro soma)."
+      "notes": "Escrita. Fluência: matfin-lista Q8 [p.3] + itens (d) nominal à taxa real (VPL ≈ 592,2) e (e) NTN-B; gabarito VPL 346,42, Fisher 8,571%. Segunda tentativa: Poli 8.7 ex.3, WACC ≈ 4,96% (conferido pelo orquestrador). Exemplo de aula: Concessões Caviúna e Exh. 35.3 do mck. Ensina as duas escolas do risco-país (McKinsey contra prêmio na taxa; mercado brasileiro soma). | Revisada (fix-5.7-5.8.md), diff check passou; resíduos finais corrigidos pelo orquestrador."
     },
     {
       "id": "5.8",
       "title": "Do valor da firma ao valor por ação",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Escrita. Fluência: Cordoalhas Muriqui (R$ 30,27/ação). Segunda tentativa: Argamassas Imbuia (R$ 23,42)."
+      "notes": "Escrita. Fluência: Cordoalhas Muriqui (R$ 30,27/ação). Segunda tentativa: Argamassas Imbuia (R$ 23,42). | Revisada (fix-5.7-5.8.md), diff check passou; resíduos finais corrigidos pelo orquestrador."
     },
     {
       "id": "5.9",
       "title": "Múltiplos e transações precedentes",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita. Fluência: Rolamentos Tipuana + 5 pares (Sapucaia, Pitomba, Ximbuva, Guatambu…). Segunda tentativa: Cartonagem Tapiá (transações precedentes). Erratas: Exh. 18.12 imprime 17,0x (recálculo ≈ 16,7x); Exh. 18.1 usa EV bruto."
     },
     {
       "id": "5.10",
       "title": "Soma das partes",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita. mck cap.19 (Valuation by Parts) pp.411-429 + guia-sotp. Marco novo: separar-segmentos. Erratas: Exh. 19.10 (6.883 no texto × 6.833 na tabela), Exh. 19.1/19.6 truncados no extract, UTX 107+36+52 = 195 (livro 194), beta alavancado do Exh. 19.8 corrigido no skill."
     },
     {
       "id": "P6",
