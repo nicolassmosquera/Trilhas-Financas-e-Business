@@ -801,7 +801,7 @@
     "pages": 164,
     "language": "en",
     "role": "exercises",
-    "notes": "Qualidade: good. Técnicas (PDF): contabilidade básica p76, avançada p89; valuation básica p102, avançada p113; DCF básico p119, avançado p128; merger model p131-147; LBO p148-161; brain teasers p162. Fit/comportamentais pp.17-74."
+    "notes": "Qualidade: good. Técnicas (PDF): contabilidade básica p76, avançada p89; valuation básica p102, avançada p113; DCF básico p119, avançado p128; merger model p131-147; LBO p148-161; brain teasers p162. Fit/comportamentais pp.17-74. p.93: usa a regra de leases anterior a 2019 (ASC 842/IFRS 16)."
   },
   {
     "slug": "redbook",
@@ -813,7 +813,7 @@
     "pages": 285,
     "language": "en",
     "role": "exercises",
-    "notes": "Qualidade: fair. Contabilidade p12-43; valuation p44-71; M&A p72-89; LBO p90-110; mercado de capitais p111-164; setores p165-259; comportamentais p260-285. Caracteres especiais em algumas respostas; texto legível."
+    "notes": "Qualidade: fair. Contabilidade p12-43; valuation p44-71; M&A p72-89; LBO p90-110; mercado de capitais p111-164; setores p165-259; comportamentais p260-285. Caracteres especiais em algumas respostas; texto legível. p.38: imposto de 25% inconsistente no exemplo da venda do prédio. p.32: explica errado por que o ROE supera o ROA."
   },
   {
     "slug": "dicionario",
@@ -837,7 +837,7 @@
     "pages": 289,
     "language": "en",
     "role": "exercises",
-    "notes": "Qualidade: good (camada de texto; tabelas em colunas). Copiado da B2 para o projeto de valuation (P6-P8). Bebidas, Brasil (IFRS, R$). Demonstrativos consolidados a partir da p.187 (balanço pp.187-188, DRE ~p.189-190, DFC p.192); relatório do auditor p.183; notas depois."
+    "notes": "Qualidade: good (camada de texto; tabelas em colunas). Copiado da B2 para o projeto de valuation (P6-P8). Bebidas, Brasil (IFRS, R$). Demonstrativos consolidados a partir da p.187 (balanço pp.187-188, DRE ~p.189-190, DFC p.192); relatório do auditor p.183; notas depois. Correção (P6): a DRE consolidada está na p.185."
   },
   {
     "slug": "emp-vivo",
@@ -849,7 +849,7 @@
     "pages": 541,
     "language": "en",
     "role": "exercises",
-    "notes": "Qualidade: good (camada de texto; tabelas em colunas). Copiado da B2 para o projeto de valuation (P6-P8). Telecom, Brasil (IFRS, R$), muito IFRS 16 (leases). Balanço pp.326-327, DRE p.328, DFC pp.333-334; notas depois."
+    "notes": "Qualidade: good (camada de texto; tabelas em colunas). Copiado da B2 para o projeto de valuation (P6-P8). Telecom, Brasil (IFRS, R$), muito IFRS 16 (leases). Balanço pp.326-327, DRE p.328, DFC pp.333-334; notas depois. Valores em milhares de reais (as outras três empresas publicam em milhões)."
   },
   {
     "slug": "emp-embraer",
@@ -861,7 +861,7 @@
     "pages": 300,
     "language": "en",
     "role": "exercises",
-    "notes": "Qualidade: good (camada de texto; tabelas em colunas). Copiado da B2 para o projeto de valuation (P6-P8). Aeroespacial, Brasil (IFRS, moeda funcional US$), cíclica. Posição financeira pp.211-212, DFC p.217; relatório do auditor p.209."
+    "notes": "Qualidade: good (camada de texto; tabelas em colunas). Copiado da B2 para o projeto de valuation (P6-P8). Aeroespacial, Brasil (IFRS, moeda funcional US$), cíclica. Posição financeira pp.211-212, DFC p.217; relatório do auditor p.209. Correção (P6): a DFC está nas pp.218-219."
   },
   {
     "slug": "emp-costco",
@@ -873,6 +873,6 @@
     "pages": 87,
     "language": "en",
     "role": "exercises",
-    "notes": "Qualidade: good (camada de texto; tabelas em colunas). Copiado da B2 para o projeto de valuation (P6-P8). Varejo, EUA (US GAAP, US$). DRE p.45, balanço p.47, DFC p.49. É a empresa do exemplo resolvido do McKinsey (App. H, mck pp.855-878), com dados antigos: bom para comparar, ruim se o aluno copiar."
+    "notes": "Qualidade: good (camada de texto; tabelas em colunas). Copiado da B2 para o projeto de valuation (P6-P8). Varejo, EUA (US GAAP, US$). DRE p.45, balanço p.47, DFC p.49. É a empresa do exemplo resolvido do McKinsey (App. H, mck pp.855-878), com dados antigos: bom para comparar, ruim se o aluno copiar. p.57: a frase sobre o ágio é ambígua (ver .builder/work/projeto-dados.md)."
   }
 ]

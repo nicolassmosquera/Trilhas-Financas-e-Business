@@ -101,7 +101,8 @@
       "Quatro trilhas no total (F1, F2, B1, B2); cada uma é construída num chat próprio aberto na pasta dela. Este chat constrói só a F1.",
       "2026-12-12: criador aprovou a ementa sem enxugar e pediu que o material deixado de fora da F1 (Berk caps. 6, 10-11, 13, 20-25, 28-31; McKinsey Partes 3-5 fora leases/emergentes; Damodaran grandes) seja incluído na F2 para não perder conteúdo.",
       "2026-12-12: projeto de valuation (P6-P8) usa empresas copiadas da B2: Ambev, Telefônica Brasil (Vivo), Embraer (20-F FY2025) e Costco (10-K FY2026). O aluno escolhe uma; pode avaliar mais de uma.",
-      "2026-12-12: P1 movida para depois da 1.3 (a parte 3 do Relic Spotter exige competência, como no Wharton, onde w2-2 vem depois de w2-1)."
+      "2026-12-12: P1 movida para depois da 1.3 (a parte 3 do Relic Spotter exige competência, como no Wharton, onde w2-2 vem depois de w2-1).",
+      "2026-12-13: o criador dispensou os revisores subagentes para as práticas P6-P11 (economia de tokens); o orquestrador revisa cada uma por amostragem (contas da fluência, vazamento entre marcos e fluência, critérios que reprovariam resposta certa, validate)."
     ],
     "animation_candidates": "1.1, 1.2, 1.4, 1.7, 1.10, 2.2, 2.5, 3.1, 3.3, 3.4, 3.5, 3.6, 4.5, 4.6, 5.1, 5.6 (decisão final na fase 7)"
   },
@@ -466,9 +467,9 @@
     {
       "id": "P6",
       "title": "Projeto I — escolher a empresa e reorganizar os demonstrativos",
-      "status": "planned",
+      "status": "reviewed",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita. Brief do projeto em .builder/work/projeto-brief.md; dados de referência das 4 empresas em .builder/work/projeto-dados.md. Fluência: reorganizar sozinho o ano T-1. Só há dois balanços: ROIC de T-1 sobre capital final, de T sobre capital médio. Embraer: adiantamentos de clientes tratados como operacionais (critério do McKinsey; ROIC T 9,97%), aceitos como dívida só com justificativa — decisão do orquestrador. | Revisada pelo orquestrador (sem reviewer, por decisão do criador): números de referência da Ambev conferidos no extract (receita, lucro, dívida), fluência e critérios coerentes."
     },
     {
       "id": "P7",
@@ -487,16 +488,16 @@
     {
       "id": "P9",
       "title": "Entrevista — contabilidade",
-      "status": "planned",
+      "status": "reviewed",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita. Entrevista simulada (redbook pp.12-43, ib400 pp.76-101). Fluência: 6 perguntas (redbook pp.38-39, 42, 21, 32, 31; ib400 p.87). Segunda tentativa: 5 (ib400 pp.82, 84; redbook pp.19, 29, 22). Erratas: ib400 p.93 regra de leases pré-2019; redbook p.38 imposto inconsistente; redbook p.32 explicação errada de ROE > ROA. | Revisada pelo orquestrador (sem reviewer, por decisão do criador): contas da fluência conferidas, perguntas da fluência distintas das dos marcos."
     },
     {
       "id": "P10",
       "title": "Entrevista — valuation e DCF",
-      "status": "planned",
+      "status": "reviewed",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita. Entrevista simulada (redbook pp.44-71, ib400 pp.102-130); Poli 8.7 ex.2 como aquecimento (V/F: F, F, V, V, F, V — conferido pelo orquestrador). Fluência: 6 perguntas (redbook pp.52, 70, 46, 62; ib400 pp.115-116, 130). Segunda tentativa: 5 (ib400 pp.108, 126; redbook pp.64, 62-63, 60). | Revisada pelo orquestrador (sem reviewer, por decisão do criador): contas da fluência conferidas, perguntas da fluência distintas das dos marcos. Ajuste: S5 aceita g ≈ 2,5% se o aluno tratar 75 como FCF do ano seguinte."
     },
     {
       "id": "P11",
