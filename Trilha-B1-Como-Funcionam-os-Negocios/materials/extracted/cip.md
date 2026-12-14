@@ -3809,6 +3809,9 @@ Particularly hard-hit are the domestic sales. We’re assuming they only
 
                                     103
 
+
+<!-- transcribed from page image (p.104): chart 'Harley Davidson's motorcycle sales, change from previous year' (source: the company), % change, approximate bar readings. International: 2015 -0.5; '16 +2.2; '17 -3; '18 +0.5; '19 -2.7. U.S.: 2015 -2; '16 -3; '17 -8.5; '18 -10.5; '19 -5.5. -->
+
 ## Page 105
 
 have one motorcycle product, the Hog. I’d be interested to know whether
@@ -5090,6 +5093,9 @@ The interviewer hands the student a chart.
 
                                    140
 
+
+<!-- transcribed from page image (p.141): chart 'DVD vs. Streaming Subscribers', members in millions, approximate. Streaming: 2014 30; 2015 45; 2016 60; 2017 75; 2018 95; 2019 120. DVD: 2014 15; 2015 13; 2016 12; 2017 10; 2018 8; 2019 7. (Note: the DVD line does not match the 'Domestic DVDs' membership table on p.144, which gives 5.7/4.9/4.1/3.4 for 2016-2019.) -->
+
 ## Page 142
 
 Student: Wow. The DVD-by-mail program is bleeding members. But I’m
@@ -5121,6 +5127,9 @@ resulting from the decline in DVD shipments.
 
 
                                   141
+
+
+<!-- transcribed from page image (p.142): chart 'Profit Margin' (%), approximate. DVD: 2014 47; 2015 48; 2016 47; 2017 50; 2018 52; 2019 55. Domestic Streaming: 2014 17; 2015 20; 2016 27; 2017 33; 2018 36; 2019 37. -->
 
 ## Page 143
 
@@ -5200,6 +5209,9 @@ will reach a point where expenses can’t be reduced any further and profits
 
 
                                     143
+
+
+<!-- transcribed from page image (p.144): table 'Domestic DVDs', all numbers in millions. Columns '19 / '18 / '17 / '16. Membership 3.4 / 4.1 / 4.9 / 5.7. Revenue 462 / 542 / 645 / 765. Cost of Revenue 250 / 262 / 323 / 397. Contribution Profit 250 / 280 / 322 / 368. Contribution Margin 55% / 52% / 50% / 48%. BOOK ERRATUM: for '19, 462 - 250 = 212, not 250; with profit 250 the cost would be ~212 (margin 54%). Other years close (542-262=280; 645-323=322; 765-397=368). -->
 
 ## Page 145
 
@@ -5760,6 +5772,9 @@ devices do we sell annually? You mentioned there are only a few hundred
 
 ## Page 161
 
+<!-- transcribed from page image (chart only; the text below is as extracted) -->
+[Chart 'Procedure Distribution by Doctor Count' (p.160 printed): procedures per doctor per year x number of doctors: 60 x 20 doctors; 30 x 30; 20 x 40; 15 x 50; 10 x 60; 3 x 80; 4 x 100; 1 x 110. Check: 1200+900+800+750+600+240+400+110 = 5,000 procedures; 490 doctors.]
+
 doctors who are trained in the procedure. I suspect the number of devices
 is therefore limited because of the number of trained doctors.
 
@@ -5940,6 +5955,9 @@ are six cities with 60,000 85-year-olds where we’ve done 100 devices
                                      164
 
 ## Page 166
+
+<!-- transcribed from page image (table only; the text below is as extracted) -->
+[Table of headroom. Columns: A>85 pop (000) | total cities | predicted procedures | cities below predicted volume | avg procedures/city (in those cities) | upside (procedures). Rows: 10|20|200|10|5|50; 20|20|400|10|10|100; 30|10|300|2|20|20; 40|14|560|8|20|160; 50|16|800|10|40|100; 60|9|540|3|0|180; 70|8|560|2|30|80; 80|10|800|4|40|160; 90|5|450|2|50|80; 100|1|100|1|20|80. Upside sums to 1,010 (430+580). Book prints 'a 25 percent increase': 50.5/250 = 20.2%, an error of the book.]
 
 each, and three cities where we’re doing zero devices. Is it safe to assume
 that there are sufficient doctors in those geographies?

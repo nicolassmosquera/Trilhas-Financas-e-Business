@@ -817,7 +817,12 @@
       "title": "Prática — Case in Point I",
       "kind": "practice",
       "module": "6",
-      "milestones": [],
+      "milestones": [
+        "harley-davidson",
+        "coors",
+        "netflix",
+        "casos-e-lentes"
+      ],
       "fluency": true,
       "sources": [
         "cip pp.100-123, 139-145"
