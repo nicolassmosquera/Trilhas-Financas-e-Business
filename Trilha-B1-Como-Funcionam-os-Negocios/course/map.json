@@ -889,7 +889,14 @@
       "title": "Financiar uma startup: rodadas, diluição e preferências",
       "kind": "lesson",
       "module": "7",
-      "milestones": [],
+      "milestones": [
+        "cap-table-e-vesting",
+        "opcoes-e-pool",
+        "pre-money-post-money-e-pool",
+        "nota-conversivel-e-safe",
+        "preferencia-de-liquidacao",
+        "waterfall-e-o-ponto-de-vista-do-fundador"
+      ],
       "fluency": true,
       "sources": [
         "vc pp.6-64, 66-102"
