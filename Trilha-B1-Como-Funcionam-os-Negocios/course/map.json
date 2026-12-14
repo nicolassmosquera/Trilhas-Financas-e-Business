@@ -854,7 +854,14 @@
       "title": "De zero a um: monopólio, segredos e distribuição",
       "kind": "lesson",
       "module": "7",
-      "milestones": [],
+      "milestones": [
+        "monopolio-e-competicao",
+        "mentiras-sobre-o-mercado",
+        "quatro-caracteristicas",
+        "comecar-pequeno-e-ultimo-a-chegar",
+        "lei-de-potencia",
+        "segredos-e-distribuicao"
+      ],
       "fluency": true,
       "sources": [
         "thiel pp.21-45, 61-103"

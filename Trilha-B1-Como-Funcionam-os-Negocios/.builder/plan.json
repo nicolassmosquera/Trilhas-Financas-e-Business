@@ -1,6 +1,6 @@
 {
   "phase": "writing",
-  "updated_at": "2026-12-14T03:14:16.310Z",
+  "updated_at": "2026-12-14T03:17:54.590Z",
   "creator_source_dir": "/home/nicolas-mosquera/Trilhas-Financas-e-Business/_extracoes/Trilha-B1-Como-Funcionam-os-Negocios (extrações); PDFs já em materials/raw/",
   "decisions": {
     "structure": "design-from-book (híbrido): ementa desenhada pela estrutura dos materiais e aprovada como está em 2026-12-13 (.builder/work/ementa-proposta.md). Ordem: receber e pagar → documento fiscal e giro → pessoas, forma jurídica e quebra → comex e operações → impostos → lentes → empreender (opcional). Sempre Brasil × EUA.",
@@ -386,9 +386,9 @@
     {
       "id": "7.1",
       "title": "De zero a um: monopólio, segredos e distribuição",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita (6 marcos). Fluência: pitch inventado Sorriso Fácil (software odontológico; CLV 9.360, CAC 4.500, receita-teto R$ 561,6 mi ≈ US$ 102 mi, não devolve fundo de US$ 150 mi). Dados do thiel de 2012-14; caps. 9-10 (pp.79-94) à discrição do tutor. Nubank/iFood/Rappi/MELI, antitruste e Google fora do material."
     },
     {
       "id": "7.2",
