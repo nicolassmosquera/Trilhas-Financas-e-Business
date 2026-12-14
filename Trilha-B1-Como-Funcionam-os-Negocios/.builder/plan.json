@@ -1,6 +1,6 @@
 {
   "phase": "review",
-  "updated_at": "2026-12-14T03:34:51.310Z",
+  "updated_at": "2026-12-14T03:35:51.641Z",
   "creator_source_dir": "/home/nicolas-mosquera/Trilhas-Financas-e-Business/_extracoes/Trilha-B1-Como-Funcionam-os-Negocios (extrações); PDFs já em materials/raw/",
   "decisions": {
     "structure": "design-from-book (híbrido): ementa desenhada pela estrutura dos materiais e aprovada como está em 2026-12-13 (.builder/work/ementa-proposta.md). Ordem: receber e pagar → documento fiscal e giro → pessoas, forma jurídica e quebra → comex e operações → impostos → lentes → empreender (opcional). Sempre Brasil × EUA.",
@@ -379,28 +379,28 @@
     {
       "id": "P4",
       "title": "Prática — Case in Point II",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
       "notes": "Escrita (4 marcos). Casos escolhidos: Xhead pp.146-153 (entrada), Flatline pp.159-167 (lucro), Blade to Blade pp.168-176 (M&A); os demais de pp.146-255 ficam sem uso. Fluência: Pão Dourado compra Forno Paulista (entrada por aquisição × orgânica). cip pp.161, 166 transcritas. Errata: Flatline 25% → 20,2%; Xhead mercado 2,85× não dobra, preço +20% não +15%, metas 2%/US$500M × +US$16M incompatíveis; Blade lacuna de 4 semanas. Unidade longa: Blade pode ser encurtado."
     },
     {
       "id": "P5",
       "title": "Projeto — o modelo de negócio de uma empresa real",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
       "notes": "Escrita (5 marcos). Projeto com 10-K escolhido do menu da B2 (README da B2); o curso não distribui os filings: o aluno traz ou cola Item 1/1A/demonstrações. ms-meli como exemplo do entregável. Fluência: memo de 1 página sobre uma segunda empresa (outro país e setor), critérios Passes-if."
     },
     {
       "id": "7.1",
       "title": "De zero a um: monopólio, segredos e distribuição",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
       "notes": "Escrita (6 marcos). Fluência: pitch inventado Sorriso Fácil (software odontológico; CLV 9.360, CAC 4.500, receita-teto R$ 561,6 mi ≈ US$ 102 mi, não devolve fundo de US$ 150 mi). Dados do thiel de 2012-14; caps. 9-10 (pp.79-94) à discrição do tutor. Nubank/iFood/Rappi/MELI, antitruste e Google fora do material."
     },
     {
       "id": "7.2",
       "title": "Financiar uma startup: rodadas, diluição e preferências",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
       "notes": "Escrita (6 marcos). Fluência: Tijolo Digital (nota convertida pelo teto, série A 1x não participante, três saídas e ponto de conversão). Não usa vc pp.106-124. Errata: vc p.17 \"$10,000\" por $10.00; p.25 $5,075,000 por $5,060,000; p.72 (1-0.8) por (1-0.2); Fig.6.10 p.74 contradiz o texto. LC 182/2021, flip Delaware/Cayman, SAFE post-money YC fora do material."
     },

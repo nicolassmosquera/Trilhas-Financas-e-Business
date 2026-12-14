@@ -102,7 +102,7 @@ Um curso socrático que roda dentro do [Claude Code](https://code.claude.com). O
 | 6.10 | Avaliar a gestão e a alocação de capital | Histórico, incentivos, alocação de capital, crescimento e M&A. |
 | 6.11 | Market sizing e o método de caso | Estimativas de mercado, perguntas de fatores, o Ivy Case System. |
 | P3 | Prática — Case in Point I | Harley-Davidson, Coors e Netflix. |
-| P4 | Prática — Case in Point II | Casos de lucratividade, entrada em mercado e M&A. |
+| P4 | Prática — Case in Point II | Xhead (entrada em mercado), Flatline (lucratividade) e Blade to Blade (M&A). |
 | P5 | Projeto — o modelo de negócio de uma empresa real | Ler o Item 1, desenhar o modelo de negócio, as forças, o poder e o fluxo do dinheiro. |
 | **7** | **Empreender (opcional)** | |
 | 7.1 | De zero a um: monopólio, segredos e distribuição | Monopólio × competição, vantagem do último a chegar, lei de potência, distribuição. |
