@@ -1,6 +1,6 @@
 {
   "phase": "writing",
-  "updated_at": "2026-12-14T03:18:20.158Z",
+  "updated_at": "2026-12-14T03:19:27.972Z",
   "creator_source_dir": "/home/nicolas-mosquera/Trilhas-Financas-e-Business/_extracoes/Trilha-B1-Como-Funcionam-os-Negocios (extrações); PDFs já em materials/raw/",
   "decisions": {
     "structure": "design-from-book (híbrido): ementa desenhada pela estrutura dos materiais e aprovada como está em 2026-12-13 (.builder/work/ementa-proposta.md). Ordem: receber e pagar → documento fiscal e giro → pessoas, forma jurídica e quebra → comex e operações → impostos → lentes → empreender (opcional). Sempre Brasil × EUA.",
@@ -21,7 +21,7 @@
       "cip pp.33-61 (exemplos de market sizing, factor questions, notas)": "6.11 (ensino)",
       "cip pp.124-136 (Case Starts)": "6.11 (exercícios dentro da aula; nunca a fluência)",
       "cip pp.100-112 Harley-Davidson; pp.113-123 Coors; pp.139-145 Netflix": "P3",
-      "cip pp.146-255 (Xhead … The Best Shot)": "P4 escolhe 3 ou 4 (lucratividade, entrada em mercado, M&A) e registra quais; os não escolhidos ficam livres para nada",
+      "cip pp.146-255 (Xhead … The Best Shot)": "P4 usa Xhead pp.146-153, Flatline pp.159-167, Blade to Blade pp.168-176; os demais ficam sem uso",
       "cip pp.256-322 (partner cases)": "reservados, sem uso",
       "6.11 fluência": "market sizing novo, inventado pelo redator (mercado brasileiro), fora de qualquer exemplo do cip",
       "vc pp.106-124 (três exemplos passo a passo de cap table)": "P6 (com números novos); 7.2 não usa essas páginas",
@@ -79,7 +79,9 @@
       104,
       141,
       142,
-      144
+      144,
+      161,
+      166
     ]
   },
   "open_questions": [
@@ -381,9 +383,9 @@
     {
       "id": "P4",
       "title": "Prática — Case in Point II",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita (4 marcos). Casos escolhidos: Xhead pp.146-153 (entrada), Flatline pp.159-167 (lucro), Blade to Blade pp.168-176 (M&A); os demais de pp.146-255 ficam sem uso. Fluência: Pão Dourado compra Forno Paulista (entrada por aquisição × orgânica). cip pp.161, 166 transcritas. Errata: Flatline 25% → 20,2%; Xhead mercado 2,85× não dobra, preço +20% não +15%, metas 2%/US$500M × +US$16M incompatíveis; Blade lacuna de 4 semanas. Unidade longa: Blade pode ser encurtado."
     },
     {
       "id": "P5",

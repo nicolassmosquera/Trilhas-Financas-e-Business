@@ -834,10 +834,15 @@
       "title": "Prática — Case in Point II",
       "kind": "practice",
       "module": "6",
-      "milestones": [],
+      "milestones": [
+        "xhead-entrada",
+        "flatline-lucro",
+        "blade-fusao-e-aquisicao",
+        "a-lente-de-cada-caso"
+      ],
       "fluency": true,
       "sources": [
-        "cip pp.146-322 (três ou quatro casos escolhidos pelo redator)"
+        "cip pp.146-153 (Xhead), 159-167 (Flatline), 168-176 (Blade to Blade)"
       ],
       "covers": "Casos de lucratividade, entrada em mercado e M&A"
     },
