@@ -77,7 +77,7 @@ Moat acrescenta um segundo olhar para o *tipo*: decompor ROIC = margem NOPAT × 
 
 **Erros e armadilhas do material.**
 - [greenwald p.35] diz que patentes duram "geralmente dezessete anos": regra americana antiga; hoje 20 anos do depósito, nos EUA e no Brasil. Os dados da Intel, AMD, Microsoft, Dell e Apple são do início dos anos 2000: use como método, não como retrato atual.
-- [greenwald p.67] Tabela 4.3: a margem operacional ajustada da Gateway aparece como ".6%"; a média de 5,8% só fecha se for **6,6%** (2,2 + 6,5 + 8,0 + 6,6 = 23,3; ÷ 4 = 5,8) e a margem líquida de 5,1% é menor, como o texto diz. Não conferi a imagem; trate como erro de impressão provável.
+- [greenwald p.68] Tabela 4.3: a margem operacional ajustada da Gateway aparece como ".6%"; a média de 5,8% só fecha se for **6,6%** (2,2 + 6,5 + 8,0 + 6,6 = 23,3; ÷ 4 = 5,8) e a margem líquida de 5,1% é menor, como o texto diz. Conferido na imagem da p.68; trate como erro de impressão provável.
 - Microsoft: o texto [greenwald p.64] usa caixa médio de US$ 35 bilhões e capital sem caixa de US$ 13,5 bilhões; a Tabela 4.1 [greenwald p.65] usa o caixa de fim de ano, US$ 38,6 bilhões, e US$ 13,6 bilhões. A diferença é de média × fim de ano; o ROIC do software fica em cerca de 49% pelos dois caminhos (6,6 ÷ 13,5 = 48,9%; 6,6 ÷ 13,6 = 48,5%).
 - [besanko p.67] diz que o limite entre as duas tecnologias é "375 milhões de dólares"; são **milhões de latas**. No exemplo de escopo [besanko p.65] "0,05 centavo de dólar" por resma é US$ 0,05 (as contas do livro só fecham assim).
 - [moat p.54] Exhibit 35 e [moat p.53] Exhibit 33 vêm como gráficos; o extrato só traz rótulos. Não cite posições de empresas no gráfico; use a Exhibit 34 (tabela).
