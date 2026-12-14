@@ -1,6 +1,6 @@
 {
   "phase": "review",
-  "updated_at": "2026-12-14T03:28:14.377Z",
+  "updated_at": "2026-12-14T03:30:02.534Z",
   "creator_source_dir": "/home/nicolas-mosquera/Trilhas-Financas-e-Business/_extracoes/Trilha-B1-Como-Funcionam-os-Negocios (extrações); PDFs já em materials/raw/",
   "decisions": {
     "structure": "design-from-book (híbrido): ementa desenhada pela estrutura dos materiais e aprovada como está em 2026-12-13 (.builder/work/ementa-proposta.md). Ordem: receber e pagar → documento fiscal e giro → pessoas, forma jurídica e quebra → comex e operações → impostos → lentes → empreender (opcional). Sempre Brasil × EUA.",
@@ -211,35 +211,35 @@
     {
       "id": "4.3",
       "title": "Produção e gargalos",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
       "notes": "Escrita (5 marcos). Fluência: Roda Livre bicicletas, restrição na Pintura (166,7h > 150h), próxima restrição Corte. Errata: goal numeração impressa = PDF−3; erp 6.999 caixas = arredondamento de 7.000; erp p.115 cita Figure 4-10 para tela 4-12. Valores do marco de dinheiro hipotéticos (aveia R$ 40k/caminhão, D+30/D+40). Fora do material: CPC 16/ASC 330 exigem absorção."
     },
     {
       "id": "4.4",
       "title": "Supply chain: ajuste estratégico, drivers e métricas",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
       "notes": "Escrita (6 marcos). Fluência: Lume Cosméticos (60 dias de estoque × edição de 49 dias, 6.600 un. encalhadas). chopra p.74 transcrita da imagem. Errata sinalizadas: p.74 margem com EBIT × ROA com NI+juros(1−t) (inconsistente); ROA definido com ativo médio mas exemplos usam saldo de fim de ano; Tabela 3-2 giro 43,8 eletrônicos suspeito. Prazos de cartão D+30 marcados fora do material (já cobertos na 1.5 — o revisor pode trocar por remissão à 1.5/cmn-4734)."
     },
     {
       "id": "4.5",
       "title": "Estoque e disponibilidade",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
       "notes": "Escrita (4 marcos). Fluência: Pedal Sul, capacetes; Q*≈333, ss/ROP a 90/95/99%. Errata Chopra sinalizadas (Eq.12.6 p.379, p.382 D3/E3, p.336 linhas repetidas, p.345 q_0=O, pp.343/346 lacunas, App.12D σ²). pp.388-399 lidas por alto; alegação p.390 não verificada. Sem Selic/Fed fixos (tutor pede consulta); descontos por quantidade só como background. Decisão do builder: manter assim."
     },
     {
       "id": "4.6",
       "title": "Distribuição, e-commerce e transporte",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
       "notes": "Escrita (5 marcos). Fluência: Curadoria Canastra (vans próprias × transportadora, SP e Rio; breakeven 1.125 e ~427 pedidos/mês). chopra p.478 fórmulas truncadas no extrato (Exemplos 14-2/3/4 recalculados, conferem); Tabela 4-11 OCR \"11\" deveria ser +1. Dados de transporte de 2002/2009. Incoterms ficam na 4.1 (decisão do builder)."
     },
     {
       "id": "4.7",
       "title": "Custeio para decidir: por ordem, ABC e rateio",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
       "notes": "Escrita (5 marcos). Fluência: Café Serra Alta, 3 clientes/3 pools (por receita 78k/16k/46k; ABC 133,8k/−11k/17,2k; encerrar Empório perde R$ 9.400). boyd pp.84 e 274 sem texto (não usadas). Errata: Tab.14-4 p.256 cabeçalho Fixed onde é variável; Tab.14-7 p.263 545.555→545.455; p.100 % sobre custo chamado de sobre vendas; Tab.4-2 p.77 sem total (1.591). Fora do material: CPC 16, IRC §263A, BDI, SPED Bloco K (conferir)."
     },
@@ -260,14 +260,14 @@
     {
       "id": "5.3",
       "title": "Split payment e a nota fiscal da reforma",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
       "notes": "Escrita (5 marcos). Fluência: óptica, consumidora, cartão 3x, split simplificado com percentuais fictícios (CBS 0,70%/IBS 0,05%, marcados no enunciado — mantido pelo builder). NT-IBS não menciona split; data de entrada e percentuais do simplificado fora das fontes. PARA O REVISOR: 2.1 cita [nt-ibs p.75] para a dispensa de recolhimento em 2026, o correto é art. 348 §1 LC 214 [lc214 p.94]; conferir se 5.2 usa os mesmos termos (débito extinto / crédito só com extinção, art. 47) que a 5.3."
     },
     {
       "id": "5.4",
       "title": "Regimes diferenciados, Simples, Imposto Seletivo e a transição",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
       "notes": "Escrita (5 marcos). Fluência: Caixas Boa Vista, Simples × regular com 70% B2B/30% B2C (55,89 × 60; virada ≈50,4%). Compilado lc214 com redações antiga e nova lado a lado (vale LC 227). Data de início do IS não está nas fontes. IS na base pela EC 132 §6º IV. Fontes extras: lc214 pp.143-146 (LC 123), ec132 p.3 — adicionadas ao map. pp.119-137 não usadas. Alíquota de referência 2027 ilustrativa 26%."
     },
