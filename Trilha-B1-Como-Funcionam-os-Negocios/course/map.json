@@ -757,7 +757,14 @@
       "title": "Ler um 10-K e entender o negócio",
       "kind": "lesson",
       "module": "6",
-      "milestones": [],
+      "milestones": [
+        "mapa-do-10-k",
+        "como-ganha-dinheiro",
+        "quem-e-o-cliente",
+        "o-que-pode-matar",
+        "do-negocio-ao-caixa",
+        "gaap-ifrs-e-o-brasil"
+      ],
       "fluency": true,
       "sources": [
         "visa pp.5-66 (Items 1 e 1A)",
@@ -771,7 +778,13 @@
       "title": "Avaliar a gestão e a alocação de capital",
       "kind": "lesson",
       "module": "6",
-      "milestones": [],
+      "milestones": [
+        "quem-esta-no-comando",
+        "incentivos-e-o-que-compram",
+        "usos-do-caixa-e-valor-por-real",
+        "recompra-cria-ou-destroi",
+        "crescimento-e-fusoes"
+      ],
       "fluency": true,
       "sources": [
         "shearn pp.195-344 (partes)",
@@ -784,10 +797,18 @@
       "title": "Market sizing e o método de caso",
       "kind": "lesson",
       "module": "6",
-      "milestones": [],
+      "milestones": [
+        "o-que-e-o-caso",
+        "market-sizing",
+        "market-sizing-brasil",
+        "factor-questions",
+        "ivy-passos",
+        "cenarios-e-recomendacao"
+      ],
       "fluency": true,
       "sources": [
-        "cip pp.30-97"
+        "cip pp.30-97",
+        "cip pp.124-136 (Case Starts, só nos marcos)"
       ],
       "covers": "Estimativas de mercado, perguntas de fatores, o Ivy Case System"
     },

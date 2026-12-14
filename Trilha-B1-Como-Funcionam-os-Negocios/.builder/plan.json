@@ -1,6 +1,6 @@
 {
   "phase": "writing",
-  "updated_at": "2026-12-13T21:31:27.217Z",
+  "updated_at": "2026-12-14T03:14:16.310Z",
   "creator_source_dir": "/home/nicolas-mosquera/Trilhas-Financas-e-Business/_extracoes/Trilha-B1-Como-Funcionam-os-Negocios (extrações); PDFs já em materials/raw/",
   "decisions": {
     "structure": "design-from-book (híbrido): ementa desenhada pela estrutura dos materiais e aprovada como está em 2026-12-13 (.builder/work/ementa-proposta.md). Ordem: receber e pagar → documento fiscal e giro → pessoas, forma jurídica e quebra → comex e operações → impostos → lentes → empreender (opcional). Sempre Brasil × EUA.",
@@ -344,23 +344,23 @@
     {
       "id": "6.9",
       "title": "Ler um 10-K e entender o negócio",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita (6 marcos; redator interrompido pelo limite de uso no fim, skill completo). Visa como documento de trabalho."
     },
     {
       "id": "6.10",
       "title": "Avaliar a gestão e a alocação de capital",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita (5 marcos; redator interrompido pelo limite de uso no fim, skill completo). Collins Level 5 pp.33-48 e porco-espinho."
     },
     {
       "id": "6.11",
       "title": "Market sizing e o método de caso",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita (6 marcos; redator interrompido pelo limite de uso no fim, skill completo). Fluência: banho e tosa no Brasil. Usa Case Starts CS1, CS4, CS5 (cip pp.125-135) nos marcos, conforme alocação. PARA O REVISOR: marco market-sizing-brasil (máquinas de lavar) tem estrutura próxima à da fluência — avaliar."
     },
     {
       "id": "P3",
