@@ -908,7 +908,12 @@
       "title": "Prática — a tabela de capitalização",
       "kind": "practice",
       "module": "7",
-      "milestones": [],
+      "milestones": [
+        "tabela-nota-e-pool-no-pre",
+        "tabela-pool-existente-e-a1",
+        "tabela-duas-rodadas-e-senioridade",
+        "ler-a-tabela-final"
+      ],
       "fluency": true,
       "sources": [
         "vc pp.106-124"

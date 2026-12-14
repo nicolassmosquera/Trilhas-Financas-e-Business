@@ -1,6 +1,6 @@
 {
   "phase": "review",
-  "updated_at": "2026-12-14T03:25:17.354Z",
+  "updated_at": "2026-12-14T03:27:25.307Z",
   "creator_source_dir": "/home/nicolas-mosquera/Trilhas-Financas-e-Business/_extracoes/Trilha-B1-Como-Funcionam-os-Negocios (extrações); PDFs já em materials/raw/",
   "decisions": {
     "structure": "design-from-book (híbrido): ementa desenhada pela estrutura dos materiais e aprovada como está em 2026-12-13 (.builder/work/ementa-proposta.md). Ordem: receber e pagar → documento fiscal e giro → pessoas, forma jurídica e quebra → comex e operações → impostos → lentes → empreender (opcional). Sempre Brasil × EUA.",
@@ -87,7 +87,7 @@
   "open_questions": [
     "3.1: vencimento do FGTS Digital ainda é dia 20? (marcado para o tutor conferir)",
     "3.2: manter os números da Lei 15.270/2025 (retenção de 10% sobre dividendos acima de R$ 50 mil/mês, de memória) ou só mencionar que 2026 mudou a tributação de dividendos?",
-    "4.1: IOF-câmbio importação ~0,38% e AFRMM 8% são de memória — confirmar.",
+    "4.1: IOF-câmbio ~0,38% e AFRMM 8% (Lei 14.301/2022 reduziu de 25%) são de memória — a revisão manteve 8%; conferir.",
     "4.1: reembolsos da IEEPA após a decisão da Suprema Corte não estão no material (marcado fora do material) — ok?",
     "3.3: o marco dos R$ 100 usa a leitura literal do art. 83 (trabalhista até 150 SM antes do crédito com garantia real), sinalizada como discutível — ok?"
   ],
@@ -165,7 +165,7 @@
     {
       "id": "2.2",
       "title": "Financiar o giro: duplicata, desconto, FIDC e factoring",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
       "notes": "Marcos 5. Volumes de FIDC/debêntures são somas do redator sobre anbima p.4 (fluxo; bcb-ref p.28 é estoque).  Builder corrigiu: marco seguir-uma-duplicata virou rota única de factoring (R$ 94,00), a comparação banco × FIDC ficou só na fluência."
     },
@@ -410,9 +410,9 @@
     {
       "id": "P6",
       "title": "Prática — a tabela de capitalização",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita (4 marcos): Cobre Labs, Vento Bikes, Aurora Drones (números novos, conferidos). Fluência: Brisa Mobilidade, seed com pool no pré, série A, série B de baixa com antidiluição de média ponderada de base ampla (fórmula dada no enunciado), cascata em 3 saídas. Errata vc: p.108 4.663.842→4.633.842 e 208.825→208.285; p.113 (4.600.000−400.000)→(5.000.000−400.000); pp.116-118 pré-money inclui notas no texto mas não na conta, p.117 \"4,114,2816\"; p.121 2016→2017; p.122 \"3 million\"→3.595.369; p.123 rótulos RVA-1/RVB. PARA O REVISOR: a antidiluição não é ensinada na 7.2 (fórmula dada no enunciado) — é justo? Unidade pesada: marco 4 pode ir para a sessão seguinte."
     },
     {
       "id": "7.3",
