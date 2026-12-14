@@ -851,7 +851,13 @@
       "title": "Projeto — o modelo de negócio de uma empresa real",
       "kind": "practice",
       "module": "6",
-      "milestones": [],
+      "milestones": [
+        "leitura-do-item-1",
+        "modelo-de-negocio-e-fluxo",
+        "forcas-e-profit-pool",
+        "vantagem-e-poder",
+        "gestao-e-capital"
+      ],
       "fluency": true,
       "sources": [
         "um 10-K da B2 escolhido pelo aluno",
