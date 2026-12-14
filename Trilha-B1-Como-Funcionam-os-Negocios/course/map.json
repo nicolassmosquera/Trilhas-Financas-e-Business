@@ -920,7 +920,14 @@
       "title": "Gerir quando dá errado",
       "kind": "lesson",
       "module": "7",
-      "milestones": [],
+      "milestones": [
+        "guerra-ou-paz",
+        "dizer-a-verdade",
+        "demitir-do-jeito-certo",
+        "custo-no-brasil-e-eua",
+        "executivos-e-ambicao",
+        "decidir-sem-saber"
+      ],
       "fluency": true,
       "sources": [
         "horowitz pp.52-199 (partes)"

@@ -1,6 +1,6 @@
 {
   "phase": "writing",
-  "updated_at": "2026-12-14T03:21:57.332Z",
+  "updated_at": "2026-12-14T03:23:25.972Z",
   "creator_source_dir": "/home/nicolas-mosquera/Trilhas-Financas-e-Business/_extracoes/Trilha-B1-Como-Funcionam-os-Negocios (extrações); PDFs já em materials/raw/",
   "decisions": {
     "structure": "design-from-book (híbrido): ementa desenhada pela estrutura dos materiais e aprovada como está em 2026-12-13 (.builder/work/ementa-proposta.md). Ordem: receber e pagar → documento fiscal e giro → pessoas, forma jurídica e quebra → comex e operações → impostos → lentes → empreender (opcional). Sempre Brasil × EUA.",
@@ -117,7 +117,7 @@
     {
       "id": "1.3",
       "title": "Débito recorrente: Pix Automático e ACH",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
       "notes": "Marcos 5; fluência Clínica Sorriso Certo (BH × Ohio), set/2026 com feriados de 7/9 (datas conferidas pelo builder). Material: ach p.5 \"just under 50%\" × ach-vol 44/56%; +9,9% B2B arredondado."
     },
@@ -418,9 +418,9 @@
     {
       "id": "7.3",
       "title": "Gerir quando dá errado",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita (6 marcos). Fluência: Logiplan (demissão/pivô com informação incompleta, custo no Brasil). horowitz não tem o \"scorecard\" nas pp.52-199; usadas pp.169-176. CLT, aviso proporcional, multa 40%, STF Tema 638 (2022), at-will e WARN fora do material, de memória — revisor confere."
     }
   ],
   "known_issues": [
