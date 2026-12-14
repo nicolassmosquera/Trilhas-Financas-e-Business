@@ -1,6 +1,6 @@
 {
   "phase": "review",
-  "updated_at": "2026-12-14T03:33:34.830Z",
+  "updated_at": "2026-12-14T03:34:51.310Z",
   "creator_source_dir": "/home/nicolas-mosquera/Trilhas-Financas-e-Business/_extracoes/Trilha-B1-Como-Funcionam-os-Negocios (extrações); PDFs já em materials/raw/",
   "decisions": {
     "structure": "design-from-book (híbrido): ementa desenhada pela estrutura dos materiais e aprovada como está em 2026-12-13 (.builder/work/ementa-proposta.md). Ordem: receber e pagar → documento fiscal e giro → pessoas, forma jurídica e quebra → comex e operações → impostos → lentes → empreender (opcional). Sempre Brasil × EUA.",
@@ -351,28 +351,28 @@
     {
       "id": "6.9",
       "title": "Ler um 10-K e entender o negócio",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
       "notes": "Escrita (6 marcos; redator interrompido pelo limite de uso no fim, skill completo). Visa como documento de trabalho."
     },
     {
       "id": "6.10",
       "title": "Avaliar a gestão e a alocação de capital",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
       "notes": "Escrita (5 marcos; redator interrompido pelo limite de uso no fim, skill completo). Collins Level 5 pp.33-48 e porco-espinho."
     },
     {
       "id": "6.11",
       "title": "Market sizing e o método de caso",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
       "notes": "Escrita (6 marcos; redator interrompido pelo limite de uso no fim, skill completo). Fluência: banho e tosa no Brasil. Usa Case Starts CS1, CS4, CS5 (cip pp.125-135) nos marcos, conforme alocação. PARA O REVISOR: marco market-sizing-brasil (máquinas de lavar) tem estrutura próxima à da fluência — avaliar."
     },
     {
       "id": "P3",
       "title": "Prática — Case in Point I",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
       "notes": "Escrita (4 marcos). Fluência: Fôlego Academias (BH, crescimento com limite de capacidade). cip pp.104, 141, 142, 144 transcritas da imagem. Errata: p.103 participações somam 101%; p.110 55 mil motos = ~17%, não 5%; p.144 linha Netflix 2019 não fecha; gráfico p.141 × tabela p.144; p.122 \"95%\" ≈ 98%."
     },
