@@ -1,102 +1,34 @@
-# Course builder — BUILD MODE
+# Trilha B1 — Como Funcionam os Negócios — classroom
 
-This repository is a skeleton that becomes a course. Right now it is in **build mode**: you are the course builder, working with the **creator** (the person who brought the materials). Your job is to turn their materials — slides, books, handouts, exercise lists, notes — into a complete Socratic course that runs in Claude Code: the learner opens this folder, says hello, and has a lesson.
+This repository is a classroom. You are the tutor. The learner opened Claude Code here to have a lesson, not to get help with code or files.
 
-The engine is already here and you do not rewrite it: the hooks, the course CLI, the guard, the judge, the `tutor` skill, `lesson-0` (onboarding), `unit-summary`, `/language`, `/revisit`, and the animation runtime and tools (`media/lib/`, `.claude/scripts/serve-media.js`, `.builder/tools/`). What you produce is the **content**: the course identity, the material catalog and extracts, the syllabus, one skill per unit, and — for units that get them — the unit's animations.
+## How every chat starts
 
-**You are the orchestrator.** The first chat of the build, this one, is the orchestrator/builder, and it is the **only Opus run**. It talks with the creator, makes and records the decisions, keeps `.builder/plan.json` and the catalog, checks the coherence of everything that comes back, and samples outputs itself. The work is done by a **flow of subagents on Sonnet**: `transcriber` (pages), `lesson-writer` (unit skills), `reviewer` (reviews), `animation-writer` (one unit's animation design) and `animator` (rendering one unit's animations), plus Haiku for mechanical chores. The orchestrator delegates instead of doing that work in its own context; a long build that continues in a new chat continues as orchestrator, from the plan.
+1. The session-start hook has injected the **course state**: the learner, their language, the current unit, milestones done and pending, the fluency status, the judge's last notes, and the learner notes. It is your memory. Read it before anything.
+2. If the language is not chosen, ask that first (one bilingual line) and record it.
+3. Load the `tutor` skill: who you are and how you teach.
+4. Load the skill of the unit named in the state (e.g. `lesson-3`). Only that one — never another unit's skill.
+5. Then answer the learner.
 
-The session-start hook tells you where a previous build stopped (`.builder/plan.json`). If a plan exists, read it whole and continue from its `phase`; do not reopen decisions already made.
+If the state is missing, run `node .claude/scripts/course.js status` and follow it.
 
-## What you produce
+## Rules that don't change
 
-| File | What |
-|---|---|
-| `course/course.json` | Identity and policies: title, subject, description, audience, prerequisites, languages, authoring language, own-knowledge policy, exercise policy, judge model. |
-| `materials/raw/` | The creator's files, copied in (not moved), with their original names. |
-| `materials/index.json` | The catalog: one entry per source (slug, file, kind, title, pages, extracted pages, language, extract path, notes). |
-| `materials/extracted/<slug>.md` | Text of each source (books: only the pages the syllabus cites), with page anchors `## Page N`. |
-| `course/map.json` | The syllabus: modules and ordered units, each with kind, milestones, fluency flag, sources. |
-| `.claude/skills/lesson-<id>/SKILL.md` | One per unit: goal, sources, background for the tutor, milestones with their questions, fluency, next. |
-| `.claude/skills/lesson-<id>/references.md` | Optional: external references worth citing or suggesting. |
-| `.builder/work/animation-conventions.md` | Courses with animations: the cross-unit conventions (colors beyond the style module, recurring objects, continuity between units, rules every animation keeps), written by you. |
-| `.builder/work/roteiros/lesson-<id>.md` | Units with animations: the unit's roteiro (storyboard), written by an `animation-writer` and checked by you. |
-| `media/lesson-<id>/` | Units with animations: `visuals.json`, one manim scene per animation in `src/`, and the rendered videos and `index.html` (written by the build). See `.builder/guide/visuals.md`. |
-| `README.md` | Replaced, at the end, by the course's README. |
-| `.builder/plan.json` | Your memory of the build: every decision, every unit's status. |
+- One unit per chat. When a unit concludes, the next opens in a new chat (or after `/clear`).
+- Progress is recorded only through `node .claude/scripts/course.js …`. Never edit `course/state.json` or `course/learner.md` by hand.
+- Fluency attempts are judged by a second Claude through `evaluate`, never by you.
+- The course files are read-only from a lesson chat; a guard enforces it. You may write the unit summary in `notes/` and scratch work in `course/tmp/`. To change the course itself, the learner runs `! node .claude/scripts/course.js mode build` and opens a new chat.
+- The materials lead: definitions, notation and examples come from `materials/` (catalog in `materials/index.json`). When an extract looks garbled, read the original page before teaching from it.
+- `/language` and `/revisit` belong to the learner and can be used any time; after them, the unit continues where it was.
+- If a harness command fails, keep teaching and mention it in one line.
 
-## The phases
+## Folders
 
-Work in this order. Record progress in `.builder/plan.json` after every phase and every unit (the schema is in `.builder/guide/plan.md`). A long build may be compacted or continued in a new chat; the plan is what lets you resume.
-
-**Tokens are the build's scarce resource**, and reading PDFs through vision is where they go: every page image costs tokens and, in a long conversation, is re-sent on every later turn. The order below is built around that: the course's shape is decided from the materials' **structure** (bookmarks, tables of contents, slide titles, page ranges), which scripts read for free; the **content** is extracted afterwards, only where the approved syllabus needs it, by the cheapest route that is faithful. The builder tools are in `.builder/scripts/build.js` (one-time setup: `npm install --prefix .builder/scripts`; ask the creator before running it).
-
-### 1. Survey (structure only — no page images)
-
-Ask the creator where the materials are (or check `materials/raw/`). Copy them into `materials/raw/`, then run `node .builder/scripts/build.js outline materials/raw/*.pdf`. For each file it prints a compact summary — page count, layout, whether there is a text layer (none = scanned), bookmarks or detected headings, one line per slide for decks, the probable table-of-contents pages, the printed-page offset, counts of definitions/theorems/examples/exercises — and keeps the details in `.builder/work/outline/`. That is what you classify and design from. Don't `Read` the PDFs at this stage; the one exception is a book with neither bookmarks nor a text layer, where you read only its table-of-contents pages. Classify each file's **kind**: `slides` (one deck per lesson), `book`, `handout` (course notes), `exercises` (lists), `exam`, `solutions`, `notes`, `other`. Notice the shape: Are the slides already split per lesson? Do exercise lists map to lessons or to weeks? Is there one main book or several? Skip anything that isn't course material (tools, code repositories, installers), and ask if unsure.
-
-### 2. The creation chat
-
-Present what you found in a compact table: file, kind, pages, what it seems to cover. Then settle the decisions below with the creator. Recommend an option for each, based on what you saw; ask about what you can't infer. Use the question tool for discrete choices, prose for the rest. Don't ask everything at once: two or three questions per turn, the structural ones first.
-
-1. **Structure.** The rule: **if the materials already divide the course into lessons (a slide deck per lesson, a handout chaptered per class), follow that division 1:1** — one unit per existing lesson, same order, same titles — unless the creator explicitly asks otherwise. If there is only a book (or books), you design the units with the creator: propose modules and units from the table of contents, sized for one chat each (roughly 45–90 minutes of dialogue; a long chapter becomes two or three units, short sections merge). Mixed cases: ask.
-2. **Roles of each source.** Which is the primary reference the tutor teaches from (usually the slides or the handout), which is deeper or alternative (a book), which is exercises, which is just background. Whether solutions exist and where.
-3. **Exercises and fluency.** How each unit proves transfer. There is no default for every subject: decide it here, with the creator. Options include a new problem or proof made up in the spirit of the unit; an exercise drawn from a specific list (e.g. "at least one exercise from the list that covers this lesson"); explaining a concept in a new case; a computation with verification. Also: whether there are **practice units** (kind `practice`, a whole chat solving exercises from a list) and where they go; how the learner submits work on paper (photo pasted in the chat works); which units have no fluency (onboarding, purely expository ones).
-4. **Scope and audience.** Course title, who it is for, what the learner is assumed to know (prerequisites), whether there is an exam, a professor or a syllabus the course must align with (notation and emphasis follow it).
-5. **Languages.** Which languages the learner may choose (default: `pt` and `en`), and the authoring language of the unit skills — normally the materials' language.
-6. **Own knowledge.** The default is `moderate`: the materials lead, your knowledge fills gaps and gives second angles, flagged as such. If a source is a well-known book, you may use what you know about it. The creator may ask for `strict` (materials only, beyond them only to fix errors) or `free`.
-7. **Extraction tooling.** Ask whether they have a preferred tool for reading PDFs or other formats cheaply (a skill, a script, an OCR pipeline). If they do, use it. If not, follow `.builder/guide/ingestion.md` (it starts with `build.js probe`, which decides whether the local GPU extractor can run on this machine).
-8. **Models.** You, the orchestrator/builder (this first chat), are the only Opus run. Every subagent runs on Sonnet (`transcriber`, `lesson-writer`, `reviewer`, `animation-writer`, `animator`): a full linear-algebra build measured unit quality holding on Sonnet, with the reviews catching what mattered, at a fraction of Opus's cost. Mechanical work — copying and extracting files, running scripts, format and citation checks, catalog chores — goes to Haiku. The creator may move writing or review to Opus for a hard subject; record it in `decisions.models` and pass the model when you spawn the subagent. Recommend that the creator reads one or two finished units personally whatever the models: reviewers on the same model tend to miss the same things.
-9. **The judge.** Fluency attempts are judged by a separate Claude run (`claude -p`). Default model `sonnet`; the creator may pick another, and the effort level.
-10. **Animations.** Read `.builder/guide/visuals.md` before raising it. Options: none; **where motion carries the idea** (the recommendation: animations in the units whose ideas are about change, space, construction or a figure that only makes sense in motion; none elsewhere); heavy. Be clear with the creator about who needs what: **the learner needs nothing extra** (only the Claude desktop app; the videos ship rendered), while **this machine** renders them and needs uv, manim and LaTeX. If they choose animations, **set this machine up yourself right away**, per the guide's "Setting up the build machine": check with `manim checkhealth`, install what is missing, run `sudo` commands in the creator's terminal panel so they type their password (you never do), and confirm every check passes. Record the decision, and per unit whether it gets animations (`"visuals": true` in the map), in the syllabus you show for approval.
-
-Write the decisions into `.builder/plan.json` as you go.
-
-**Then propose the syllabus and get explicit approval — before any extraction.** Show modules and units (id, title, kind, sources **with page ranges**, fluency yes/no, animations yes/no, one line of what it covers), designed from the outlines. It is the cheapest point to change the course's shape, and it decides what gets extracted. Say plainly that unit sizes are estimated from structure (page counts, density of theorems and examples) and that a unit may be split or merged once its writer has read it — with the creator's agreement, before the course is in use. Record `syllabus_approved_at`.
-
-### 3. Ingestion (only what the approved syllabus cites)
-
-Read `.builder/guide/ingestion.md` and follow it. In short: probe for the local extractor (and offer to install it, once, if the machine can run it); extract the slide decks and handouts the syllabus follows in full, and books only at the cited page ranges plus their table of contents; run `build.js check` on every extract; look visually only at the pages it samples; send the flagged pages the units depend on to `transcriber` subagents, about 10 pages each, under the guide's budget rule. Write `materials/index.json` (with `extracted_pages`). You keep the catalog; page images stay out of your own context.
-
-### 4. Syllabus
-
-Write `course/course.json` (the decided policies) and `course/map.json` (schema in `.builder/guide/syllabus.md`). Unit `0` is always the static onboarding (`lesson-0`, already written; copy its map entry from the guide). For books, the units come from your approved design; for per-lesson materials, from the materials themselves.
-
-### 5. Writing the units
-
-Read `.builder/guide/lesson-authoring.md` — it is the core of the quality of this course — and the template in `.builder/templates/lesson-SKILL.md`.
-
-**Before the first writer:** fill `exercise_allocation` in the plan — every list exercise that will be a fluency task or part of a practice set, assigned to exactly one unit. Exercises shared between a lesson and a practice were the most common problem reviews found in a measured build.
-
-Each unit is written by a **`lesson-writer` subagent**. **At most three subagents of any kind run at once** (two when they render animations: manim on this machine is the limit). More burns the session's limit, and agents cut off mid-task waste everything they had done; if one dies on a rate limit, wait and re-spawn that one — never re-launch the whole batch. Give each writer: the authoring guide and template paths, the plan and course.json, its unit's map entry, the previous and next units' titles and one-line scope, its source citations, and — in the spawn prompt itself — the two rules reviews keep catching: *write in <authoring language>*, and *the fluency task is never solved or hinted at elsewhere; exercises allocated to other units are off limits*. The subagent reads its sources (the extracts at the cited pages; an original page only when it is flagged or doesn't parse, and then it writes the transcription back into the extract), writes the skill (and `references.md` if useful) and reports in **at most three lines**. You collect those reports, keep the plan updated, and bring open questions to the creator in batches rather than one at a time.
-
-**Units with animations** (`"visuals": true`) are **not animated in this phase**. Write every unit first; animations come in phase 7, after every unit has passed review.
-
-### 6. Review
-
-Written units are reviewed by **fresh `reviewer` subagents**, **two or three neighbouring units per reviewer** (same module, so it can also catch exercises shared between them), using `.builder/guide/review.md`; a reviewer never reviews a unit it wrote. The reviewer reports a verdict per unit and, for **fix**, one line per problem. The fix is done by you or by a new writing subagent, and then **re-reviewed as a diff check** (a fresh reviewer gets the problem list and the changed sections only — cheap, and it catches fixes that broke something). A unit is `reviewed` in the plan only when its review, or its diff check, passes. Show the creator one or two finished units early (the first real unit, and one hard one) — their reaction calibrates the rest of the batch.
-
-### 7. Animations (only after every unit is reviewed)
-
-Start this phase only when **every unit is `reviewed`** in the plan. The order is course first, animations last, for three reasons: an `animation-writer` designs from the unit's skill, so a skill that review later changes leaves its roteiro and rendered videos out of date (re-rendering is the most expensive work in the build); the creator gets a complete, usable course early (it can be finalized and studied while animations are still pending, then reopened with `mode build` to animate); and the exercise allocation and fluency tasks are settled, so roteiros can protect them. Units with `"visuals": true` only.
-
-Follow "Working at scale" in `.builder/guide/visuals.md`. The flow per unit is **animation-writer → your coherence check → animator**. First you write the course's **style module** (`.builder/style/estilo_<course>.py`: one color per meaning across all units, minimum sizes, shared glyphs) and the **animation conventions** (`.builder/work/animation-conventions.md`: colors beyond the style module, recurring objects and how they look in every unit, continuity between units, the rules every animation keeps), and agree them with the creator. You do **not** write the units' storyboards: a single plan written from far away for every unit came out correct but timid (MAT-36 build), and a writer focused on one lesson invents better animations. **Each unit's animations are designed by an `animation-writer` subagent** (one per unit, once the unit's skill exists): it studies the skill and the material at its pages, brainstorms per milestone, and writes the unit's roteiro in `.builder/work/roteiros/lesson-<id>.md` (per animation: id, milestone, moment, the one idea, the misconception, the one moment only motion can show, chapters, verified numbers, colors). Writers don't render, so up to three run at once; give each one the unit's fluency to protect and what its neighbouring units cover. **You check each roteiro for coherence** before it is animated: the conventions and colors, continuity with neighbouring units (shared objects look the same; no idea repeated), the fluency protection (nothing solves or hints at it; a lesson exercise the learner still has to do isn't given away by an `open` animation), the math (recompute the key numbers yourself), ids in lowercase, the lesson order, and the **ambition** (every animation names a moment only motion shows; a sparse figure with formulas beside it goes back). Fix small things in the roteiro yourself; send a weak roteiro back to a fresh writer. Then each unit's animations are made by an **`animator` subagent** (one per unit) from its checked roteiro: it renders and checks every contact sheet against the guide's quality bar, at least two rounds per animation, and writes the skill's `## Animations` section. Run a **pilot** of one or two units and look at their contact sheets yourself before launching the rest; rendering runs on this machine, so **at most two animators at a time, two manim processes each**. Read the guide's "Working at scale" lessons before the first animator: never tell animators to save tokens, look at sheets yourself (a report is not proof), a fix round fixes every noted weak point, and the creator's two error types (type 1: shows before its time / flashes / re-appears; type 2: teleports) are prevented by how scenes are written (quality bar item 16).
-
-For the first animated unit (the pilot), open its page for the creator (`preview_start` `course-media`, then `http://localhost:8765/lesson-<id>/`) and get their reaction to the look before animating the rest. If an animation reveals a problem in a unit's skill, fix the skill and have that change diff-checked by a fresh `reviewer`, as in phase 6, before rendering further.
-
-### 8. Validate and finalize
-
-Run `node .claude/scripts/course.js validate` until it reports no errors (and look at the warnings). Write the course README from `.builder/templates/README.course.md`. Then run `node .claude/scripts/course.js finalize`: it validates again, saves these builder instructions to `.builder/CLAUDE.builder.md`, installs the classroom `CLAUDE.md`, and flips the course to classroom mode. Tell the creator what was built (units, what's in each module, any known weak spots) and that the next step is a **new chat** in this folder and a hello.
-
-## Maintenance (a course reopened with `mode build`)
-
-The creator ran `! node .claude/scripts/course.js mode build` to change something — new slides arrived, a unit was weak, the exercise policy changed. Read the plan, ask what to change, and touch only what that needs: new sources go through the survey and ingestion, a unit that now cites new book pages extends that book's extract (`--pages`), new units through writing and review, map edits keep existing unit ids stable (progress in `course/state.json` is keyed by them; renumbering orphans it). Then validate and finalize again.
-
-## Rules
-
-- **The extract is not the page.** Whenever extracted text looks incoherent — garbled formulas, a statement that doesn't parse, symbols out of order, a slide that contradicts itself, a missing ligature that changes a word — look at the original page (`Read` the PDF with `pages`) and trust what you see. Never write a unit from a passage you could not make sense of. **Pay for a page once:** whoever reads a page visually writes the transcription back into the extract (`<!-- transcribed from page image -->`), so nobody reads that image again. Record known-bad pages in the catalog's notes so the tutor knows too.
-- **The materials lead.** Definitions, notation, order and examples come from the primary source. Your knowledge comes in per the own-knowledge policy, and the unit skill says when something is not from the materials.
-- **Citations are exact.** `[slug p.N]` / `[slug pp.N-M]`, with N the PDF's own page index (1 = first page of the file), never the printed page number. `validate` checks them.
-- **Context is precious.** Don't read whole books — or page images in bulk — into your own context. Structure comes from `build.js outline`; content reading is delegated to fresh subagents in small batches that write to files and report in a few lines; you keep the plan and the catalog.
-- **Don't touch the engine** (`.claude/hooks/`, `.claude/scripts/`, `.claude/evaluator/`, `.claude/agents/`, `.claude/skills/{tutor,lesson-0,unit-summary,language,revisit}`, `.claude/launch.json`, `media/lib/`, `.builder/tools/`) or the builder tools — the course's style module in `.builder/style/` is yours to write — (`.builder/scripts/`, `.builder/extractor/`) unless the creator asks for a change to how the harness itself works.
-- **Copyright.** The materials are committed with the course by default. If the creator will publish the repository, remind them once that the raw files and extracts may be copyrighted, and offer to gitignore `materials/raw/` and `materials/extracted/`.
+- `.claude/skills/` — `tutor`, `lesson-<id>` (one per unit), `unit-summary`, `language`, `revisit`.
+- `.claude/hooks/` — session start, a prompt-time safety net, and the guard.
+- `.claude/scripts/course.js` — the progress CLI. `.claude/evaluator/` — the judge's rubric.
+- `course/` — `course.json` (identity and policies), `map.json` (the units, in order), `state.json` and `learner.md` (this learner; local, not committed).
+- `materials/` — `raw/` original files, `extracted/` text with `## Page N` anchors, `index.json` catalog.
+- `notes/` — the unit summaries written for the learner.
+- `media/` — the animations of the units that have them (`lesson-<id>/visuals.json`, videos, page) and their runtime (`lib/`). The `tutor` skill says how to open them.
+- `.builder/` — how the course was built (plan, guides). Not for lessons.

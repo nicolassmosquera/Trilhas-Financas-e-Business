@@ -1,6 +1,6 @@
 {
-  "phase": "review",
-  "updated_at": "2026-12-14T03:35:51.641Z",
+  "phase": "finalized",
+  "updated_at": "2026-12-14T03:36:35.478Z",
   "creator_source_dir": "/home/nicolas-mosquera/Trilhas-Financas-e-Business/_extracoes/Trilha-B1-Como-Funcionam-os-Negocios (extrações); PDFs já em materials/raw/",
   "decisions": {
     "structure": "design-from-book (híbrido): ementa desenhada pela estrutura dos materiais e aprovada como está em 2026-12-13 (.builder/work/ementa-proposta.md). Ordem: receber e pagar → documento fiscal e giro → pessoas, forma jurídica e quebra → comex e operações → impostos → lentes → empreender (opcional). Sempre Brasil × EUA.",
@@ -65,7 +65,8 @@
       "Fora da B1, de propósito: setores (B2); Kotler fora dos caps. 9, 10 e 16; Chopra fora dos caps. 1–4, 6, 11–12 e 14; Besanko parte V; Greenwald caps. 5–7 e 10–13 como leitura opcional; Boyd nos caps. que a F1 já usou (3, 6, 11, 12).",
       "Copyright: materials/raw/ já está no .gitignore; materials/extracted/ é commitado (o repositório é do criador).",
       "2026-12-13: o criador pediu para escrever todas as unidades antes de revisar, e revisão leve: a B1 quase não tem números e as fluências são abertas, então ele espera que a revisão mude pouco. Sem piloto de calibração.",
-      "2026-12-13: o criador decidiu que a revisão é feita no fim por reviewer(s) Sonnet (revisão geral), não pelo orquestrador; o orquestrador só escreve tudo e depois lança a revisão."
+      "2026-12-13: o criador decidiu que a revisão é feita no fim por reviewer(s) Sonnet (revisão geral), não pelo orquestrador; o orquestrador só escreve tudo e depois lança a revisão.",
+      "2026-12-14: revisão geral concluída (20 lotes de revisores Sonnet + 7 conferências de correção); todas as 47 unidades reviewed; curso finalizado. Animações (fase 7) não feitas: nenhuma unidade com visuals no map."
     ]
   },
   "syllabus_approved_at": "2026-12-13",
@@ -407,14 +408,14 @@
     {
       "id": "P6",
       "title": "Prática — a tabela de capitalização",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
       "notes": "Escrita (4 marcos): Cobre Labs, Vento Bikes, Aurora Drones (números novos, conferidos). Fluência: Brisa Mobilidade, seed com pool no pré, série A, série B de baixa com antidiluição de média ponderada de base ampla (fórmula dada no enunciado), cascata em 3 saídas. Errata vc: p.108 4.663.842→4.633.842 e 208.825→208.285; p.113 (4.600.000−400.000)→(5.000.000−400.000); pp.116-118 pré-money inclui notas no texto mas não na conta, p.117 \"4,114,2816\"; p.121 2016→2017; p.122 \"3 million\"→3.595.369; p.123 rótulos RVA-1/RVB. PARA O REVISOR: a antidiluição não é ensinada na 7.2 (fórmula dada no enunciado) — é justo? Unidade pesada: marco 4 pode ir para a sessão seguinte."
     },
     {
       "id": "7.3",
       "title": "Gerir quando dá errado",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
       "notes": "Escrita (6 marcos). Fluência: Logiplan (demissão/pivô com informação incompleta, custo no Brasil). horowitz não tem o \"scorecard\" nas pp.52-199; usadas pp.169-176. CLT, aviso proporcional, multa 40%, STF Tema 638 (2022), at-will e WARN fora do material, de memória — revisor confere."
     }
@@ -424,5 +425,6 @@
     "collins: OCR antigo, palavras às vezes coladas; legível.",
     "chopra: fórmulas de transporte (pp.460, 462, 477, 499) não transcritas; pp.228-229 com texto cifrado (fora das faixas citadas); erros do próprio livro listados no catálogo.",
     "Sem dados da ABECS e sem o McKinsey Global Payments Report (decisão de 2026-12-13)."
-  ]
+  ],
+  "finalized_at": "2026-12-14T03:36:35.515Z"
 }
