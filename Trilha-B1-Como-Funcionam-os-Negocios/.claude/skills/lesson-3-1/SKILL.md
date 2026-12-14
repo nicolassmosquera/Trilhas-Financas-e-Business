@@ -106,7 +106,7 @@ Feita pelo aluno sozinho, digitada ou com foto da conta à mão. O tutor não d�
 
 ## Out of scope
 
-IR da pessoa física sobre investimentos, previdência privada e planejamento de aposentadoria são da trilha F2 (diga que é outro curso). A forma jurídica da empresa e de seus sócios (pró-labore, distribuição de lucro, S.A., Ltda., C-corp, LLC) é a unidade 3.2. Falência e a posição do crédito trabalhista, 3.3 e 3.4. A reforma tributária (IBS, CBS) é módulo 5 e não toca a folha. Rescisão e a multa de 40% do FGTS, acordos coletivos, horas extras, adicional noturno e vale-transporte: só se o aluno perguntar, em uma linha, marcados *(fora do material)*.
+IR da pessoa física sobre investimentos, previdência privada e planejamento de aposentadoria são da trilha F2 (diga que é outro curso). A forma jurídica da empresa e de seus sócios (pró-labore, distribuição de lucro, S.A., Ltda., C-corp, LLC) é a unidade 3.2. Falência e a posição do crédito trabalhista: 3.3. A reforma tributária (IBS, CBS) é módulo 5 e não toca a folha. Rescisão e a multa de 40% do FGTS, acordos coletivos, horas extras, adicional noturno e vale-transporte: só se o aluno perguntar, em uma linha, marcados *(fora do material)*.
 
 ## Next
 

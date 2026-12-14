@@ -90,7 +90,7 @@ Faz-se por escrito, no chat, com contas à mão; o aluno declara as premissas qu
 
 **Expected answer:** pedido de compra (nenhum lançamento); recebimento de 180 cadeiras: débito Estoque 27.000 / crédito Recebido e não faturado (ou Fornecedores) 27.000; chega a NF-e de 200 (R$ 30.000) e o ERP faz a conferência de três vias (pedido 200, recebimento 180, fatura 200): diferença de quantidade, pagamento bloqueado até a regularização; caminho mais usual no Brasil *(fora do material)*: recusa parcial das 20 não recebidas com NF-e de devolução/entrada pela diferença de R$ 3.000, ou cancelamento e reemissão pelo fornecedor se o prazo permitir, ou, se as 20 vierem depois, novo recebimento e a NF-e fica regular com R$ 30.000 no total. Fatura de R$ 27.000 ok: débito Recebido e não faturado / crédito Fornecedores 27.000. Em D+30, boleto de R$ 27.000 pago: débito Fornecedores / crédito Banco 27.000. Nos EUA: mesma conferência, credit memo ou invoice corrigida, ACH em D+30 de US$ 27.000 (se a empresa for americana a quantia seria em dólares, com os mesmos números de unidades). Aceite rotas alternativas desde que a quantia paga seja a das 180 (ou das 200 só depois de elas chegarem).
 
-Segunda tentativa: troque o item e a divergência (nota com preço maior que o pedido, ou recebimento com 220 em vez de 200) e peça o mesmo.
+Segunda tentativa: troque o item e a divergência por uma que não foi trabalhada nos marcos (recebimento de 220 com pedido e nota de 200, ou mercadoria recebida e nota ainda não chegada) e peça o mesmo, conferindo o expected answer antes de julgar.
 
 ## Out of scope
 

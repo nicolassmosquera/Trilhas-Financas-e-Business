@@ -1,6 +1,6 @@
 {
   "phase": "review",
-  "updated_at": "2026-12-14T03:27:25.307Z",
+  "updated_at": "2026-12-14T03:28:14.377Z",
   "creator_source_dir": "/home/nicolas-mosquera/Trilhas-Financas-e-Business/_extracoes/Trilha-B1-Como-Funcionam-os-Negocios (extrações); PDFs já em materials/raw/",
   "decisions": {
     "structure": "design-from-book (híbrido): ementa desenhada pela estrutura dos materiais e aprovada como está em 2026-12-13 (.builder/work/ementa-proposta.md). Ordem: receber e pagar → documento fiscal e giro → pessoas, forma jurídica e quebra → comex e operações → impostos → lentes → empreender (opcional). Sempre Brasil × EUA.",
@@ -85,11 +85,8 @@
     ]
   },
   "open_questions": [
-    "3.1: vencimento do FGTS Digital ainda é dia 20? (marcado para o tutor conferir)",
-    "3.2: manter os números da Lei 15.270/2025 (retenção de 10% sobre dividendos acima de R$ 50 mil/mês, de memória) ou só mencionar que 2026 mudou a tributação de dividendos?",
     "4.1: IOF-câmbio ~0,38% e AFRMM 8% (Lei 14.301/2022 reduziu de 25%) são de memória — a revisão manteve 8%; conferir.",
-    "4.1: reembolsos da IEEPA após a decisão da Suprema Corte não estão no material (marcado fora do material) — ok?",
-    "3.3: o marco dos R$ 100 usa a leitura literal do art. 83 (trabalhista até 150 SM antes do crédito com garantia real), sinalizada como discutível — ok?"
+    "4.1: reembolsos da IEEPA após a decisão da Suprema Corte não estão no material (marcado fora do material) — ok?"
   ],
   "lessons": [
     {
@@ -158,7 +155,7 @@
     {
       "id": "2.1",
       "title": "NF-e × invoice: o que o documento fiscal carrega",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
       "notes": "Marcos 5. Material: moc p.19 exemplo de DV com 43 dígitos; numeração do anexo de contingência inconsistente; evento 610511 autorreferente; NT p.8 desatualizada. Prazo de cancelamento e leiaute do Anexo I fora do material."
     },
@@ -172,42 +169,42 @@
     {
       "id": "2.3",
       "title": "O giro nos EUA: crédito bancário, ABS e private credit",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
       "notes": "Marcos 5; fluência Millhaven Supply (ABL × securitização).  Builder corrigiu: marco seguir-100-dolares virou factoring americano com notificação (85 + 12 = 97); comparação ABL × ABS só na fluência."
     },
     {
       "id": "3.1",
       "title": "A folha de pagamento: eSocial × payroll americano",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
       "notes": "Marcos 5; fluência R$ 25.000/mês × US$ 240.000/ano (testa o teto do social security; marcos abaixo do teto). irs15 confirma 2026: wage base US$ 184.500, FUTA 6,0% com crédito 5,4% sobre US$ 7.000. Alíquotas BR e 5º dia útil fora do material."
     },
     {
       "id": "3.2",
       "title": "Forma jurídica e governança: S.A. e Ltda. × Delaware",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
       "notes": "Marcos 5. art. 202 padrão 50% (25% só em dois casos); tag along legal 80%. Lei 15.270/2025, IRRF do JCP 15%, Novo Mercado fora do material."
     },
     {
       "id": "3.3",
       "title": "Quando a empresa quebra: recuperação judicial × Chapter 11",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
       "notes": "Escrita. Fluência: voto/cram-down/DIP em caso inventado. Errata: extrato ch11 repete parágrafo da revogação sob The Final Decree; extrato da lei tem versões antigas e novas do mesmo artigo (usada a de 2020). §1129(b), prioridade absoluta e §507 fora do material."
     },
     {
       "id": "4.1",
       "title": "Câmbio e comércio exterior: marco cambial × tarifas",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
       "notes": "Escrita. Fluência: exportação Móveis Aroeira→Savannah US$60k FOB, Seção 301 25%. Errata: crs-ieepa (set/2025) desatualizado (SCOTUS decidiu 20/fev/2026); crs-tar-ativas × crs-tar-auth divergem na decisão; crs-tar-auth p.29 diz Trade Act em vez de Tariff Act de 1930; Lei 14.286 art.14 §4º duplicado. Cascata de tributos, Incoterms, Siscomex/DUIMP, IOF, AFRMM fora do material."
     },
     {
       "id": "4.2",
       "title": "Processos de negócio e ERP: do pedido ao caixa",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
       "notes": "Escrita. Fluência: Casa Alvorada, 200 cadeiras pedidas/180 recebidas/NF-e de 200 (three-way match). Errata: erp p.86 diz que West Hills pagou US$ 4.815 (é o líquido a receber); livro omite CMV/estoque na venda; livro de 2012 (SAP ECC). Fora do material: CMV, GR/IR, NF-e, CNAB, SPED, MDR 2% ilustrativo; conferir nomes de transações TOTVS/SAP Brasil."
     },
