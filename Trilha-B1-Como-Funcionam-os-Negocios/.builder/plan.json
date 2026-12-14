@@ -1,6 +1,6 @@
 {
   "phase": "review",
-  "updated_at": "2026-12-14T03:30:02.534Z",
+  "updated_at": "2026-12-14T03:31:00.103Z",
   "creator_source_dir": "/home/nicolas-mosquera/Trilhas-Financas-e-Business/_extracoes/Trilha-B1-Como-Funcionam-os-Negocios (extrações); PDFs já em materials/raw/",
   "decisions": {
     "structure": "design-from-book (híbrido): ementa desenhada pela estrutura dos materiais e aprovada como está em 2026-12-13 (.builder/work/ementa-proposta.md). Ordem: receber e pagar → documento fiscal e giro → pessoas, forma jurídica e quebra → comex e operações → impostos → lentes → empreender (opcional). Sempre Brasil × EUA.",
@@ -246,14 +246,14 @@
     {
       "id": "5.1",
       "title": "O sistema que está saindo e por que reformar",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
       "notes": "Escrita (5 marcos). Fluência: cadeia de móveis em 3 etapas (verticalização, localização, IVA; 168×144, 90, 11,2%). Errata: ref-pr p.6 sinais Débito/Crédito trocados (confecção e loja); ref-pr pp.12-13 seguem texto da Câmara 2023 (Conselho Federativo, 60%, alíquotas 25,45-27%, 40% regimes) e não a EC 132 promulgada (Comitê Gestor, 50%, ec132 p.8)."
     },
     {
       "id": "5.2",
       "title": "Como funciona o IVA dual",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
       "notes": "Escrita (5 marcos). Fluência: estúdio de design, alíquota ilustrativa 26%, item de uso pessoal, saldo R$ 10.700. Extrato lc214 mistura redação pré e pós LC 227/2026 (tutor usa a posterior). cbs-pr só trata do Piloto 2025. Fontes extras citadas (lc214 pp.93-94, ref-pr pp.5-8,19) adicionadas ao map. Unidade densa: tutor pode comprimir os marcos 3 e 4."
     },
@@ -274,21 +274,21 @@
     {
       "id": "5.5",
       "title": "Sales tax estadual e o caso Wayfair",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
       "notes": "Escrita (5 marcos). Fluência: Atelier Pinho, registro em 4 estados com contagem do marketplace. tf-sales Louisiana 10,13% (tabela p.3) × 10,11% (texto p.6); extrato wayfair com cabeçalho/rodapé web. Marketplace facilitator e limites estaduais fora do material. Fonte extra lc214 pp.10-12 (art. 22) adicionada ao map."
     },
     {
       "id": "5.6",
       "title": "Imposto de renda corporativo: EUA × Brasil",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
       "notes": "Escrita (5 marcos). Fluência: Distribuidora Pedra Azul, lucro real × presumido em 2 anos (equilíbrio 9,06%). crs-corp p.9 Tabela 1 \"(20018)\" = 2018; METR EUA 3,7/6/7,1% (medidas diferentes, explicado). Lado brasileiro fora do material; imposto estadual dedutível na base federal e METR alta no Brasil por falta de expensing marcados como fora do material/inferência."
     },
     {
       "id": "P2",
       "title": "Prática — a carga tributária de um produto",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
       "notes": "Escrita (6 marcos). Fluência: aparelho de pressão com redução de 60% e saldo credor no fabricante. Alíquotas atuais (ICMS 18%, PIS/COFINS 10%, IPI 10%) e referência 27% são premissas arredondadas, avisadas. EUA: estados hipotéticos X (7%) e Y (0%). Marcos e fluência compartilham a estrutura por design (prática integradora), com produto/números/twist novos — revisor avalia."
     },
