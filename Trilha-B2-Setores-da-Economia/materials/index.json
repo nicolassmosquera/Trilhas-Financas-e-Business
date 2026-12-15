@@ -333,7 +333,7 @@
     "pages": 35,
     "language": "pt",
     "role": "primary",
-    "notes": "Extraído com pdftotext -layout (camada de texto). O PDF original não está nesta máquina (extração feita em outra máquina); páginas com tabela confusa devem ser conferidas pela soma dos totais ou pelo texto do próprio relatório. Página = índice do PDF."
+    "notes": "Extraído com pdftotext -layout (camada de texto). O PDF original não está nesta máquina (extração feita em outra máquina); páginas com tabela confusa devem ser conferidas pela soma dos totais ou pelo texto do próprio relatório. Página = índice do PDF. As tabelas de DRE e balanço do release são imagens e não estão no extrato."
   },
   {
     "slug": "conab-safra",

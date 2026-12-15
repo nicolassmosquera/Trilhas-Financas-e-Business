@@ -306,11 +306,12 @@
       "kind": "lesson",
       "module": "3",
       "milestones": [
-        "como-ganha-dinheiro",
-        "estrutura-de-custos",
-        "regulacao",
-        "metricas",
-        "empresas-lado-a-lado"
+        "balanco-e-margem",
+        "dre-do-banco",
+        "provisao-e-eficiencia",
+        "roe-e-alavancagem",
+        "spread-brasil-eua",
+        "agregado-fdic"
       ],
       "fluency": true,
       "visuals": false,
@@ -328,11 +329,11 @@
       "kind": "lesson",
       "module": "3",
       "milestones": [
-        "como-ganha-dinheiro",
-        "estrutura-de-custos",
-        "regulacao",
-        "metricas",
-        "empresas-lado-a-lado"
+        "concentracao-e-fragmentacao",
+        "garantia-de-depositos",
+        "supervisao",
+        "publicos-e-credito-direcionado",
+        "tipos-de-banco"
       ],
       "fluency": true,
       "visuals": false,

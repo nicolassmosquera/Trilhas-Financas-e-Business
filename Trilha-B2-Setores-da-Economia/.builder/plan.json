@@ -1,6 +1,6 @@
 {
   "phase": "writing",
-  "updated_at": "2026-12-15T21:16:42.169Z",
+  "updated_at": "2026-12-15T21:24:33.507Z",
   "creator_source_dir": "materials/extracted (148 extratos já prontos, sem os PDFs); 5 PDFs novos baixados pelo criador em C:/Users/mferp/Downloads e copiados para materials/raw/",
   "decisions": {
     "structure": "design-from-materials: setores definidos pelos grupos de extratos (10–45) e pelo plano da B2 no README geral; ementa em .builder/work/ementa-proposta.md (49 unidades + 0), aguardando aprovação. Pedido do criador: não enxugar, curso em que se aprende por completo; não repetir o que a B1 já cobre.",
@@ -88,51 +88,51 @@
     {
       "id": "2.6",
       "title": "Varejo de moda: coleção, estoque e remarcação",
-      "status": "written",
+      "status": "reviewed",
       "animations": false,
       "notes": "ABIT pp.8,10,16 desalinhadas; regime 2026 da taxa das blusinhas fora dos materiais (tutor avisa)."
     },
     {
       "id": "2.7",
       "title": "Marcas de moda: atacado × venda direta",
-      "status": "written",
+      "status": "reviewed",
       "animations": false,
       "notes": "Arranjo da Nike no Brasil = conhecimento próprio; revisor confere contas do ciclo de caixa e gabarito Tapestry."
     },
     {
       "id": "2.8",
       "title": "Franquias: o McDonald's como empresa de imóveis",
-      "status": "written",
+      "status": "reviewed",
       "animations": false,
       "notes": "BTG-BK com inconsistências (TIR 10×20 anos, capex 2.000×2.200, deduções 8%×14,3%) anotadas; ABF p.21 saldo 6,4% × 2,4%."
     },
     {
       "id": "2.9",
       "title": "Restaurante operado: a economia da loja",
-      "status": "written",
+      "status": "fix",
       "animations": false,
       "notes": "Margem de restaurante 25,4%, payback e cash-on-cash = contas do redator (sinalizadas)."
     },
     {
       "id": "2.10",
       "title": "Educação: diploma, financiamento e o app",
-      "status": "pending",
+      "status": "fix",
       "animations": false,
-      "notes": ""
+      "notes": "Tabelas da Cogna (DRE/balanço) são imagens, ausentes do extrato; ticket R$427 provavelmente mensal (conta do redator); FIES/ProUni = conhecimento próprio."
     },
     {
       "id": "3.1",
       "title": "Como um banco ganha dinheiro",
-      "status": "pending",
+      "status": "written",
       "animations": false,
-      "notes": ""
+      "notes": "6 marcos. NII do Itaú com 4 valores no 20-F (avisado); eficiência Itaú gerencial × overhead JPM não comparáveis. Decomposição do spread (Bacen), compulsório EUA zerado = conhecimento próprio."
     },
     {
       "id": "3.2",
       "title": "Estrutura do sistema bancário: concentração × fragmentação",
-      "status": "pending",
+      "status": "written",
       "animations": false,
-      "notes": ""
+      "notes": "Corrige a manchete 5×4.000 (1.466 inclui não bancárias; top5 BR 57,9% × top17 EUA 62,8%). Fora do material: Banco Master 2025, FGCoop, ~40% direcionado."
     },
     {
       "id": "3.3",
@@ -389,7 +389,8 @@
   ],
   "known_issues": [
     "PDFs originais dos 148 extratos não estão nesta máquina: páginas com tabela confusa não podem ser conferidas pela imagem sem o criador fornecer o PDF.",
-    "Localiza: só a transcrição da teleconferência 3T26, sem o release."
+    "Localiza: só a transcrição da teleconferência 3T26, sem o release.",
+    "cogn-3t26: DRE e balanço são imagens no PDF, ausentes do extrato; sem o PDF original não dá para transcrever."
   ],
   "exercise_allocation": {
     "1.1": "ler o sumário de um release novo (Cyrela) e dizer o que procurar",
