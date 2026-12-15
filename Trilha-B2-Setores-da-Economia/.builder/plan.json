@@ -1,6 +1,6 @@
 {
   "phase": "writing",
-  "updated_at": "2026-12-15T21:07:16.504Z",
+  "updated_at": "2026-12-15T21:16:42.169Z",
   "creator_source_dir": "materials/extracted (148 extratos já prontos, sem os PDFs); 5 PDFs novos baixados pelo criador em C:/Users/mferp/Downloads e copiados para materials/raw/",
   "decisions": {
     "structure": "design-from-materials: setores definidos pelos grupos de extratos (10–45) e pelo plano da B2 no README geral; ementa em .builder/work/ementa-proposta.md (49 unidades + 0), aguardando aprovação. Pedido do criador: não enxugar, curso em que se aprende por completo; não repetir o que a B1 já cobre.",
@@ -67,51 +67,51 @@
     {
       "id": "2.3",
       "title": "Cerveja: escala, distribuição e o sistema de três camadas",
-      "status": "written",
+      "status": "reviewed",
       "animations": false,
       "notes": "Erros do Anuário MAPA (pp.33, 50) corrigidos na skill; stz-10k p.23 e bud-20f p.66 citam Molson Coors (fluência) — tutor não abre."
     },
     {
       "id": "2.4",
       "title": "Refrigerantes e alimentos de marca: Coca-Cola × PepsiCo",
-      "status": "written",
+      "status": "reviewed",
       "animations": false,
       "notes": "Revisor deve conferir a lista de engarrafadoras brasileiras e o estado do Imposto Seletivo (conhecimento próprio)."
     },
     {
       "id": "2.5",
       "title": "Proteína animal: o ciclo do boi e do frango",
-      "status": "pending",
+      "status": "reviewed",
       "animations": false,
-      "notes": ""
+      "notes": "JBS margem líquida 2,9% (p.55) × 2,6% (p.110): usa 2,6%; p.74 SIF truncada. Ciclo pecuário recente = conhecimento próprio."
     },
     {
       "id": "2.6",
       "title": "Varejo de moda: coleção, estoque e remarcação",
-      "status": "pending",
+      "status": "written",
       "animations": false,
-      "notes": ""
+      "notes": "ABIT pp.8,10,16 desalinhadas; regime 2026 da taxa das blusinhas fora dos materiais (tutor avisa)."
     },
     {
       "id": "2.7",
       "title": "Marcas de moda: atacado × venda direta",
-      "status": "pending",
+      "status": "written",
       "animations": false,
-      "notes": ""
+      "notes": "Arranjo da Nike no Brasil = conhecimento próprio; revisor confere contas do ciclo de caixa e gabarito Tapestry."
     },
     {
       "id": "2.8",
       "title": "Franquias: o McDonald's como empresa de imóveis",
-      "status": "pending",
+      "status": "written",
       "animations": false,
-      "notes": ""
+      "notes": "BTG-BK com inconsistências (TIR 10×20 anos, capex 2.000×2.200, deduções 8%×14,3%) anotadas; ABF p.21 saldo 6,4% × 2,4%."
     },
     {
       "id": "2.9",
       "title": "Restaurante operado: a economia da loja",
-      "status": "pending",
+      "status": "written",
       "animations": false,
-      "notes": ""
+      "notes": "Margem de restaurante 25,4%, payback e cash-on-cash = contas do redator (sinalizadas)."
     },
     {
       "id": "2.10",

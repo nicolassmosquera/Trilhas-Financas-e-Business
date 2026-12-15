@@ -136,8 +136,9 @@
         "abev-20f",
         "bud-20f",
         "mapa-cerveja",
-        "ba-beer",
-        "crs-21a"
+        "brewers-assoc",
+        "crs-21a",
+        "stz-10k"
       ],
       "covers": "Custo por hectolitro; marca × escala; rota ao mercado no Brasil × three-tier americano (21ª Emenda); premiumização; Constellation e a cerveja importada",
       "fluency_task": "Molson Coors (`tap-10k`)"
@@ -169,11 +170,11 @@
       "kind": "lesson",
       "module": "2",
       "milestones": [
-        "como-ganha-dinheiro",
-        "estrutura-de-custos",
-        "regulacao",
-        "metricas",
-        "empresas-lado-a-lado"
+        "o-spread",
+        "ciclo-pecuario",
+        "frango-integrado",
+        "exportacao-e-sanidade",
+        "diversificacao-da-jbs"
       ],
       "fluency": true,
       "visuals": false,
@@ -192,11 +193,12 @@
       "kind": "lesson",
       "module": "2",
       "milestones": [
-        "como-ganha-dinheiro",
-        "estrutura-de-custos",
-        "regulacao",
-        "metricas",
-        "empresas-lado-a-lado"
+        "tres-modelos",
+        "estoque-e-giro",
+        "remarcacao-e-margem",
+        "credito-proprio",
+        "importacao-e-cadeia-textil",
+        "quadro-lado-a-lado"
       ],
       "fluency": true,
       "visuals": false,
@@ -1076,7 +1078,8 @@
         "awk-10k",
         "lei-14026",
         "lei-11445",
-        "sinisa"
+        "sinisa-agua",
+        "sinisa-esgoto"
       ],
       "covers": "Monopólio natural; o marco de 2020 e as metas de 2033; a privatização da Sabesp; rate base americana",
       "fluency_task": "explicar a concessão de um município hipotético"
