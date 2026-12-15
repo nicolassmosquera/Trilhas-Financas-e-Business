@@ -1,0 +1,47 @@
+{
+  "phase": "creation-chat",
+  "updated_at": "2026-12-15T20:51:23.121Z",
+  "creator_source_dir": "materials/extracted (148 extratos já prontos, sem os PDFs); 5 PDFs novos baixados pelo criador em C:/Users/mferp/Downloads e copiados para materials/raw/",
+  "decisions": {
+    "structure": "design-from-materials: setores definidos pelos grupos de extratos (10–45) e pelo plano da B2 no README geral; ementa em .builder/work/ementa-proposta.md (49 unidades + 0), aguardando aprovação. Pedido do criador: não enxugar, curso em que se aprende por completo; não repetir o que a B1 já cobre.",
+    "overlap_b1": "A B2 aplica e cita (em uma linha), nunca reensina: pagamentos e cartão (B1 1.x), FIDC/private credit (2.2–2.3), RJ/Chapter 11 (3.3), supply chain/estoque/última milha (4.4–4.6), impostos (mód. 5), lentes, unit economics/SaaS, ler um 10-K, market sizing (6.1–6.11). Regulação prudencial de bancos e mercado de capitais ficam para a F2.",
+    "languages": [
+      "pt",
+      "en"
+    ],
+    "authoring_language": "pt",
+    "extraction": {
+      "probe": "não rodado",
+      "install_offer": "not offered",
+      "routes": "148 extratos prévios: pdftotext -layout (camada de texto), feitos pelo criador fora do build.js, PDFs ausentes nesta máquina. 2026-12-15: 5 PDFs novos (Azul, Localiza transcrição, Multiplan, HGLG11, Vibra) extraídos com pdftotext -layout por escolha do criador (MinerU 4.4.6 local tinha torch só CPU e RAM livre ~4 GB). build.js check em todos (.builder/work/check.json): alertas majoritariamente falsos (& em SG&A/AT&T, sublinhados, colunas de tabela); páginas quase vazias são capas/divisórias. Índice de seções dos 10-K/20-F em .builder/work/secoes.md."
+    },
+    "models": {
+      "orchestrator": "opus (este chat; o único Opus)",
+      "transcriber": "sonnet",
+      "lesson_writer": "sonnet",
+      "reviewer": "sonnet",
+      "animation_writer": "sonnet",
+      "animator": "sonnet",
+      "mechanical": "haiku"
+    },
+    "other": [
+      "2026-12-15: o criador pediu releases que faltavam; baixou Azul 3T26, Multiplan 3T26, HGLG11 (relatório gerencial nov/2026), Vibra 3T26 e a transcrição 3T26 da Localiza (o release da Localiza ainda falta).",
+      "2026-12-15: extração por pdftotext (método 3) escolhida pelo criador; MinerU não usado."
+    ],
+    "syllabus": "Ementa aprovada pelo criador em 2026-12-15: 49 unidades + a 0, em 9 módulos. Texto em .builder/ementa.md (cópia versionada de .builder/work/ementa-proposta.md).",
+    "git": "Trabalho da B2 na branch b2-setores-da-economia, com commits locais e push para origin a cada etapa (pedido do criador em 2026-12-15)."
+  },
+  "syllabus_approved_at": "2026-12-15",
+  "vision_pages": {},
+  "open_questions": [
+    "Política de fluência e práticas (proposta: empresa reservada por unidade ou cálculo com números novos; uma prática/projeto final).",
+    "Política de conhecimento próprio (proposta: free, como a B1).",
+    "Animações (proposta: nenhuma, como a B1).",
+    "Release 3T26 da Localiza (opcional)."
+  ],
+  "lessons": [],
+  "known_issues": [
+    "PDFs originais dos 148 extratos não estão nesta máquina: páginas com tabela confusa não podem ser conferidas pela imagem sem o criador fornecer o PDF.",
+    "Localiza: só a transcrição da teleconferência 3T26, sem o release."
+  ]
+}
