@@ -1,17 +1,25 @@
 {
   "$comment": "Identity and policies of the course. Filled by the builder during the creation chat; read by the hooks, the CLI, the tutor and the judge. mode: build (CLAUDE.md is the builder) or classroom (CLAUDE.md is the tutor); only `course.js finalize` and `course.js mode` change it. languages: the languages the learner may choose to be taught in. authoring_language: the language the lesson skills are written in. own_knowledge: how far the tutor may go beyond the materials (see the tutor skill). exercises: the exercise policy agreed in the creation chat, in prose. evaluator: the fluency judge, a separate `claude -p` run.",
   "mode": "build",
-  "title": null,
-  "subject": null,
-  "description": null,
-  "audience": null,
-  "prerequisites": [],
-  "languages": ["pt", "en"],
-  "authoring_language": null,
-  "own_knowledge": "moderate",
-  "exercises": null,
+  "title": "Trilha B2 — Setores da Economia",
+  "subject": "Os setores da economia, um a um, lidos pelos relatórios das próprias empresas: como cada setor ganha dinheiro, onde está o custo, a regulação, as métricas e as empresas lado a lado, sempre Brasil × EUA",
+  "description": "Este curso percorre os setores da economia um a um — consumo, serviços financeiros, tecnologia, mídia e telecom, energia e commodities, indústria, saúde, logística, imóveis e infraestrutura — sempre comparando o Brasil com os EUA. Em cada setor faz as mesmas perguntas: como o setor ganha dinheiro, onde está o custo, como é regulado nos dois países, quais métricas o mercado olha e como as empresas se comparam lado a lado. As respostas vêm dos próprios relatórios das empresas (10-K, 20-F, releases de resultados e relatórios gerenciais) e de dados oficiais (IBGE, Bacen, FDIC, SUSEP, ANS, ANEEL/EPE, EIA, ANAC, CRS e outros); o que os relatórios não contam o tutor ensina com o próprio conhecimento. Não reensina o que a Trilha B1 já ensinou (pagamentos, documento fiscal, impostos, as lentes de análise): parte disso e aplica ao setor. Fecha com um mapa comparando todos os setores e um projeto em que o aluno analisa um par de empresas Brasil × EUA.",
+  "audience": "Quem quer entender o mercado e as empresas por dentro, setor por setor; vem das Trilhas F1 e B1.",
+  "prerequisites": [
+    "Módulo de contabilidade da Trilha F1 (balanço, DRE, DFC, índices)",
+    "Trilha B1, em especial as lentes do módulo 6 (cinco forças, 7 Powers, unit economics, como ler um 10-K)",
+    "Porcentagem e álgebra do ensino médio",
+    "Inglês de leitura (os 10-K e 20-F são em inglês)"
+  ],
+  "languages": [
+    "pt",
+    "en"
+  ],
+  "authoring_language": "pt",
+  "own_knowledge": "free",
+  "exercises": "Não há resposta única: o julgamento é pelo raciocínio. Toda unidade de setor termina com uma de duas tarefas: (1) ler uma empresa do setor que a aula não usou, reservada para a fluência (por exemplo, Costco no varejo, Block nas fintechs, Chevron em petróleo), respondendo às perguntas fixas do curso a partir do relatório dela; ou (2) uma conta com números novos (combined ratio, RASK − CASK, operating ratio, cap rate, spread, margem por m³), que o tutor confere antes de julgar, ou explicar um caso hipotético. A empresa reservada de uma unidade nunca é usada nas aulas. Há uma prática final: o projeto em que o aluno analisa um par Brasil × EUA de sua escolha. Contas à mão por foto; planilhas pelo arquivo ou por print.",
   "evaluator": {
-    "model": "opus",
+    "model": "sonnet",
     "effort": null,
     "timeout_seconds": 300
   },

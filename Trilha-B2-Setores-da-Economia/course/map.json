@@ -1,0 +1,1145 @@
+{
+  "version": 1,
+  "modules": [
+    {
+      "id": "1",
+      "title": "O método"
+    },
+    {
+      "id": "2",
+      "title": "Consumo"
+    },
+    {
+      "id": "3",
+      "title": "Serviços financeiros"
+    },
+    {
+      "id": "4",
+      "title": "Tecnologia, mídia e telecom"
+    },
+    {
+      "id": "5",
+      "title": "Energia e commodities"
+    },
+    {
+      "id": "6",
+      "title": "Indústria"
+    },
+    {
+      "id": "7",
+      "title": "Saúde"
+    },
+    {
+      "id": "8",
+      "title": "Logística, mobilidade, imóveis e infraestrutura"
+    },
+    {
+      "id": "9",
+      "title": "Síntese"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "0",
+      "title": "Boas-vindas",
+      "kind": "onboarding",
+      "module": null,
+      "milestones": [
+        "welcome",
+        "how-it-works",
+        "background",
+        "goals-and-pace"
+      ],
+      "fluency": false
+    },
+    {
+      "id": "1.1",
+      "title": "Anatomia de um setor e os relatórios brasileiros",
+      "kind": "lesson",
+      "module": "1",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "wmt-10k",
+        "amb-20f",
+        "mglu-3t26"
+      ],
+      "covers": "A cadeia de valor e o profit pool; as perguntas fixas do curso; 20-F × 10-K × release × ITR; as métricas não-GAAP (\"EBITDA ajustado\", \"recorrente\") e por que cada setor tem as suas",
+      "fluency_task": "ler o sumário de um release novo (Cyrela) e dizer o que procurar"
+    },
+    {
+      "id": "2.1",
+      "title": "Varejo físico: giro, margem e o caixa dos fornecedores",
+      "kind": "lesson",
+      "module": "2",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "wmt-10k",
+        "mglu-3t26",
+        "ibge-pmc"
+      ],
+      "covers": "Margem bruta baixa × giro alto; vendas mesmas lojas; ciclo de caixa negativo; clube de compras; crediário e cartão próprio da Magalu; PMC",
+      "fluency_task": "Costco (`cost-10k`)"
+    },
+    {
+      "id": "2.2",
+      "title": "E-commerce e marketplaces",
+      "kind": "lesson",
+      "module": "2",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "amzn-10k",
+        "meli-10k",
+        "mglu-3t26",
+        "census-ecom"
+      ],
+      "covers": "1P × 3P; GMV × receita; take rate (B1 6.7) e retail media; logística própria como fosso; Mercado Pago como banco dentro do marketplace",
+      "fluency_task": "Shopify (`shop-10k`)"
+    },
+    {
+      "id": "2.3",
+      "title": "Cerveja: escala, distribuição e o sistema de três camadas",
+      "kind": "lesson",
+      "module": "2",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "abev-20f",
+        "bud-20f",
+        "mapa-cerveja",
+        "ba-beer",
+        "crs-21a"
+      ],
+      "covers": "Custo por hectolitro; marca × escala; rota ao mercado no Brasil × three-tier americano (21ª Emenda); premiumização; Constellation e a cerveja importada",
+      "fluency_task": "Molson Coors (`tap-10k`)"
+    },
+    {
+      "id": "2.4",
+      "title": "Refrigerantes e alimentos de marca: Coca-Cola × PepsiCo",
+      "kind": "lesson",
+      "module": "2",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "ko-10k",
+        "pep-10k"
+      ],
+      "covers": "O modelo de concentrado e o engarrafador; o sistema Coca-Cola no Brasil; Frito-Lay e a entrega direta na loja; marca e espaço de gôndola",
+      "fluency_task": "engarrafador hipotético com números novos"
+    },
+    {
+      "id": "2.5",
+      "title": "Proteína animal: o ciclo do boi e do frango",
+      "kind": "lesson",
+      "module": "2",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "jbs-20f",
+        "tsn-10k",
+        "usda-ldp",
+        "conab-safra"
+      ],
+      "covers": "Spread (preço da carne − gado/ração); ciclo pecuário BR × EUA; exportação e sanidade (SIF/USDA); diversificação geográfica da JBS",
+      "fluency_task": "spread de frigorífico com números novos"
+    },
+    {
+      "id": "2.6",
+      "title": "Varejo de moda: coleção, estoque e remarcação",
+      "kind": "lesson",
+      "module": "2",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "lren-2t26",
+        "itx-ar",
+        "tjx-10k",
+        "abit"
+      ],
+      "covers": "Fast fashion (Inditex) × off-price (TJX) × varejo integrado (Renner); markdown, giro de estoque, crédito próprio; importação asiática e taxa das blusinhas",
+      "fluency_task": "Azzas (`azza-2t26`)"
+    },
+    {
+      "id": "2.7",
+      "title": "Marcas de moda: atacado × venda direta",
+      "kind": "lesson",
+      "module": "2",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "nke-10k",
+        "tpr-10k"
+      ],
+      "covers": "Margem de marca; wholesale × DTC; marketing como custo fixo; luxo acessível; câmbio e produção terceirizada",
+      "fluency_task": "Tapestry"
+    },
+    {
+      "id": "2.8",
+      "title": "Franquias: o McDonald's como empresa de imóveis",
+      "kind": "lesson",
+      "module": "2",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "mcd-10k",
+        "zamp-3t26",
+        "ftc-franquia",
+        "abf",
+        "btg-bk"
+      ],
+      "covers": "Royalty + aluguel; master franqueado (Zamp/BK); a Lei de Franquias × FTC Franchise Rule; o retorno do franqueado",
+      "fluency_task": "franquia hipotética: royalties, aluguel e retorno do franqueado"
+    },
+    {
+      "id": "2.9",
+      "title": "Restaurante operado: a economia da loja",
+      "kind": "lesson",
+      "module": "2",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "cmg-10k",
+        "sbux-10k"
+      ],
+      "covers": "AUV, margem de restaurante, payback de loja nova; Chipotle 100% própria × Starbucks licenciada; programas de fidelidade e float de cartões pré-pagos",
+      "fluency_task": "Starbucks"
+    },
+    {
+      "id": "2.10",
+      "title": "Educação: diploma, financiamento e o app",
+      "kind": "lesson",
+      "module": "2",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "cogn-3t26",
+        "lope-10k",
+        "inep-censo",
+        "crs-studentloan"
+      ],
+      "covers": "Presencial × EAD; ticket e evasão; FIES × Direct Loans; a regra 90/10 e os OPMs (Grand Canyon); freemium e assinatura",
+      "fluency_task": "Duolingo (`duol-10k`)"
+    },
+    {
+      "id": "3.1",
+      "title": "Como um banco ganha dinheiro",
+      "kind": "lesson",
+      "module": "3",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "jpm-10k",
+        "itub-20f",
+        "fdic-qbp"
+      ],
+      "covers": "Margem financeira, tarifas, PDD, índice de eficiência, ROE; o spread brasileiro × americano e por quê",
+      "fluency_task": "NIM, eficiência e ROE do agregado FDIC com números novos"
+    },
+    {
+      "id": "3.2",
+      "title": "Estrutura do sistema bancário: concentração × fragmentação",
+      "kind": "lesson",
+      "module": "3",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "itub-20f",
+        "jpm-10k",
+        "fdic-qbp"
+      ],
+      "covers": "Cinco bancos × 4.000; FGC × FDIC; o papel dos públicos (BB, Caixa, BNDES); bancos de investimento e universais; o que a F2 aprofunda",
+      "fluency_task": "explicar a estrutura de um país hipotético"
+    },
+    {
+      "id": "3.3",
+      "title": "O banco digital: Nubank",
+      "kind": "lesson",
+      "module": "3",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "nu-20f",
+        "itub-20f"
+      ],
+      "covers": "Custo por cliente, ativação, crédito como motor; captação barata; expansão para México e Colômbia; por que o Brasil gerou o Nu",
+      "fluency_task": "custo de servir e CAC de um banco hipotético"
+    },
+    {
+      "id": "3.4",
+      "title": "Adquirência e fintechs de pagamento",
+      "kind": "lesson",
+      "module": "3",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "stne-20f",
+        "pypl-10k"
+      ],
+      "covers": "As linhas de receita (MDR, antecipação como receita financeira, software, banking) sobre o arranjo da B1 1.5; TPV e take rate; a economia do PayPal e do Venmo",
+      "fluency_task": "Block (`xyz-10k`)"
+    },
+    {
+      "id": "3.5",
+      "title": "Seguros: o negócio de vender promessas",
+      "kind": "lesson",
+      "module": "3",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "pgr-10k",
+        "porto-3t26",
+        "susep"
+      ],
+      "covers": "Prêmio, sinistralidade, combined ratio, reservas; auto no Brasil × EUA; Porto como ecossistema (consórcio, banco, saúde)",
+      "fluency_task": "combined ratio e resultado com números novos"
+    },
+    {
+      "id": "3.6",
+      "title": "O float e a regulação dos seguros",
+      "kind": "lesson",
+      "module": "3",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "brk-10k",
+        "crs-seguros",
+        "susep"
+      ],
+      "covers": "O float da Berkshire; resseguro; a regulação estadual americana × SUSEP centralizada; mercado brasileiro em números",
+      "fluency_task": "explicar o float de uma seguradora hipotética"
+    },
+    {
+      "id": "4.1",
+      "title": "Software e nuvem",
+      "kind": "lesson",
+      "module": "4",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "msft-10k",
+        "tots-3t26"
+      ],
+      "covers": "Licença → assinatura; a nuvem como infraestrutura (Azure); custo de servir e capex; ERP brasileiro e a complexidade fiscal como fosso (métricas SaaS da B1 6.7)",
+      "fluency_task": "Totvs (só o release)"
+    },
+    {
+      "id": "4.2",
+      "title": "Publicidade digital",
+      "kind": "lesson",
+      "module": "4",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "googl-10k"
+      ],
+      "covers": "Leilão, CPC e CPM; busca × feed; ad load e ARPU por região; antitruste americano e europeu",
+      "fluency_task": "Meta (`meta-10k`)"
+    },
+    {
+      "id": "4.3",
+      "title": "Semicondutores: fabless, foundry e o gargalo",
+      "kind": "lesson",
+      "module": "4",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "nvda-10k",
+        "tsm-20f"
+      ],
+      "covers": "Projeto × fabricação; capex e escala da TSMC; ciclo do setor; controles de exportação; concentração em Taiwan",
+      "fluency_task": "explicar a cadeia de um chip novo"
+    },
+    {
+      "id": "4.4",
+      "title": "A economia da IA: quem ganha dinheiro na cadeia",
+      "kind": "lesson",
+      "module": "4",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "ai-index",
+        "nvda-10k",
+        "msft-10k",
+        "googl-10k",
+        "meta-10k",
+        "crs-datacenters"
+      ],
+      "covers": "Chips → nuvem → modelos → aplicações; o capex dos hyperscalers; custo de treinar × inferir; energia e data centers",
+      "fluency_task": "mapear a cadeia para uma aplicação nova"
+    },
+    {
+      "id": "4.5",
+      "title": "Telecom: a economia da rede",
+      "kind": "lesson",
+      "module": "4",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "vz-10k",
+        "t-10k",
+        "viv-20f",
+        "timb-20f"
+      ],
+      "covers": "ARPU, churn, capex/receita; móvel × fibra; pós-pago × pré-pago; torres vendidas",
+      "fluency_task": "T-Mobile (`tmus-10k`)"
+    },
+    {
+      "id": "4.6",
+      "title": "Telecom: espectro, consolidação e regulação",
+      "kind": "lesson",
+      "module": "4",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "fcc-cmr",
+        "anatel",
+        "viv-20f",
+        "timb-20f"
+      ],
+      "covers": "Leilões de espectro (5G no Brasil, FCC); a venda da Oi móvel; FCC × Anatel; reclamações e qualidade",
+      "fluency_task": "explicar o efeito de uma fusão hipotética"
+    },
+    {
+      "id": "4.7",
+      "title": "Streaming: assinatura, conteúdo e escala",
+      "kind": "lesson",
+      "module": "4",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "nflx-10k",
+        "crs-streaming"
+      ],
+      "covers": "Custo de conteúdo e amortização; churn e preço; plano com anúncios; por que a escala decide",
+      "fluency_task": "o streaming de um estúdio hipotético"
+    },
+    {
+      "id": "4.8",
+      "title": "Conglomerados de mídia: Disney e Comcast",
+      "kind": "lesson",
+      "module": "4",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "dis-10k",
+        "cmcsa-10k",
+        "crs-midia"
+      ],
+      "covers": "Parques × mídia; o declínio da TV paga; esportes; regras de propriedade de mídia",
+      "fluency_task": "explicar um conglomerado hipotético"
+    },
+    {
+      "id": "5.1",
+      "title": "Petróleo: da reserva ao barril",
+      "kind": "lesson",
+      "module": "5",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "pbr-20f",
+        "xom-10k",
+        "eia-aeo",
+        "iea-weo"
+      ],
+      "covers": "Reservas, lifting cost e breakeven; pré-sal; concessão × partilha × leasing federal; royalties; shale americano; OPEP",
+      "fluency_task": "Chevron (`cvx-10k`)"
+    },
+    {
+      "id": "5.2",
+      "title": "Refino, distribuição e o preço dos combustíveis",
+      "kind": "lesson",
+      "module": "5",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "pbr-20f",
+        "vbbr-3t26",
+        "xom-10k"
+      ],
+      "covers": "Paridade de importação; margem de refino; distribuição e postos; a política de preços da Petrobras; ICMS monofásico (B1 5)",
+      "fluency_task": "margem por m³ de uma distribuidora hipotética"
+    },
+    {
+      "id": "5.3",
+      "title": "Setor elétrico brasileiro",
+      "kind": "lesson",
+      "module": "5",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "eqtl-2t26",
+        "epe-ben",
+        "epe-pde"
+      ],
+      "covers": "Geração, transmissão e distribuição; ANEEL; leilões; parcela A × parcela B; perdas e revisão tarifária; a turnaround de distribuidoras da Equatorial; mercado livre",
+      "fluency_task": "uma distribuidora hipotética com números novos"
+    },
+    {
+      "id": "5.4",
+      "title": "Setor elétrico americano",
+      "kind": "lesson",
+      "module": "5",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "duk-10k",
+        "nee-10k",
+        "vst-10k",
+        "crs-eletricidade",
+        "crs-datacenters"
+      ],
+      "covers": "Utility regulada (rate base × ROE autorizado) × geradora merchant; NextEra renovável; nuclear e data centers",
+      "fluency_task": "Constellation (`ceg-10k`)"
+    },
+    {
+      "id": "5.5",
+      "title": "Mineração: minério de ferro e cobre",
+      "kind": "lesson",
+      "module": "5",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "vale-20f",
+        "bhp-20f",
+        "anm",
+        "usgs"
+      ],
+      "covers": "Curva de custo (C1), frete até a China, qualidade do minério; cobre e transição energética; CFEM × leasing federal; barragens (Mariana e Brumadinho)",
+      "fluency_task": "Freeport ou Rio Tinto"
+    },
+    {
+      "id": "5.6",
+      "title": "Agronegócio: a fazenda e a trading",
+      "kind": "lesson",
+      "module": "5",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "slce-3t26",
+        "adm-10k",
+        "conab-safra",
+        "wasde"
+      ],
+      "covers": "Custo por hectare e produtividade; safra e safrinha; originação, crush margin; Brasil × EUA no comércio mundial de soja e milho",
+      "fluency_task": "Bunge (`bg-10k`)"
+    },
+    {
+      "id": "5.7",
+      "title": "Agronegócio: insumos, máquinas e crédito",
+      "kind": "lesson",
+      "module": "5",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "ctva-10k",
+        "de-10k",
+        "crs-farmbill"
+      ],
+      "covers": "Sementes e defensivos; máquinas e o braço financeiro da Deere; Farm Bill × Plano Safra",
+      "fluency_task": "explicar a cadeia de um insumo novo"
+    },
+    {
+      "id": "6.1",
+      "title": "Aviação comercial: Boeing × Embraer",
+      "kind": "lesson",
+      "module": "6",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "ba-10k",
+        "erj-20f",
+        "faa-forecast"
+      ],
+      "covers": "Carteira de pedidos, programa e curva de aprendizado; duopólio Airbus/Boeing; jatos regionais; certificação FAA × ANAC; crise do 737 MAX",
+      "fluency_task": "explicar o backlog de um fabricante hipotético"
+    },
+    {
+      "id": "6.2",
+      "title": "Defesa",
+      "kind": "lesson",
+      "module": "6",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "lmt-10k",
+        "erj-20f",
+        "crs-approp",
+        "crs-procurement"
+      ],
+      "covers": "Contratos cost-plus × preço fixo; o orçamento do DoD; programas longos; exportação de defesa (KC-390)",
+      "fluency_task": "RTX (`rtx-10k`)"
+    },
+    {
+      "id": "6.3",
+      "title": "Montadoras: margem, financeira e concessionária",
+      "kind": "lesson",
+      "module": "6",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "gm-10k",
+        "f-10k",
+        "anfavea",
+        "crs-dealers"
+      ],
+      "covers": "Margem por veículo; braço financeiro cativo; concessionárias e as leis estaduais de franquia; o mercado brasileiro (Anfavea), IPI e montadoras estrangeiras",
+      "fluency_task": "explicar a economia de uma montadora hipotética"
+    },
+    {
+      "id": "6.4",
+      "title": "Tesla e a transição elétrica",
+      "kind": "lesson",
+      "module": "6",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "tsla-10k",
+        "gm-10k",
+        "anfavea"
+      ],
+      "covers": "Venda direta; créditos regulatórios; custo de bateria; energia; os chineses no Brasil",
+      "fluency_task": "explicar o caso de uma montadora elétrica entrante"
+    },
+    {
+      "id": "7.1",
+      "title": "Planos de saúde",
+      "kind": "lesson",
+      "module": "7",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "hapv-3t26",
+        "unh-10k",
+        "ans-panorama",
+        "cms-nhe"
+      ],
+      "covers": "Sinistralidade; verticalização (Hapvida) × Optum; reajuste ANS; Medicare Advantage e Medicaid",
+      "fluency_task": "Odontoprev (`cs-odpv`)"
+    },
+    {
+      "id": "7.2",
+      "title": "Hospitais, farmácias e PBMs",
+      "kind": "lesson",
+      "module": "7",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "hca-10k",
+        "cvs-10k",
+        "crs-pbm"
+      ],
+      "covers": "Ocupação e receita por paciente; o pagador define o preço; o PBM no meio do caminho; integração vertical da CVS",
+      "fluency_task": "explicar um hospital hipotético"
+    },
+    {
+      "id": "7.3",
+      "title": "Farmacêutico: patente, P&D e preço",
+      "kind": "lesson",
+      "module": "7",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "lly-10k",
+        "pfe-10k",
+        "hype-3t26",
+        "crs-drugprices"
+      ],
+      "covers": "O ciclo de P&D; o abismo de patentes; GLP-1; preço nos EUA × CMED; genéricos e marcas no Brasil (Hypera)",
+      "fluency_task": "Novo Nordisk (`nvo-20f`)"
+    },
+    {
+      "id": "8.1",
+      "title": "Encomendas e redes de entrega",
+      "kind": "lesson",
+      "module": "8",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "ups-10k",
+        "fdx-10k",
+        "bts",
+        "safra-tegma"
+      ],
+      "covers": "Hub and spoke; custo por pacote; a Amazon como cliente e concorrente; transporte de veículos (Tegma)",
+      "fluency_task": "explicar a rede de uma transportadora nova"
+    },
+    {
+      "id": "8.2",
+      "title": "Ferrovias",
+      "kind": "lesson",
+      "module": "8",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "unp-10k",
+        "rail-3t26",
+        "crs-railauto",
+        "crs-surface"
+      ],
+      "covers": "Operating ratio e PSR; ferrovia privada americana × concessão brasileira; grãos e o Arco Norte",
+      "fluency_task": "operating ratio com números novos"
+    },
+    {
+      "id": "8.3",
+      "title": "Aviação comercial",
+      "kind": "lesson",
+      "module": "8",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "dal-10k",
+        "azul-3t26",
+        "anac"
+      ],
+      "covers": "RASK × CASK; combustível e câmbio; o programa de fidelidade como banco; Chapter 11 das aéreas (B1 3.3)",
+      "fluency_task": "RASK, CASK e resultado de uma aérea hipotética"
+    },
+    {
+      "id": "8.4",
+      "title": "Mobilidade: plataforma × frota",
+      "kind": "lesson",
+      "module": "8",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "uber-10k",
+        "rent-transcr",
+        "anac"
+      ],
+      "covers": "Uber como marketplace; locadora como financeira de carro (depreciação e valor residual); terceirização de frotas",
+      "fluency_task": "explicar a economia de uma locadora hipotética"
+    },
+    {
+      "id": "8.5",
+      "title": "Incorporação e financiamento habitacional",
+      "kind": "lesson",
+      "module": "8",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "cyre-3t26",
+        "dhi-10k",
+        "crs-fannie"
+      ],
+      "covers": "VGV, POC, distratos e landbank; SFH, MCMV e poupança × hipoteca de 30 anos e Fannie/Freddie",
+      "fluency_task": "Lennar (`len-10k`)"
+    },
+    {
+      "id": "8.6",
+      "title": "Imóveis de renda: REITs, FIIs e shoppings",
+      "kind": "lesson",
+      "module": "8",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "pld-10k",
+        "hglg11",
+        "spg-10k",
+        "mult-3t26",
+        "crs-reit"
+      ],
+      "covers": "REIT × FII; NOI, FFO, cap rate, vacância; galpões e shoppings nos dois países",
+      "fluency_task": "NOI, cap rate e FFO de um ativo hipotético"
+    },
+    {
+      "id": "8.7",
+      "title": "Saneamento",
+      "kind": "lesson",
+      "module": "8",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "sbs-20f",
+        "awk-10k",
+        "lei-14026",
+        "lei-11445",
+        "sinisa"
+      ],
+      "covers": "Monopólio natural; o marco de 2020 e as metas de 2033; a privatização da Sabesp; rate base americana",
+      "fluency_task": "explicar a concessão de um município hipotético"
+    },
+    {
+      "id": "8.8",
+      "title": "Concessões e resíduos",
+      "kind": "lesson",
+      "module": "8",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "motv-3t26",
+        "wm-10k"
+      ],
+      "covers": "Rodovias e aeroportos; TIR regulatória e reequilíbrio; aterros como ativo escasso",
+      "fluency_task": "explicar uma concessão rodoviária hipotética"
+    },
+    {
+      "id": "9.1",
+      "title": "O mapa dos setores",
+      "kind": "lesson",
+      "module": "9",
+      "milestones": [
+        "como-ganha-dinheiro",
+        "estrutura-de-custos",
+        "regulacao",
+        "metricas",
+        "empresas-lado-a-lado"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "todas as anteriores"
+      ],
+      "covers": "Margens, capital empregado, ciclicidade, regulação e concentração lado a lado; o que muda entre Brasil e EUA",
+      "fluency_task": "classificar um setor novo nos eixos do mapa"
+    },
+    {
+      "id": "P1",
+      "title": "Projeto: um par Brasil × EUA",
+      "kind": "practice",
+      "module": "9",
+      "milestones": [
+        "escolha-do-par",
+        "analise-do-setor",
+        "relatorio"
+      ],
+      "fluency": true,
+      "visuals": false,
+      "sources": [
+        "escolha do aluno (de preferência um par que não foi fluência)"
+      ],
+      "covers": "Análise completa de um setor por um par de empresas, com as perguntas fixas do curso",
+      "fluency_task": "o relatório do projeto"
+    }
+  ]
+}
