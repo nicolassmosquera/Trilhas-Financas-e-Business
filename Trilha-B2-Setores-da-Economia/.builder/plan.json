@@ -1,6 +1,6 @@
 {
   "phase": "writing",
-  "updated_at": "2026-12-15T20:57:03.518Z",
+  "updated_at": "2026-12-15T21:07:16.504Z",
   "creator_source_dir": "materials/extracted (148 extratos já prontos, sem os PDFs); 5 PDFs novos baixados pelo criador em C:/Users/mferp/Downloads e copiados para materials/raw/",
   "decisions": {
     "structure": "design-from-materials: setores definidos pelos grupos de extratos (10–45) e pelo plano da B2 no README geral; ementa em .builder/work/ementa-proposta.md (49 unidades + 0), aguardando aprovação. Pedido do criador: não enxugar, curso em que se aprende por completo; não repetir o que a B1 já cobre.",
@@ -46,37 +46,37 @@
     {
       "id": "1.1",
       "title": "Anatomia de um setor e os relatórios brasileiros",
-      "status": "pending",
+      "status": "reviewed",
       "animations": false,
-      "notes": ""
+      "notes": "4 marcos; Magalu: arredondamentos e EBITDA recorrente=ajustado avisados na skill."
     },
     {
       "id": "2.1",
       "title": "Varejo físico: giro, margem e o caixa dos fornecedores",
-      "status": "pending",
+      "status": "reviewed",
       "animations": false,
-      "notes": ""
+      "notes": "Ciclo de caixa do Walmart ≈ +3 dias (não negativo); capital de giro da Magalu só é negativo sem contar recebíveis de cartão — conferir na revisão que a skill trata isso com honestidade."
     },
     {
       "id": "2.2",
       "title": "E-commerce e marketplaces",
-      "status": "pending",
+      "status": "reviewed",
       "animations": false,
-      "notes": ""
+      "notes": "Armadilhas: Amazon não divulga GMV; MELI mudou definições 2024-25."
     },
     {
       "id": "2.3",
       "title": "Cerveja: escala, distribuição e o sistema de três camadas",
-      "status": "pending",
+      "status": "written",
       "animations": false,
-      "notes": ""
+      "notes": "Erros do Anuário MAPA (pp.33, 50) corrigidos na skill; stz-10k p.23 e bud-20f p.66 citam Molson Coors (fluência) — tutor não abre."
     },
     {
       "id": "2.4",
       "title": "Refrigerantes e alimentos de marca: Coca-Cola × PepsiCo",
-      "status": "pending",
+      "status": "written",
       "animations": false,
-      "notes": ""
+      "notes": "Revisor deve conferir a lista de engarrafadoras brasileiras e o estado do Imposto Seletivo (conhecimento próprio)."
     },
     {
       "id": "2.5",

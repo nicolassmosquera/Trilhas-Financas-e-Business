@@ -58,17 +58,16 @@
       "kind": "lesson",
       "module": "1",
       "milestones": [
-        "como-ganha-dinheiro",
-        "estrutura-de-custos",
-        "regulacao",
-        "metricas",
-        "empresas-lado-a-lado"
+        "cadeia-e-profit-pool",
+        "as-cinco-perguntas",
+        "onde-esta-cada-informacao",
+        "metricas-nao-gaap"
       ],
       "fluency": true,
       "visuals": false,
       "sources": [
         "wmt-10k",
-        "amb-20f",
+        "abev-20f",
         "mglu-3t26"
       ],
       "covers": "A cadeia de valor e o profit pool; as perguntas fixas do curso; 20-F × 10-K × release × ITR; as métricas não-GAAP (\"EBITDA ajustado\", \"recorrente\") e por que cada setor tem as suas",
@@ -125,11 +124,11 @@
       "kind": "lesson",
       "module": "2",
       "milestones": [
-        "como-ganha-dinheiro",
-        "estrutura-de-custos",
-        "regulacao",
-        "metricas",
-        "empresas-lado-a-lado"
+        "custo-por-hectolitro",
+        "marca-e-escala",
+        "rota-ao-mercado",
+        "regulacao-21a-emenda",
+        "premiumizacao-e-importada"
       ],
       "fluency": true,
       "visuals": false,
