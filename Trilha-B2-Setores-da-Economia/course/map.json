@@ -552,11 +552,11 @@
       "kind": "lesson",
       "module": "4",
       "milestones": [
-        "como-ganha-dinheiro",
-        "estrutura-de-custos",
-        "regulacao",
-        "metricas",
-        "empresas-lado-a-lado"
+        "espectro-e-leiloes",
+        "concentracao-e-hhi",
+        "venda-da-oi",
+        "fcc-x-anatel",
+        "qualidade-e-reclamacoes"
       ],
       "fluency": true,
       "visuals": false,
@@ -596,11 +596,12 @@
       "kind": "lesson",
       "module": "4",
       "milestones": [
-        "como-ganha-dinheiro",
-        "estrutura-de-custos",
-        "regulacao",
-        "metricas",
-        "empresas-lado-a-lado"
+        "carteira-de-negocios",
+        "lucro-e-capex-por-segmento",
+        "volante-da-franquia",
+        "tv-paga-e-esporte",
+        "streaming-como-transicao",
+        "regulacao-de-propriedade"
       ],
       "fluency": true,
       "visuals": false,
