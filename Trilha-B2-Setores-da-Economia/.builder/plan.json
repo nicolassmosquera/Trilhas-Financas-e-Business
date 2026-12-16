@@ -1,5 +1,5 @@
 {
-  "phase": "finalize",
+  "phase": "finalized",
   "updated_at": "2026-12-16T12:01:07.624Z",
   "creator_source_dir": "materials/extracted (148 extratos já prontos, sem os PDFs); 5 PDFs novos baixados pelo criador em C:/Users/mferp/Downloads e copiados para materials/raw/",
   "decisions": {
@@ -442,5 +442,6 @@
     "8.8": "explicar uma concessão rodoviária hipotética",
     "9.1": "classificar um setor novo nos eixos do mapa",
     "P1": "o relatório do projeto"
-  }
+  },
+  "finalized_at": "2026-12-16T17:00:31.444Z"
 }
