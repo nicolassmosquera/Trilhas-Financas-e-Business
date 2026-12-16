@@ -1016,8 +1016,7 @@
       "visuals": false,
       "sources": [
         "uber-10k",
-        "rent-transcr",
-        "anac"
+        "rent-transcr"
       ],
       "covers": "Uber como marketplace; locadora como financeira de carro (depreciação e valor residual); terceirização de frotas",
       "fluency_task": "explicar a economia de uma locadora hipotética"
