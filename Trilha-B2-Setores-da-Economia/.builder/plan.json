@@ -1,6 +1,6 @@
 {
   "phase": "writing",
-  "updated_at": "2026-12-16T11:35:49.048Z",
+  "updated_at": "2026-12-16T11:40:09.440Z",
   "creator_source_dir": "materials/extracted (148 extratos já prontos, sem os PDFs); 5 PDFs novos baixados pelo criador em C:/Users/mferp/Downloads e copiados para materials/raw/",
   "decisions": {
     "structure": "design-from-materials: setores definidos pelos grupos de extratos (10–45) e pelo plano da B2 no README geral; ementa em .builder/work/ementa-proposta.md (49 unidades + 0), aguardando aprovação. Pedido do criador: não enxugar, curso em que se aprende por completo; não repetir o que a B1 já cobre.",
@@ -270,14 +270,14 @@
     {
       "id": "6.1",
       "title": "Aviação comercial: Boeing × Embraer",
-      "status": "written",
+      "status": "reviewed",
       "animations": false,
       "notes": "Backlog Embraer 20-F pp.50/52 = pedidos acumulados (p.117); quantidade contábil 737/787 < pedidos sem explicação; ba-10k pp.8/78 citam empresas reservadas."
     },
     {
       "id": "6.2",
       "title": "Defesa",
-      "status": "written",
+      "status": "reviewed",
       "animations": false,
       "notes": "Lockheed governo EUA 72% (texto) × 71,2% (tabela); lmt pp.7/12/47 e erj pp.72/78 nomeiam a RTX (proibidas). Orçamento 2026 a reconferir."
     },
