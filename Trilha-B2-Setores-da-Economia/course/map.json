@@ -1128,7 +1128,7 @@
       "fluency": true,
       "visuals": false,
       "sources": [
-        "nvda-10k", "tsm-20f", "msft-10k", "mcd-10k", "itub-20f", "pgr-10k", "unp-10k", "rail-3t26", "vz-10k", "azul-3t26", "dhi-10k", "gm-10k"
+        "nvda-10k", "tsm-20f", "msft-10k", "mcd-10k", "itub-20f", "pgr-10k", "unp-10k", "rail-3t26", "vz-10k", "azul-3t26", "dhi-10k", "gm-10k", "crs-surface"
       ],
       "covers": "Margens, capital empregado, ciclicidade, regulação e concentração lado a lado; o que muda entre Brasil e EUA",
       "fluency_task": "classificar um setor novo nos eixos do mapa"

@@ -1,5 +1,5 @@
 {
-  "phase": "writing",
+  "phase": "finalize",
   "updated_at": "2026-12-16T12:01:07.624Z",
   "creator_source_dir": "materials/extracted (148 extratos já prontos, sem os PDFs); 5 PDFs novos baixados pelo criador em C:/Users/mferp/Downloads e copiados para materials/raw/",
   "decisions": {
@@ -375,14 +375,14 @@
     {
       "id": "9.1",
       "title": "O mapa dos setores",
-      "status": "written",
+      "status": "reviewed",
       "animations": false,
       "notes": "Síntese: quadro de 11 setores com números recuperados (nvda, tsm, msft, mcd, itub, pgr, unp, vz, azul, dhi, gm) e bases diferentes de propósito; contas nossas sinalizadas (capex/receita, margens da Verizon e da UP). Fluência: cimento com a Pedraforte Cimentos (fictícia, números inventados); 2ª tentativa com outro setor novo."
     },
     {
       "id": "P1",
       "title": "Projeto: um par Brasil × EUA",
-      "status": "written",
+      "status": "reviewed",
       "animations": false,
       "notes": "Menu de 8 pares (Itaú×JPM, Vivo×Verizon, Azul×Delta, Equatorial×Duke, Sabesp×AWK, Hapvida×UNH, Rumo×UNP, Multiplan×Simon), nenhuma empresa de fluência; fluência = relatório com 4 critérios; esboço de calibração Sabesp×AWK com números conferidos; par do aluno aceito com aviso. Tabela da p.1 do release da Azul embaralhada: ler imagem."
     }
