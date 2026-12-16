@@ -1,6 +1,6 @@
 {
   "phase": "writing",
-  "updated_at": "2026-12-16T06:35:01.667Z",
+  "updated_at": "2026-12-16T06:38:31.266Z",
   "creator_source_dir": "materials/extracted (148 extratos já prontos, sem os PDFs); 5 PDFs novos baixados pelo criador em C:/Users/mferp/Downloads e copiados para materials/raw/",
   "decisions": {
     "structure": "design-from-materials: setores definidos pelos grupos de extratos (10–45) e pelo plano da B2 no README geral; ementa em .builder/work/ementa-proposta.md (49 unidades + 0), aguardando aprovação. Pedido do criador: não enxugar, curso em que se aprende por completo; não repetir o que a B1 já cobre.",
@@ -207,23 +207,23 @@
     {
       "id": "4.7",
       "title": "Streaming: assinatura, conteúdo e escala",
-      "status": "written",
+      "status": "reviewed",
       "animations": false,
       "notes": "10-K FY2025 não reporta membros/ARM (p.37): identidade ensinada com exemplo inventado. Condecine/cota e transação Netflix-WBD (p.48) a conferir."
     },
     {
       "id": "4.8",
       "title": "Conglomerados de mídia: Disney e Comcast",
-      "status": "written",
+      "status": "reviewed",
       "animations": false,
       "notes": "Disney FY2026 (53 sem.) × Comcast 2025; afiliadas Sports 9 × 7; streaming sem lucro separado; CRS 2021; SeAC 30% a conferir."
     },
     {
       "id": "5.1",
       "title": "Petróleo: da reserva ao barril",
-      "status": "pending",
+      "status": "written",
       "animations": false,
-      "notes": ""
+      "notes": "20-F Petrobras: poços 1.804 (2024) × 1.105 (2025) sem explicação (não usar); produção do R/P ≠ produção total."
     },
     {
       "id": "5.2",

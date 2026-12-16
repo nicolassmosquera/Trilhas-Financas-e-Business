@@ -577,8 +577,8 @@
       "milestones": [
         "como-ganha-dinheiro",
         "estrutura-de-custos",
-        "regulacao",
         "metricas",
+        "regulacao",
         "empresas-lado-a-lado"
       ],
       "fluency": true,
@@ -619,11 +619,11 @@
       "kind": "lesson",
       "module": "5",
       "milestones": [
-        "como-ganha-dinheiro",
-        "estrutura-de-custos",
-        "regulacao",
-        "metricas",
-        "empresas-lado-a-lado"
+        "cadeia-e-reservas",
+        "custo-e-breakeven",
+        "contratos-e-regulacao",
+        "preco-e-declinio",
+        "estatal-e-transicao"
       ],
       "fluency": true,
       "visuals": false,
