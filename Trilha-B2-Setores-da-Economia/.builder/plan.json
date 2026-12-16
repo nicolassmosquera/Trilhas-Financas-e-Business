@@ -1,6 +1,6 @@
 {
   "phase": "writing",
-  "updated_at": "2026-12-15T21:24:33.507Z",
+  "updated_at": "2026-12-16T01:33:00.861Z",
   "creator_source_dir": "materials/extracted (148 extratos já prontos, sem os PDFs); 5 PDFs novos baixados pelo criador em C:/Users/mferp/Downloads e copiados para materials/raw/",
   "decisions": {
     "structure": "design-from-materials: setores definidos pelos grupos de extratos (10–45) e pelo plano da B2 no README geral; ementa em .builder/work/ementa-proposta.md (49 unidades + 0), aguardando aprovação. Pedido do criador: não enxugar, curso em que se aprende por completo; não repetir o que a B1 já cobre.",
@@ -109,28 +109,28 @@
     {
       "id": "2.9",
       "title": "Restaurante operado: a economia da loja",
-      "status": "fix",
+      "status": "reviewed",
       "animations": false,
       "notes": "Margem de restaurante 25,4%, payback e cash-on-cash = contas do redator (sinalizadas)."
     },
     {
       "id": "2.10",
       "title": "Educação: diploma, financiamento e o app",
-      "status": "fix",
+      "status": "reviewed",
       "animations": false,
       "notes": "Tabelas da Cogna (DRE/balanço) são imagens, ausentes do extrato; ticket R$427 provavelmente mensal (conta do redator); FIES/ProUni = conhecimento próprio."
     },
     {
       "id": "3.1",
       "title": "Como um banco ganha dinheiro",
-      "status": "written",
+      "status": "reviewed",
       "animations": false,
       "notes": "6 marcos. NII do Itaú com 4 valores no 20-F (avisado); eficiência Itaú gerencial × overhead JPM não comparáveis. Decomposição do spread (Bacen), compulsório EUA zerado = conhecimento próprio."
     },
     {
       "id": "3.2",
       "title": "Estrutura do sistema bancário: concentração × fragmentação",
-      "status": "written",
+      "status": "reviewed",
       "animations": false,
       "notes": "Corrige a manchete 5×4.000 (1.466 inclui não bancárias; top5 BR 57,9% × top17 EUA 62,8%). Fora do material: Banco Master 2025, FGCoop, ~40% direcionado."
     },

@@ -43,7 +43,7 @@ Páginas lidas pela imagem: nenhuma. Os PDFs originais não estão na máquina. 
 
 **Regulação no Brasil (apenas o que o material mostra).** O MEC definiu o novo marco regulatório (maio de 2025), que reclassificou cursos (Pedagogia, Licenciaturas e Enfermagem mudaram de base) e criou o semipresencial; a Cogna descreve a transição como o motivo da captação forte do 3T25 e fraca do 3T26 [cogn-3t26 pp.3, 11-12]. O INEP faz o Censo como instrumento de política pública [inep-censo p.7]. O resto (CAPES, ENADE, regras do EAD, teto de ensino a distância em Medicina etc.) é *(fora do material)* e deve ser tratado como contexto, não como dado.
 
-**O app de ensino, em contraste.** Só uma frase de fechamento, sem análise: no ensino por aplicativo, quem paga é o próprio usuário, sem crédito público no meio. A aula não desenvolve esse modelo; o aluno o analisa na fluência. Não traga números de nenhuma empresa de aplicativo e não induza perguntas sobre ele.
+**O app de ensino, em contraste.** A aula fecha aqui; o ensino por aplicativo fica para a fluência, e a aula não diz nada sobre ele. Não traga números de nenhuma empresa de aplicativo e não induza perguntas sobre ele.
 
 **Misconceptions e como fazê-las aparecer.**
 1. *"No Brasil o ensino superior é público."* Prediction antes de mostrar a p.24 do Censo: 80,5% das matrículas são privadas.
@@ -73,7 +73,7 @@ Páginas lidas pela imagem: nenhuma. Os PDFs originais não estão na máquina. 
 
 **Tarefa.** O aluno lê o 10-K do Duolingo, ano de 2025 ([duol-10k pp.10-22, 81-107]), e responde às cinco perguntas fixas do curso: (1) como a empresa ganha dinheiro e quem paga; (2) onde está o custo; (3) o que a regula (e o que, no relatório, pesa como regra ou dependência externa); (4) as métricas que o mercado olha; (5) como ela se compara, lado a lado, com a Cogna e com a GCE, usando o que a aula ensinou. Além das cinco, deve responder: qual fração da base de usuários paga, e o que isso diz sobre o negócio?
 
-**Como se faz.** Digitado ou com foto de contas à mão. O tutor entrega apenas as perguntas e a indicação de onde procurar (Item 1, pp.10-22; MD&A, pp.81-97; DRE, p.94; risco de plataformas, p.35). O tutor **não** dá números, não corrige e não diz se o caminho está certo antes da entrega; pode tirar dúvida de leitura e de método. O Duolingo não aparece em nenhum outro ponto da aula.
+**Como se faz.** Digitado ou com foto de contas à mão. O tutor entrega apenas as perguntas e a indicação de onde procurar (Item 1, pp.10-22; MD&A, pp.81-97; DRE, p.94; fatores de risco, Item 1A). O tutor **não** dá números, não corrige e não diz se o caminho está certo antes da entrega; pode tirar dúvida de leitura e de método. O Duolingo não aparece em nenhum outro ponto da aula.
 
 **Passes if:**
 1. Mostra o modelo de receita com números: receita de US$ 1.037,6 mi, dos quais a assinatura é US$ 873,4 mi (cerca de 84%); o resto é publicidade, compras no aplicativo e teste de inglês; e identifica a base gratuita como funil e fonte de atenção: 133,1 milhões de MAU e 12,2 milhões de assinantes pagos em dez/2025, e a empresa diz que os assinantes são 9,2% dos MAU médios de 12 meses [duol-10k pp.83, 85-86, 92].
