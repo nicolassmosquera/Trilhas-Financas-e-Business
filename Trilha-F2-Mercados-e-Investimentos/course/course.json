@@ -1,17 +1,25 @@
 {
   "$comment": "Identity and policies of the course. Filled by the builder during the creation chat; read by the hooks, the CLI, the tutor and the judge. mode: build (CLAUDE.md is the builder) or classroom (CLAUDE.md is the tutor); only `course.js finalize` and `course.js mode` change it. languages: the languages the learner may choose to be taught in. authoring_language: the language the lesson skills are written in. own_knowledge: how far the tutor may go beyond the materials (see the tutor skill). exercises: the exercise policy agreed in the creation chat, in prose. evaluator: the fluency judge, a separate `claude -p` run.",
   "mode": "build",
-  "title": null,
-  "subject": null,
-  "description": null,
-  "audience": null,
-  "prerequisites": [],
-  "languages": ["pt", "en"],
-  "authoring_language": null,
+  "title": "Trilha F2 — Mercados e Investimentos",
+  "subject": "Sistema financeiro e macro, renda fixa, ações e portfólio, derivativos, crédito e captação, finanças pessoais",
+  "description": "A continuação da F1: do lado da empresa para o lado do mercado e do investidor. Começa pelo sistema financeiro brasileiro e pela macro que move os preços (livro TOP da CVM, treinamento de macro da ITA Finance), passa por renda fixa (Fabozzi, com Tesouro Direto e produtos bancários), ações e teoria de portfólio (Bodie, Kane & Marcus), derivativos (Hull, com a B3), crédito, captação e bancos (Gatto, Berk, Rosenbaum, McKinsey) e termina em finanças pessoais e num plano financeiro do próprio aluno. Dois módulos opcionais trazem leituras de filosofia de investimento (Graham, Munger) e aprofundamento de valuation. As práticas usam as questões da Anbima (CPA-10 e CPA-20), o workbook do Fabozzi e problemas do BKM e do Hull.",
+  "audience": "Estudante de engenharia (ITA) que concluiu a F1 e quer entender o mercado financeiro, investir o próprio dinheiro com critério e se preparar para processos de finanças (ITA Finance, mercado, investment banking, certificações Anbima).",
+  "prerequisites": [
+    "Trilha F1 inteira, sobretudo matemática financeira, custo de capital e valuation (a F2 não repete o que a F1 cobre)",
+    "Regressão linear e estatística básica (para beta, modelos de índice e fatores)",
+    "Planilha eletrônica no nível intermediário",
+    "Inglês de leitura (a maior parte dos livros está em inglês)"
+  ],
+  "languages": [
+    "pt",
+    "en"
+  ],
+  "authoring_language": "pt",
   "own_knowledge": "moderate",
-  "exercises": null,
+  "exercises": "Cada aula termina com uma tarefa de transferência feita pelo aluno sozinho: um problema novo no espírito da unidade, com números que o tutor resolve antes para conferir, ou um exercício pronto quando a unidade tem um alocado. Cada exercício pronto (problemas do BKM e do Hull, workbook do Fabozzi, questões da CPA-10/20, exercícios do material teórico de macro) pertence a uma só unidade. As práticas resolvem conjuntos de questões e problemas (CPA-10, workbook do Fabozzi, problemas do BKM, derivativos no mercado brasileiro, memo de crédito, plano financeiro pessoal, simulado CPA-20); a fluência de uma prática é um item resolvido sem ajuda. Planilhas vão por arquivo ou print; contas à mão, por foto.",
   "evaluator": {
-    "model": "opus",
+    "model": "sonnet",
     "effort": null,
     "timeout_seconds": 300
   },

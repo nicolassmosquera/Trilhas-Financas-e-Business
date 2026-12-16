@@ -1,0 +1,571 @@
+{
+  "phase": "writing",
+  "updated_at": "2026-12-16T00:00:00Z",
+  "creator_source_dir": "/home/nicolas-mosquera/Trilhas-Financas-e-Business (PDFs em materials/raw/; extrações em ../_extracoes/Trilha-F2-Mercados-e-Investimentos)",
+  "decisions": {
+    "structure": "design-from-book. Ementa completa em .builder/work/ementa-proposta.md, aprovada pelo Nicolas em 2026-12-13 como está (67 unidades; módulos 7 e 8 opcionais).",
+    "source_roles": {
+      "top-cvm": "primary (módulo 1)",
+      "macro, macro-ap": "primary (macro)",
+      "fab": "primary (módulo 2)",
+      "bkm": "primary (módulo 3)",
+      "hull": "primary (módulo 4)",
+      "gatto": "primary (módulo 5)",
+      "graham, munger": "primary (módulo 7)",
+      "mck": "primary (módulo 8), secondary no resto",
+      "berk, rosen, orama, tesouro, produtos, ps, top-deriv, ibri, educapro, bancarios, selic": "secondary",
+      "cpa10, cpa20, fab-wb": "exercises (CPA também é conteúdo de apoio)",
+      "blanchard, dam-iv, dam-acf, sfn, bkm-form, bkm-not": "reference"
+    },
+    "exercises": "Aulas: problema novo no espírito da unidade, com números conferidos; exercício pronto quando alocado. Cada exercício pronto pertence a uma só unidade. Práticas: um item resolvido sem ajuda é a fluência. Planilha por arquivo ou print; contas à mão por foto.",
+    "practice_units": "P1 CPA-10 (fim do módulo 1), P2 Fabozzi workbook caps. 1-7, P3 problemas BKM caps. 5-10, P4 derivativos no Brasil, P5 memo de crédito, P6 plano financeiro pessoal, P7 simulado CPA-20.",
+    "exercise_allocation": {
+      "cpa10 questões pp.81-104 (todas)": "P1 (aulas não usam)",
+      "macro pp.16-22 (exercícios do material teórico)": "1.3: Q3 fluência, Q1 segunda tentativa, Q4 marco pib-demanda-agregada, Q2 e Q5 prática opcional; nenhuma outra unidade usa",
+      "fab-wb caps. 1-7 (problemas e soluções)": "P2; as aulas do módulo 2 não usam o workbook",
+      "cpa20 simulado pp.161-216": "P7",
+      "REGRA bkm, berk, hull, fab (problemas de fim de capítulo)": "cada problema pertence à unidade que cita a seção a que ele se refere.",
+      "REGRA cpa20 questões de capítulo": "pertencem à unidade que cita o capítulo",
+      "bkm caps. 5-10: seção 'CFA Problems'": "P3 (decidido pelo builder em 2026-12-16, a pedido do Nicolas)",
+      "bkm caps. 5-10: Problem Sets regulares (Basic/Intermediate/Challenge)": "a aula 3.x que cita o capítulo",
+      "bkm cap.3 problema 6": "1.5 fluência (parte A)",
+      "bkm cap.4 probs. 19 e 22": "1.6 reserva de fluência",
+      "cpa10 M3 Q16 (p.90)": "P1 fluência; M5 Q7 (p.96) e M2 Q13 (p.86) reservas de P1",
+      "bkm cap.15 probs. 9-11": "2.4 segunda tentativa",
+      "bkm cap.16 probs. 1-5, 7, 8, 16, 21-25 e CFA 1-3, 5a, 7": "2.5 (fluência de 2ª tentativa: 3, 16, 23, 24)",
+      "bkm cap.16 demais problemas (imunização, gestão ativa)": "2.7: probs. 6, 9, 12-15, 20 (2ª tentativa: 13-15)",
+      "bkm cap.8 probs. 9-14": "3.4 segunda tentativa",
+      "bkm cap.7 problemas 4-10, 23-24": "3.3 segunda tentativa",
+      "bkm cap.10 probs. 13-16 (caso Orb Trust, pp.366-367)": "P3 (tratados como CFA Problems)",
+      "bkm cap.10 probs. 1, 5, 10, 18; cap.13 prob. 12": "3.6 (perguntas de marco)",
+      "bkm cap.5 probs. 7 e 13": "3.1 segunda tentativa",
+      "bkm cap.11 probs. 18, 20, 21": "3.7 segunda tentativa",
+      "bkm cap.24 probs. 9, 21, CFA 14": "3.10 segunda tentativa"
+    },
+    "languages": [
+      "pt",
+      "en"
+    ],
+    "authoring_language": "pt",
+    "own_knowledge": "moderate (módulo 6: o tutor vai além do material, sinalizando)",
+    "extraction": {
+      "probe": "feito fora do build.js",
+      "install_offer": "n/a",
+      "routes": "MinerU 4.2.3 local (bkm, fab, fab-wb, hull, top-deriv, berk, mck, dam-*, rosen, ps, gatto…) e pdftotext (blanchard, graham, produtos…), todos com âncoras ## Page N. Qualidade não verificada com build.js check: os redatores leem a página do PDF quando o texto parecer incoerente e transcrevem de volta. Extratos renomeados para os slugs curtos da ementa em 2026-12-16; herdados da F1 copiados de ../_extracoes."
+    },
+    "models": {
+      "orchestrator": "opus (este chat)",
+      "transcriber": "sonnet",
+      "lesson_writer": "sonnet",
+      "reviewer": "sonnet",
+      "animation_writer": "sonnet",
+      "animator": "sonnet",
+      "mechanical": "haiku"
+    },
+    "judge": {
+      "model": "sonnet",
+      "effort": null
+    },
+    "animations": "where-motion-helps, decidido na fase 7; candidatas ◐ na ementa.",
+    "audience_and_scope": "Estudante do ITA que fez a F1. Não repetir a F1 (lista em .builder/work/herdado-da-F1.md).",
+    "other": [
+      "2026-12-16: Nicolas pediu lotes de 6 redatores simultâneos (acima do limite de 3 do guia), só escrita; revisão depois.",
+      "2026-12-16: Nicolas pediu um segundo lote de 6 em paralelo ao primeiro (12 redatores simultâneos)."
+    ]
+  },
+  "syllabus_approved_at": "2026-12-13",
+  "vision_pages": {
+    "top-cvm": "37"
+  },
+  "open_questions": [
+    "Pontos em aberto da ementa (módulos 7-8 opcionais, posição do módulo 6, 4.11 e 5.6) — valem como aprovados até o Nicolas dizer o contrário."
+  ],
+  "lessons": [
+    {
+      "id": "0",
+      "title": "Boas-vindas",
+      "status": "reviewed",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "1.1",
+      "title": "O que o sistema financeiro faz e quem é quem",
+      "status": "written",
+      "animations": "none",
+      "notes": "Fluência: Embalagens Aurora S.A., empréstimo bancário × debêntures, e três episódios a atribuir a órgão normativo/supervisor. top-cvm p.37 transcrita da imagem. Corrigidos no skill: Lei 6.385 chamada de 'Lei da S.A.', remissão de inciso, CPA-10 (corretoras/CVM, compulsório/CMN, 'um CNPJ por carteira'), BCB autônomo (LC 179/2021). Revisor: 'Aurora' também é o nome do caso da 1.4 — trocar um dos dois."
+    },
+    {
+      "id": "1.2",
+      "title": "Inflação, Selic e o mecanismo de transmissão",
+      "status": "written",
+      "animations": "none",
+      "notes": "Fluência: nota de analista pré-Copom (IPCA 6,2%, expectativa 5%, Selic 12%; Fisher, choque de custos, decisão, canais, preço de prefixado 12%→14%) — revisor: checar se a tarefa não está grande demais. Blanchard cap.4 = pp.96-115. Fora do material, sinalizado: meta contínua, compromissadas, Selic atual."
+    },
+    {
+      "id": "1.3",
+      "title": "Política fiscal, PIB e a curva de juros",
+      "status": "written",
+      "animations": "none",
+      "notes": "Fluência: macro Q3 (p.21), perpetuidade 10%→12%. Q4 usado em marco; Q1 reserva de 2ª tentativa; Q2, Q5 prática opcional. Blanchard cap.14 = pp.340-348. Corrigidos no skill: gabarito do Q5 e o 'quase 18%' da p.19 (exato −16,5%). r>g e primário sinalizados como fora do material."
+    },
+    {
+      "id": "1.4",
+      "title": "Câmbio e o balanço de pagamentos",
+      "status": "written",
+      "animations": "none",
+      "notes": "Fluência: Metalúrgica Aurora (paga US$3,0M, recebe US$1,2M em 180d; termo por paridade coberta R$5,7076, hedge natural + termo, cenários 6,20/5,30, arbitragem a 5,65). Berk 31 P12 usado em marco. bancarios pp.78-86 é pré-Lei 14.286/2021 (sinalizado). Revisor: conferir o número da Resolução BCB citada e a convenção de E do Blanchard (inversa)."
+    },
+    {
+      "id": "1.5",
+      "title": "Do pedido ao pregão: ofertas, bolsa, balcão e ordens",
+      "status": "written",
+      "animations": "none",
+      "notes": "Fluência: A = BKM cap.3 problema 6 (Dée Trader, margem); B = livro de ofertas ABCD3 (limitada parcial, a mercado, D+2). TOP e educapro datados (BM&FBOVESPA/CBLC, D+3, ICVM 400/461): D+2 e B3 por conhecimento próprio, sinalizado. top-cvm p.294 truncada (não citar). Revisor: limites atuais de circuit breaker e teto do MRP."
+    },
+    {
+      "id": "1.6",
+      "title": "Fundos de investimento",
+      "status": "written",
+      "animations": "none",
+      "notes": "Fluência nova em 3 partes (come-cotas em cotas, liquidação do administrador e FGC, ponto de equilíbrio entre estruturas de taxa); reserva: BKM cap.4 probs. 19 e 22. CC 4.2 usado na aula. Fora do material, sinalizado: CVM 175, Lei 14.754/2023, qualificado R$1 mi. Revisor: a menção à proposta de alíquota única de 2025 está como 'confirmar'."
+    },
+    {
+      "id": "P1",
+      "title": "Prática — CPA-10, módulos 1 a 6",
+      "status": "written",
+      "animations": "none",
+      "notes": "Fluência: cpa10 p.90 M3 Q16 (gabarito A); reservas M5 Q7 (p.96), M2 Q13 (p.86). M3 Q14-19 fora dos marcos; M6 excluído (renda fixa/ações). Gabaritos da apostila nas pp.83, 87, 91, 94, 100, 104. Questões defasadas sinalizadas (DOC, COAF/UIF, IGP-M, Lei 14.754, CVM 175)."
+    },
+    {
+      "id": "2.1",
+      "title": "O título de dívida: características, emissores e riscos",
+      "status": "written",
+      "animations": "none",
+      "notes": "Fluência: debênture fictícia 'Aurora 2035' com call × gêmeo sem call; reinvestimento a 7%. Corrigido no skill: fab p.65 spread 3 1/32 → 1/32. bkm p.73+ fora de escopo (cita só pp.60-72 na prática). Revisor: 'Aurora' repete nomes da 1.1 e da 1.4."
+    },
+    {
+      "id": "2.2",
+      "title": "Renda fixa no Brasil: Tesouro Direto, bancários e o FGC",
+      "status": "written",
+      "animations": "none",
+      "notes": "Fluência: Marina, R$400 mil por 420 dias, CDI 14%: CDB 110% × LCI 88% × LCA 94% × Tesouro Selic, gross-up, alocação respeitando o FGC (com juros), mudança de conglomerado. Corrigidos: produtos p.6 (poupança é isenta), ps p.12 (janela do FGC 4 anos, não 2), tesouro p.23 (PU 730,21, não 735,29), orama p.20 'LTF'. Valores atuais do FGC e de LCI/LCA marcados 'confirmar'."
+    },
+    {
+      "id": "2.3",
+      "title": "Preço e taxa: yield to maturity, spot e forward",
+      "status": "written",
+      "animations": "none",
+      "notes": "Fluência base 252: PU de LTN 378 du, bootstrapping do spot de 756 du com título de cupom 12% a 1014,80, forwards, YTM (862,08; 11,50%; 11,61%/12,91%; 11,39%). PU/NTN-F sinalizados fora do material."
+    },
+    {
+      "id": "2.4",
+      "title": "A estrutura a termo dos juros",
+      "status": "written",
+      "animations": "none",
+      "notes": "Fluência: curvas pré e NTN-B de 2 e 4 anos, breakevens, forward 2→4, breakeven a termo ≈5,76%, crítica com prêmios de liquidez e de risco de inflação. 2ª tentativa: BKM cap.15 probs. 9-11. hull teorias pp.128-130. bkm p.510 número truncado ('around .4%')."
+    },
+    {
+      "id": "2.5",
+      "title": "Risco de juros: duration, convexidade e marcação a mercado",
+      "status": "written",
+      "animations": "none",
+      "notes": "Fluência: prefixado 5 anos, cupom 7%, yield 12%, 5.000 títulos, choque +300 bp: preço, Macaulay/modificada, aproximações × exato, perda MtM, carregar até o vencimento, zero de mesmo prazo. 2ª tentativa: BKM cap.16 probs. 3, 16, 23, 24. Corrigidos: convenção de convexidade Fabozzi (81,95) × BKM (≈164), bkm p.550 'Eq. 16.4'→16.5, ps p.10 (MtM depende da duration). NTN-B/VNA sinalizado fora do material."
+    },
+    {
+      "id": "2.6",
+      "title": "Crédito privado: spreads, debêntures, CRI/CRA e ratings",
+      "status": "written",
+      "animations": "none",
+      "notes": "Fluência: incentivada IPCA+7,5% isenta × comum IPCA+9,6% (IR 15%) × NTN-B IPCA+7,2% (IR 15%), IPCA 4,5%: reais líquidos 7,50% / 7,51% / 5,47% (conferido pelo builder). top-cvm datado (ICVM 400/476); fab é de 2002, mercado dos EUA. Fora do material, sinalizados: Lei 12.431, escalas de rating, CRA, Res. CMN 5.118/2024."
+    },
+    {
+      "id": "2.7",
+      "title": "Gestão de carteiras de renda fixa",
+      "status": "written",
+      "animations": "none",
+      "notes": "Fluência: fundo de pensão com passivos de R$40 mi (3 anos) e R$60 mi (7 anos), curva plana a 12%, zeros de 2 e 10 anos: imunizar, rebalancear com a curva a 10%, casamento de fluxos × barbell numa torção. 2ª tentativa: BKM cap.16 probs. 13-15 (p.570). O BKM cap.16 não tem 16.5. Fabozzi chama de 'duration' a modificada. IMA e riding the yield curve sinalizados fora do material."
+    },
+    {
+      "id": "P2",
+      "title": "Prática — Fabozzi Workbook, capítulos 1 a 7",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "3.1",
+      "title": "Risco e retorno: o registro histórico",
+      "status": "written",
+      "animations": "none",
+      "notes": "Fluência: série de 5 anos do fundo 'Alfa' (médias aritmética/geométrica e ½σ², σ amostral, retorno real composto, Sharpe; qual média prevê e qual relata). 2ª tentativa: BKM cap.5 probs. 7 e 13. Corrigidos: berk p.358 Ex.10.4 sinal (−8% a 18%); bkm p.187 Ex.5.9 remete a 5.8 (é 5.5). Tabs. 5.1/5.5 com células fundidas no extract. Revisor: 'Alfa' também é nome na 3.5."
+    },
+    {
+      "id": "3.2",
+      "title": "Alocar entre o ativo livre de risco e o arriscado",
+      "status": "written",
+      "animations": "none",
+      "notes": "Fluência: fundo X (E 17%, σ 20%, rf 10%, captação 12%): duas inclinações, y* e equivalente certo com A=4, A=1,5 no 'joelho' y=1 (conferido pelo builder: 1,167 e 0,833). Corrigidos: Tabela 6.2 embaralhada no extract, p.209 '.10−.08'→'.10−.02', p.217 E(rC)=yE(rC)→E(rP). Probs. 17a e 20-22 truncados no extract."
+    },
+    {
+      "id": "3.3",
+      "title": "Diversificação eficiente",
+      "status": "written",
+      "animations": "none",
+      "notes": "Fluência: fundos M (11%, σ16%) e Z (17%, σ28%), ρ 0,25, rf 6%: variância mínima, tangente e Sharpe, y* para A=5 (≈0,526) e A=2 (≈1,31). 2ª tentativa: BKM cap.7 Problem Sets 4-10 ou 23-24. Extract achata Tabs. 7.2-7.3 (valores conferidos)."
+    },
+    {
+      "id": "3.4",
+      "title": "Modelos de índice e beta",
+      "status": "written",
+      "animations": "none",
+      "notes": "Fluência: duas ações BR × Ibovespa (β 1,40 e 0,60, σM 5%): decomposição, R², teste de β=1, beta ajustado, covariância pelo modelo, carteira 50-50. 2ª tentativa: BKM cap.8 probs. 9-14. Corrigidos: bkm p.281 variância −200→−240; educapro p.47 (beta como correlação; beta Vale 1,18→1,238). Revisor: 6 marcos, e o último (carteira ativa/IR) pode invadir a 3.10."
+    },
+    {
+      "id": "3.5",
+      "title": "CAPM",
+      "status": "written",
+      "animations": "none",
+      "notes": "Fluência: rf 5%, mercado 11% σ18%; Alfa S.A. (σ40%, ρ0,30, prev. 9,5%) e Beta S.A. (σ22%, ρ0,90, prev. 11%): betas, retornos exigidos, alfas +0,5%/−0,6% (conferido pelo builder), CML × SML, zero-beta com E(rZ) 6,5%. Material: bkm p.333 hipótese '1(a)' é 2(a) na Tab. 9.1; 'preço do risco' difere entre Berk e BKM; Berk p.415 arredonda 0,536→0,54."
+    },
+    {
+      "id": "3.6",
+      "title": "APT e modelos multifatoriais",
+      "status": "written",
+      "animations": "none",
+      "notes": "Fluência: dois fatores, carteira Z bem diversificada, retorno de equilíbrio 6,8%, arbitragem com pesos 1,2/−0,5/0,3 (R$24 mil sobre R$2 mi). Probs. cap.10 1, 5, 10, 18 e cap.13 12 usados em marcos. Corrigidos: bkm p.358 '−0,51'→'−0,051' (soma 0,71); referências cruzadas erradas nas pp.360-361. NEFIN/Brasil sinalizado fora do material."
+    },
+    {
+      "id": "3.7",
+      "title": "Eficiência de mercado",
+      "status": "written",
+      "animations": "none",
+      "notes": "Fluência: estudo de evento com Arcos e Brisa (AR e CAR pelo modelo de mercado, semiforte × deriva pós-anúncio, 3 razões contra 'ineficiência explorável'). 2ª tentativa: BKM cap.11 probs. 18, 20, 21. Extract: Tab. 11.1 (p.399) com cabeçalho colado; probs. 13c e CFA 1-7 (pp.404-407) com numeração embaralhada. A 'errata' dos 'dois' vencedores de moedas é arredondamento (≈1,5), não erro."
+    },
+    {
+      "id": "3.8",
+      "title": "Finanças comportamentais",
+      "status": "written",
+      "animations": "none",
+      "notes": "Fluência em 3 partes: diagnosticar 4 falas (disposição, contabilidade mental, excesso de confiança, manada); desconto de 25% de holding e limites à arbitragem; crítica de data mining em 60 regras de média móvel. Munger só pp.523-526 e 573-575. Errata: BKM Ex.12.3 'million' deveria ser 'billion'."
+    },
+    {
+      "id": "3.9",
+      "title": "Analisar ações como investidor",
+      "status": "written",
+      "animations": "none",
+      "notes": "Fluência: tese de uma página sobre a 'Cerrado Ferrovias' (Gordon com g=ROE·b, valor sem crescimento, PVGO −3,57, g implícito 8,44% no preço de R$36, sensibilidade a k, gatilhos). Cita top-cvm pp.126-127 (ON × PN). Revisor: tributação de dividendos está como 'conferir' — a reforma do IR de 2025 (Lei 15.270, retenção de 10% acima de R$50 mil/mês desde 2026) deve entrar, sinalizada."
+    },
+    {
+      "id": "3.10",
+      "title": "Avaliar o desempenho de uma carteira",
+      "status": "written",
+      "animations": "none",
+      "notes": "Fluência: fundos A, B, C × CDI 10% e Ibovespa 14% (σ 22%): alfa, Sharpe, Treynor, IR, M² (σ total de β e σ(e)), fundo para cada um de três papéis; B, de maior alfa, perde em todos. 2ª tentativa: BKM cap.24 probs. 9, 21, CFA 14. Cita cpa20 pp.27-28 (benchmarks/IMA). Corrigidos: bkm p.862 beta de Q (1,3→1,25), p.860 M² −1,29%; cpa20 p.113 'Sharpe não pode ser negativo'; cpa20 p.114 Sharpe modificado; tracking error difere entre BKM e CPA."
+    },
+    {
+      "id": "3.11",
+      "title": "Diversificação internacional e ativos alternativos",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "P3",
+      "title": "Prática — problemas do BKM, capítulos 5 a 10",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "4.1",
+      "title": "Termo e futuro: a mecânica na B3",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "4.2",
+      "title": "Hedge com futuros",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "4.3",
+      "title": "Preço a termo e futuro",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "4.4",
+      "title": "Futuros de juros e o DI futuro",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "4.5",
+      "title": "Swaps",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "4.6",
+      "title": "Opções: mecânica, propriedades e estratégias",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "4.7",
+      "title": "Árvores binomiais",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "4.8",
+      "title": "Black-Scholes-Merton",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "4.9",
+      "title": "Gregas e gestão de uma carteira de opções",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "4.10",
+      "title": "Opções reais",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "4.11",
+      "title": "Value at risk e gestão de risco na empresa",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "P4",
+      "title": "Prática — derivativos no mercado brasileiro",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "5.1",
+      "title": "O mercado de crédito alavancado e o ciclo de crédito",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "5.2",
+      "title": "Analisar um crédito: os sete passos",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "5.3",
+      "title": "Projeção, estrutura e covenants; o memo de crédito",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "5.4",
+      "title": "Financiar a empresa com dívida e leasing",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "5.5",
+      "title": "Securitização e a crise de 2008",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "5.6",
+      "title": "Risco de crédito e derivativos de crédito",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "5.7",
+      "title": "Distressed: falência, subordinação e recuperação",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "5.8",
+      "title": "Como funciona e como se avalia um banco",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "5.9",
+      "title": "Captar com ações: IPO, follow-on e venture capital",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "5.10",
+      "title": "M&A visto pelo mercado",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "5.11",
+      "title": "Governança corporativa e relações com investidores",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "P5",
+      "title": "Prática — escrever um memo de crédito",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "6.1",
+      "title": "Orçamento, reserva de emergência e o custo do crédito",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "6.2",
+      "title": "Decisões grandes: financiar, consórcio, alugar ou comprar",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "6.3",
+      "title": "Imposto de renda sobre investimentos",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "6.4",
+      "title": "Previdência: PGBL × VGBL",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "6.5",
+      "title": "Seguros e título de capitalização",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "6.6",
+      "title": "Perfil do investidor e alocação por objetivo",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "P6",
+      "title": "Projeto — plano financeiro pessoal",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "P7",
+      "title": "Prática — simulado CPA-20",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "7.1",
+      "title": "Graham: investimento × especulação e margem de segurança",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "7.2",
+      "title": "Munger: modelos mentais e erros de julgamento",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "8.1",
+      "title": "Impostos, provisões e previdência na reorganização",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "8.2",
+      "title": "Capital-light, retorno alternativo e inflação",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "8.3",
+      "title": "Valuation entre países",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "8.4",
+      "title": "Alto crescimento, cíclicas, startups e empresas sem lucro",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    },
+    {
+      "id": "8.5",
+      "title": "Gestão para valor",
+      "status": "planned",
+      "animations": "none",
+      "notes": ""
+    }
+  ],
+  "known_issues": [
+    "macro p.19 (quadro 'A Dor da Marcação a Mercado'): 'quase 18%' é a aproximação linear, o exato é −16,5%. macro Q5: o gabarito arredonda (≈R$3.054.600 e ≈R$3.134/mês). macro-ap p.7: curva datada (14,5%, 13,3%, 13,9%).",
+    "bancarios pp.78-86: regime cambial anterior à Lei 14.286/2021 (desatualizado). blanchard: página impressa + 24 = índice do PDF; erro de ano ('2010' por 2014) e legenda da discrepância estatística com sinais confusos no cap. de balanço de pagamentos; E = estrangeira/doméstica, o inverso do R$/US$. berk cap.31 trata de orçamento de capital internacional, quase nada de hedge.",
+    "top-cvm e educapro: estrutura de mercado datada (BM&FBOVESPA/CBLC, D+3, ICVM 400/461 — hoje B3, D+2, Res. CVM 160). top-cvm p.294: trecho sobre leilão truncado no extract.",
+    "produtos p.17: erro sobre ETF (80% em renda fixa). top-cvm p.117: tabela com '365 dias' sobreposto no extract. bkm Concept Check 4.1 corrompido no extract. top-cvm pp.92-121 anterior à Res. CVM 175.",
+    "top-cvm: Lei 6.385 chamada de 'Lei da S.A.'; remissão errada de inciso no art. 2º; BCB 'vinculado à Fazenda' (desatualizado pela LC 179/2021). cpa10: corretoras dependeriam de autorização da CVM (é BCB), compulsório atribuído ao CMN, 'um CNPJ por carteira'. bancarios: texto com espaços dentro das palavras, mas legível.",
+    "fab p.65: spread de mercado impresso '3 1/32', correto 1/32. bkm p.510: número truncado no extract ('around .4%'). cpa10: questões defasadas (DOC, banco múltiplo M1 Q6, COAF/UIF M2 Q9, IGP-M M3 Q9, tributação de fundos M5 Q18-22).",
+    "produtos p.6: diz que a poupança paga IR regressivo (é isenta). ps p.12: janela do teto do FGC de 2 anos (são 4). tesouro p.23: PU R$ 735,29 (a conta dá R$ 730,21, a conferir). orama p.20: 'LTF' por LFT. orama/tesouro: dados de 2013-14.",
+    "fab × bkm: convenção de convexidade diferente (Fabozzi 81,95 = metade do BKM ≈164; o ajuste sai igual). bkm p.550: 'Eq. 16.4' deveria ser 16.5. ps p.10: atribui MtM agressiva à 'maior taxa prefixada' (é maior duration).",
+    "bkm cap.6: Tabela 6.2 embaralhada no extract; p.209 '.10−.08' deveria ser '.10−.02'; p.217 (Key Equations) E(rC)=yE(rC) deveria ser yE(rP); problemas 17a e 20-22 truncados no extract.",
+    "bkm Ex.12.3: '$154,6 million' de dividendos do S&P 500 deveria ser 'billion'. bkm p.281: variância '−200' deveria ser −240 (pesos −1, 1, 1). educapro p.47: define beta como correlação, diz que beta alto é desempenho melhor, e o beta Vale/Ibovespa de 1,18 mistura COVAR populacional com VAR amostral (o correto é 1,238).",
+    "bkm p.333: hipótese 'todos os ativos negociam' chamada de 1(a), na Tabela 9.1 é 2(a). bkm cap.7: Tabelas 7.2 e 7.3 achatadas no extract.",
+    "bkm p.358: '−0,51' deveria ser '−0,051' (a soma dá 0,71); pp.360-361: referências cruzadas erradas ('Eq. 7.13', 'Eq. 10.1'). berk p.358 Ex.10.4: falta o sinal (−8% a 18%). bkm p.187 Ex.5.9 remete ao 'Ex. 5.8' (é 5.5). bkm Tabelas 5.1 e 5.5 com células fundidas no extract.",
+    "bkm cap.16 vai só até 16.4 (a ementa fala em 16.3-16.5). fab pp.574-592: 'duration' = duration modificada (4,82; a Exhibit 8 arredonda 4,83).",
+    "bkm p.399: Tabela 11.1 com cabeçalho colado no extract; pp.404-407: problemas 13c e CFA 1-7 com numeração embaralhada no extract.",
+    "bkm p.862 Tab.24.1: beta de Q impresso 1,3 (texto e alfa pedem 1,25); p.860: M² −1,29%. cpa20 p.113: 'Sharpe não pode ser negativo' (falso); p.114: Sharpe modificado com σ errado no denominador; p.120 sem camada de texto. Tracking error: σ(e) no BKM, σ(R_fundo−R_bench) na CPA."
+  ]
+}

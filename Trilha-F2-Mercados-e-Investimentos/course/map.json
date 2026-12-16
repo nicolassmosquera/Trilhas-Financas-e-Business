@@ -1,0 +1,1093 @@
+{
+  "version": 1,
+  "modules": [
+    {
+      "id": "1",
+      "title": "Sistema financeiro, macro e o funcionamento do mercado"
+    },
+    {
+      "id": "2",
+      "title": "Renda fixa"
+    },
+    {
+      "id": "3",
+      "title": "Ações e portfólio"
+    },
+    {
+      "id": "4",
+      "title": "Derivativos"
+    },
+    {
+      "id": "5",
+      "title": "Crédito, captação e bancos"
+    },
+    {
+      "id": "6",
+      "title": "Finanças pessoais"
+    },
+    {
+      "id": "7",
+      "title": "Filosofia de investimento"
+    },
+    {
+      "id": "8",
+      "title": "Aprofundamento de valuation"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "0",
+      "title": "Boas-vindas",
+      "kind": "onboarding",
+      "module": null,
+      "milestones": [
+        "welcome",
+        "how-it-works",
+        "background",
+        "goals-and-pace"
+      ],
+      "fluency": false
+    },
+    {
+      "id": "1.1",
+      "title": "O que o sistema financeiro faz e quem é quem",
+      "kind": "lesson",
+      "module": "1",
+      "milestones": [
+        "intermediacao",
+        "credito-ou-capitais",
+        "quem-regula-e-supervisiona",
+        "quem-e-quem",
+        "paralelo-eua"
+      ],
+      "fluency": true,
+      "sources": [
+        "top-cvm pp.27-71",
+        "cpa10 pp.9-18",
+        "bancarios pp.4-38 (partes)",
+        "macro pp.3-4",
+        "bkm pp.30-59"
+      ],
+      "covers": "Intermediação, CMN, BCB, CVM, SUSEP, PREVIC; bancos, corretoras, gestoras; o paralelo americano (Fed, SEC)"
+    },
+    {
+      "id": "1.2",
+      "title": "Inflação, Selic e o mecanismo de transmissão",
+      "kind": "lesson",
+      "module": "1",
+      "milestones": [
+        "inflacao-e-indices",
+        "meta-e-copom",
+        "selic-no-mercado",
+        "canais-de-transmissao",
+        "limites-e-juro-real"
+      ],
+      "fluency": true,
+      "sources": [
+        "macro pp.3-5",
+        "macro-ap slides 1-5",
+        "selic pp.1-2",
+        "ps pp.5-9",
+        "blanchard cap. 4 (≈pp.71-110)"
+      ],
+      "covers": "IPCA, meta de inflação, Copom, como a Selic chega ao crédito, ao câmbio e à bolsa"
+    },
+    {
+      "id": "1.3",
+      "title": "Política fiscal, PIB e a curva de juros",
+      "kind": "lesson",
+      "module": "1",
+      "milestones": [
+        "curva-como-expectativa",
+        "premio-fiscal-e-divida",
+        "pib-demanda-agregada",
+        "da-macro-a-tese"
+      ],
+      "fluency": true,
+      "sources": [
+        "macro pp.5-8",
+        "macro-ap slides 6-10",
+        "macro pp.16-22 (3.9 e exercícios)",
+        "blanchard cap. 14 (≈)"
+      ],
+      "covers": "Dívida pública, prêmio de risco fiscal, PIB; ler a curva DI como expectativa; da macro à tese"
+    },
+    {
+      "id": "1.4",
+      "title": "Câmbio e o balanço de pagamentos",
+      "kind": "lesson",
+      "module": "1",
+      "milestones": [
+        "mercado-de-cambio",
+        "balanco-de-pagamentos",
+        "paridade-coberta",
+        "risco-cambial-e-paridade-descoberta",
+        "hedge-natural-e-financeiro"
+      ],
+      "fluency": true,
+      "sources": [
+        "bancarios pp.78-86",
+        "berk pp.1059-1078",
+        "blanchard caps. 17-20 (partes, ≈pp.407-504)"
+      ],
+      "covers": "Mercado de câmbio, paridade de juros, risco cambial; hedge natural × financeiro"
+    },
+    {
+      "id": "1.5",
+      "title": "Do pedido ao pregão: ofertas, bolsa, balcão e ordens",
+      "kind": "lesson",
+      "module": "1",
+      "milestones": [
+        "primario-e-secundario",
+        "bolsa-e-balcao",
+        "ordens-e-livro",
+        "pos-negociacao",
+        "margem-e-venda-a-descoberto"
+      ],
+      "fluency": true,
+      "sources": [
+        "top-cvm pp.211-307",
+        "bkm pp.90-127",
+        "educapro pp.38-42"
+      ],
+      "covers": "Mercado primário × secundário, B3, balcão organizado, tipos de ordem, custódia e liquidação, custos"
+    },
+    {
+      "id": "1.6",
+      "title": "Fundos de investimento",
+      "kind": "lesson",
+      "module": "1",
+      "milestones": [
+        "condominio-e-cotas",
+        "administrador-e-gestor",
+        "classes-e-tipos",
+        "custos-e-come-cotas",
+        "etfs-e-fundos-eua"
+      ],
+      "fluency": true,
+      "sources": [
+        "top-cvm pp.92-121",
+        "cpa20 pp.29-48",
+        "bkm pp.128-153",
+        "produtos slides 16-17"
+      ],
+      "covers": "Condomínio, cotas, administrador × gestor, classes, taxas, come-cotas, ETFs; fundos nos EUA"
+    },
+    {
+      "id": "P1",
+      "title": "Prática — CPA-10, módulos 1 a 6",
+      "kind": "practice",
+      "module": "1",
+      "milestones": [
+        "sfn-quem-e-quem",
+        "macro-juros-inflacao-cambio",
+        "risco-e-mercados",
+        "fundos-quem-faz-o-que",
+        "etica-e-adequacao"
+      ],
+      "fluency": true,
+      "sources": [
+        "cpa10 pp.81-104 (questões por módulo)"
+      ],
+      "covers": "Questões de SFN, ética, produtos e fundos, escolhidas para cobrir o módulo"
+    },
+    {
+      "id": "2.1",
+      "title": "O título de dívida: características, emissores e riscos",
+      "kind": "lesson",
+      "module": "2",
+      "milestones": [
+        "anatomia-e-emissores",
+        "cupom-indexador-amortizacao",
+        "opcoes-embutidas",
+        "risco-de-juros-e-reinvestimento",
+        "credito-liquidez-e-demais-riscos"
+      ],
+      "fluency": true,
+      "sources": [
+        "fab pp.34-69",
+        "bkm pp.60-89",
+        "berk pp.202-237 (partes)"
+      ],
+      "covers": "Indexador, cupom, amortização, opções embutidas; risco de juros, crédito, liquidez, reinvestimento"
+    },
+    {
+      "id": "2.2",
+      "title": "Renda fixa no Brasil: Tesouro Direto, bancários e o FGC",
+      "kind": "lesson",
+      "module": "2",
+      "milestones": [
+        "matriz-do-tesouro",
+        "produtos-bancarios",
+        "fgc",
+        "ir-e-gross-up",
+        "decisao-integrada"
+      ],
+      "fluency": true,
+      "sources": [
+        "orama pp.1-26",
+        "tesouro pp.1-41",
+        "produtos slides 3-6",
+        "ps pp.10-13",
+        "cpa10 pp.67-80"
+      ],
+      "covers": "LTN, LFT, NTN-B, NTN-F; CDB, LCI, LCA, poupança, compromissadas; FGC; IR regressivo"
+    },
+    {
+      "id": "2.3",
+      "title": "Preço e taxa: yield to maturity, spot e forward",
+      "kind": "lesson",
+      "module": "2",
+      "milestones": [
+        "precificar-por-fluxo",
+        "preco-x-taxa",
+        "ytm",
+        "taxas-spot-e-bootstrapping",
+        "taxas-a-termo"
+      ],
+      "fluency": true,
+      "sources": [
+        "fab pp.130-189",
+        "bkm pp.468-509"
+      ],
+      "covers": "Precificar por fluxo descontado, PU no Brasil, YTM, taxas spot e a termo, bootstrapping"
+    },
+    {
+      "id": "2.4",
+      "title": "A estrutura a termo dos juros",
+      "kind": "lesson",
+      "module": "2",
+      "milestones": [
+        "inclinacao-e-formas",
+        "teoria-das-expectativas",
+        "preferencia-por-liquidez-e-habitat",
+        "curvas-di-e-ntnb",
+        "inflacao-implicita"
+      ],
+      "fluency": true,
+      "sources": [
+        "bkm pp.510-537",
+        "fab pp.218-247 (partes)",
+        "hull pp.108-136",
+        "macro-ap slides 6-7"
+      ],
+      "covers": "Teorias da curva, inclinação, curva DI e curva de NTN-B, inflação implícita"
+    },
+    {
+      "id": "2.5",
+      "title": "Risco de juros: duration, convexidade e marcação a mercado",
+      "kind": "lesson",
+      "module": "2",
+      "milestones": [
+        "propriedades-do-preco",
+        "duration-de-macaulay",
+        "duration-modificada-e-aproximacao",
+        "convexidade",
+        "duration-efetiva",
+        "marcacao-a-mercado"
+      ],
+      "fluency": true,
+      "sources": [
+        "fab pp.190-217",
+        "bkm pp.538-579 (16.1-16.2)",
+        "ps p.10"
+      ],
+      "covers": "Duration modificada e efetiva, convexidade, MtM × curva; por que uma NTN-B longa \"perde dinheiro\""
+    },
+    {
+      "id": "2.6",
+      "title": "Crédito privado: spreads, debêntures, CRI/CRA e ratings",
+      "kind": "lesson",
+      "module": "2",
+      "milestones": [
+        "spread-de-credito",
+        "componentes-do-spread",
+        "ratings",
+        "debentures-e-produtos",
+        "spread-no-ciclo-e-high-yield"
+      ],
+      "fluency": true,
+      "sources": [
+        "fab pp.107-129",
+        "fab pp.70-106 (partes)",
+        "produtos slides 7-9",
+        "top-cvm pp.72-91"
+      ],
+      "covers": "Spread de crédito, ratings, debêntures incentivadas, securitizados brasileiros, high yield nos EUA"
+    },
+    {
+      "id": "2.7",
+      "title": "Gestão de carteiras de renda fixa",
+      "kind": "lesson",
+      "module": "2",
+      "milestones": [
+        "risco-de-preco-e-reinvestimento",
+        "imunizacao-e-rebalanceamento",
+        "casamento-de-fluxos",
+        "gestao-ativa-e-swaps",
+        "horizonte-e-ima"
+      ],
+      "fluency": true,
+      "sources": [
+        "bkm pp.538-579 (16.3-16.5)",
+        "fab pp.574-592"
+      ],
+      "covers": "Imunização, casamento de fluxos, gestão ativa × passiva, o índice IMA"
+    },
+    {
+      "id": "P2",
+      "title": "Prática — Fabozzi Workbook, capítulos 1 a 7",
+      "kind": "practice",
+      "module": "2",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "fab-wb pp.15-194 (problemas, partes) e pp.195-356 (soluções)"
+      ],
+      "covers": "Problemas de preço, yield, spot/forward, duration e convexidade"
+    },
+    {
+      "id": "3.1",
+      "title": "Risco e retorno: o registro histórico",
+      "kind": "lesson",
+      "module": "3",
+      "milestones": [
+        "retorno-nominal-e-real",
+        "cenarios-e-desvio-padrao",
+        "media-aritmetica-vs-geometrica",
+        "premio-de-risco-e-historia",
+        "caudas-e-normalidade"
+      ],
+      "fluency": true,
+      "sources": [
+        "bkm pp.154-195",
+        "berk pp.345-383"
+      ],
+      "covers": "Retorno, média geométrica × aritmética, desvio-padrão, prêmio de risco histórico, caudas"
+    },
+    {
+      "id": "3.2",
+      "title": "Alocar entre o ativo livre de risco e o arriscado",
+      "kind": "lesson",
+      "module": "3",
+      "milestones": [
+        "aversao-e-utilidade",
+        "cal-e-sharpe",
+        "posicao-otima",
+        "taxas-diferentes",
+        "estrategia-passiva-cml"
+      ],
+      "fluency": true,
+      "sources": [
+        "bkm pp.196-229"
+      ],
+      "covers": "Aversão a risco, utilidade, a linha de alocação de capital (CAL), índice de Sharpe"
+    },
+    {
+      "id": "3.3",
+      "title": "Diversificação eficiente",
+      "kind": "lesson",
+      "module": "3",
+      "milestones": [
+        "risco-sistematico-e-diversificavel",
+        "variancia-de-dois-ativos",
+        "variancia-minima-e-conjunto-de-oportunidades",
+        "fronteira-eficiente",
+        "carteira-otima-e-separacao"
+      ],
+      "fluency": true,
+      "sources": [
+        "bkm pp.230-279",
+        "berk pp.384-432 (partes)"
+      ],
+      "covers": "Covariância, fronteira eficiente de Markowitz, carteira tangente, separação"
+    },
+    {
+      "id": "3.4",
+      "title": "Modelos de índice e beta",
+      "kind": "lesson",
+      "module": "3",
+      "milestones": [
+        "por-que-um-modelo-de-indice",
+        "modelo-de-indice-unico",
+        "diversificacao-no-modelo",
+        "estimar-beta-e-alfa",
+        "beta-ajustado-e-previsao",
+        "carteira-ativa-e-razao-de-informacao"
+      ],
+      "fluency": true,
+      "sources": [
+        "bkm pp.280-311",
+        "educapro pp.43-47"
+      ],
+      "covers": "Modelo de índice único, beta por regressão, risco sistemático × específico"
+    },
+    {
+      "id": "3.5",
+      "title": "CAPM",
+      "kind": "lesson",
+      "module": "3",
+      "milestones": [
+        "hipoteses-e-carteira-de-mercado",
+        "cml-e-premio-do-mercado",
+        "beta-e-sml",
+        "alfa-e-usos",
+        "extensoes-e-limites"
+      ],
+      "fluency": true,
+      "sources": [
+        "bkm pp.312-343",
+        "berk pp.384-432 (partes)",
+        "dam-iv pp.77-105"
+      ],
+      "covers": "SML, alfa, hipóteses e limites; a F1 usou o CAPM como ferramenta, aqui ele é derivado"
+    },
+    {
+      "id": "3.6",
+      "title": "APT e modelos multifatoriais",
+      "kind": "lesson",
+      "module": "3",
+      "milestones": [
+        "modelo-de-fatores",
+        "arbitragem-e-diversificacao",
+        "apt-e-sml",
+        "sml-multifatorial",
+        "fama-french-e-extensoes",
+        "evidencia-e-roll"
+      ],
+      "fluency": true,
+      "sources": [
+        "bkm pp.344-369",
+        "bkm pp.438-467 (evidência empírica)"
+      ],
+      "covers": "Arbitragem, Fama-French, fatores; o que a evidência diz"
+    },
+    {
+      "id": "3.7",
+      "title": "Eficiência de mercado",
+      "kind": "lesson",
+      "module": "3",
+      "milestones": [
+        "passeio-aleatorio",
+        "formas-da-hme",
+        "competicao-e-implicacoes",
+        "estudos-de-evento",
+        "anomalias-risco-ou-ineficiencia",
+        "desempenho-de-gestores"
+      ],
+      "fluency": true,
+      "sources": [
+        "bkm pp.370-409",
+        "berk pp.470-509",
+        "dam-iv pp.130-172"
+      ],
+      "covers": "Formas da HME, testes, anomalias, implicações para gestão ativa × passiva"
+    },
+    {
+      "id": "3.8",
+      "title": "Finanças comportamentais",
+      "kind": "lesson",
+      "module": "3",
+      "milestones": [
+        "vieses-de-informacao",
+        "vieses-de-comportamento",
+        "limites-a-arbitragem",
+        "bolhas-e-avaliacao-da-critica",
+        "analise-tecnica-critica"
+      ],
+      "fluency": true,
+      "sources": [
+        "bkm pp.410-437",
+        "munger pp.481-612 (partes)",
+        "educapro pp.63-70 (análise técnica, lida criticamente)"
+      ],
+      "covers": "Vieses, limites à arbitragem, bolhas; por que a análise técnica não se sustenta"
+    },
+    {
+      "id": "3.9",
+      "title": "Analisar ações como investidor",
+      "kind": "lesson",
+      "module": "3",
+      "milestones": [
+        "macro-setor-ciclo",
+        "sensibilidade-setorial",
+        "gordon-e-pvgo",
+        "multiplos-do-investidor",
+        "tese-de-investimento"
+      ],
+      "fluency": true,
+      "sources": [
+        "bkm pp.580-611",
+        "bkm pp.612-657 (partes)",
+        "ps pp.14-17",
+        "top-cvm pp.348-376",
+        "top-cvm pp.126-127"
+      ],
+      "covers": "Análise macro e setorial, múltiplos do investidor (P/L, P/VP, dividend yield), tese de investimento; o DCF fica na F1"
+    },
+    {
+      "id": "3.10",
+      "title": "Avaliar o desempenho de uma carteira",
+      "kind": "lesson",
+      "module": "3",
+      "milestones": [
+        "retorno-tempo-dinheiro",
+        "medidas-ajustadas-ao-risco",
+        "qual-medida-para-qual-papel",
+        "estilo-timing-e-ruido",
+        "atribuicao-de-desempenho",
+        "benchmarks-no-brasil"
+      ],
+      "fluency": true,
+      "sources": [
+        "bkm pp.856-895",
+        "cpa20 pp.109-120",
+        "cpa20 pp.27-28"
+      ],
+      "covers": "Sharpe, Treynor, alfa de Jensen, M², information ratio, atribuição de desempenho"
+    },
+    {
+      "id": "3.11",
+      "title": "Diversificação internacional e ativos alternativos",
+      "kind": "lesson",
+      "module": "3",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "bkm pp.896-963",
+        "top-cvm pp.72-91 (BDR)",
+        "produtos slides 15, 18"
+      ],
+      "covers": "BDRs e ETFs internacionais, risco cambial na carteira, private equity, hedge funds, FIIs"
+    },
+    {
+      "id": "P3",
+      "title": "Prática — problemas do BKM, capítulos 5 a 10",
+      "kind": "practice",
+      "module": "3",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "bkm problemas de fim de capítulo (pp.154-369)"
+      ],
+      "covers": "Montar CAL, fronteira, beta e SML com números novos, em planilha"
+    },
+    {
+      "id": "4.1",
+      "title": "Termo e futuro: a mecânica na B3",
+      "kind": "lesson",
+      "module": "4",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "hull pp.27-77",
+        "top-deriv pp.11-76 (partes)",
+        "top-cvm pp.308-347"
+      ],
+      "covers": "Hedger × especulador × arbitrador, ajuste diário, margem, câmara"
+    },
+    {
+      "id": "4.2",
+      "title": "Hedge com futuros",
+      "kind": "lesson",
+      "module": "4",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "hull pp.78-107",
+        "berk pp.1018-1058 (partes)"
+      ],
+      "covers": "Risco de base, razão de hedge ótima, hedge de carteira com índice"
+    },
+    {
+      "id": "4.3",
+      "title": "Preço a termo e futuro",
+      "kind": "lesson",
+      "module": "4",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "hull pp.137-166"
+      ],
+      "covers": "Custo de carregamento, arbitragem, contango e backwardation"
+    },
+    {
+      "id": "4.4",
+      "title": "Futuros de juros e o DI futuro",
+      "kind": "lesson",
+      "module": "4",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "hull pp.167-187",
+        "hull pp.912-950 (DI1, DDI, cupom cambial)",
+        "top-deriv pp.83-115 (partes)"
+      ],
+      "covers": "Futuros de juros, o DI1 em PU e em taxa, cupom cambial"
+    },
+    {
+      "id": "4.5",
+      "title": "Swaps",
+      "kind": "lesson",
+      "module": "4",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "hull pp.188-222",
+        "top-deriv pp.83-115 (partes)"
+      ],
+      "covers": "Swap de juros e de moedas, swap DI × pré, avaliação"
+    },
+    {
+      "id": "4.6",
+      "title": "Opções: mecânica, propriedades e estratégias",
+      "kind": "lesson",
+      "module": "4",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "hull pp.253-318",
+        "berk pp.739-770",
+        "educapro pp.56-60"
+      ],
+      "covers": "Call e put, payoffs, paridade put-call, travas, straddle, financiamento com opções"
+    },
+    {
+      "id": "4.7",
+      "title": "Árvores binomiais",
+      "kind": "lesson",
+      "module": "4",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "hull pp.319-348",
+        "berk pp.771-805 (partes)"
+      ],
+      "covers": "Replicação, neutralidade ao risco, árvore de vários passos, opção americana"
+    },
+    {
+      "id": "4.8",
+      "title": "Black-Scholes-Merton",
+      "kind": "lesson",
+      "module": "4",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "hull pp.369-405",
+        "berk pp.771-805 (partes)"
+      ],
+      "covers": "Lognormalidade, a fórmula, volatilidade implícita; opções sobre índice e moeda (hull pp.421-438)"
+    },
+    {
+      "id": "4.9",
+      "title": "Gregas e gestão de uma carteira de opções",
+      "kind": "lesson",
+      "module": "4",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "hull pp.457-491"
+      ],
+      "covers": "Delta, gama, vega, teta; hedge dinâmico"
+    },
+    {
+      "id": "4.10",
+      "title": "Opções reais",
+      "kind": "lesson",
+      "module": "4",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "berk pp.806-837",
+        "hull pp.884-897",
+        "mck pp.779-812",
+        "dam-iv pp.800-844 (partes)"
+      ],
+      "covers": "Opção de esperar, expandir e abandonar; quando o VPL subestima o projeto"
+    },
+    {
+      "id": "4.11",
+      "title": "Value at risk e gestão de risco na empresa",
+      "kind": "lesson",
+      "module": "4",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "hull pp.558-586",
+        "hull pp.898-911",
+        "berk pp.1018-1058 (partes)"
+      ],
+      "covers": "VaR histórico e paramétrico, stress test, o que dá errado com derivativos"
+    },
+    {
+      "id": "P4",
+      "title": "Prática — derivativos no mercado brasileiro",
+      "kind": "practice",
+      "module": "4",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "hull pp.912-950 (exercícios)",
+        "top-deriv pp.45-115 (exemplos)"
+      ],
+      "covers": "Hedge cambial de um importador, trava com opções de Petrobras, swap DI × pré"
+    },
+    {
+      "id": "5.1",
+      "title": "O mercado de crédito alavancado e o ciclo de crédito",
+      "kind": "lesson",
+      "module": "5",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "gatto pp.57-127"
+      ],
+      "covers": "Loans × bonds, high yield, ciclos de crédito, terminologia, LBO pelo lado do credor"
+    },
+    {
+      "id": "5.2",
+      "title": "Analisar um crédito: os sete passos",
+      "kind": "lesson",
+      "module": "5",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "gatto pp.128-246",
+        "fab pp.454-494"
+      ],
+      "covers": "Fontes e usos, análise qualitativa, rentabilidade, caixa, estrutura de capital, os \"4 Cs\""
+    },
+    {
+      "id": "5.3",
+      "title": "Projeção, estrutura e covenants; o memo de crédito",
+      "kind": "lesson",
+      "module": "5",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "gatto pp.247-326"
+      ],
+      "covers": "Projeção pelo credor, valor de recuperação, covenants, a recomendação"
+    },
+    {
+      "id": "5.4",
+      "title": "Financiar a empresa com dívida e leasing",
+      "kind": "lesson",
+      "module": "5",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "berk pp.869-917",
+        "bancarios pp.53-73"
+      ],
+      "covers": "Dívida bancária × mercado, debêntures, garantias, leasing × compra, factoring"
+    },
+    {
+      "id": "5.5",
+      "title": "Securitização e a crise de 2008",
+      "kind": "lesson",
+      "module": "5",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "fab pp.289-367 (partes)",
+        "hull pp.223-238",
+        "bkm pp.48-56",
+        "produtos slides 10-11"
+      ],
+      "covers": "ABS, MBS, tranches, o subprime e o contágio"
+    },
+    {
+      "id": "5.6",
+      "title": "Risco de crédito e derivativos de crédito",
+      "kind": "lesson",
+      "module": "5",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "hull pp.611-670",
+        "dam-iv pp.173-200 (partes)"
+      ],
+      "covers": "Probabilidade de default, recuperação, CDS, spread implícito"
+    },
+    {
+      "id": "5.7",
+      "title": "Distressed: falência, subordinação e recuperação",
+      "kind": "lesson",
+      "module": "5",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "gatto pp.368-507 (partes)",
+        "dam-iv pp.845-859"
+      ],
+      "covers": "Chapter 11 e recuperação judicial pelo lado do investidor, prioridade, ganhar em situações de estresse (o lado jurídico está na B1)"
+    },
+    {
+      "id": "5.8",
+      "title": "Como funciona e como se avalia um banco",
+      "kind": "lesson",
+      "module": "5",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "mck pp.753-778",
+        "dam-iv pp.600-629",
+        "bancarios pp.91-97"
+      ],
+      "covers": "Spread, PDD, capital regulatório, ROE de banco, avaliação pelo fluxo do acionista"
+    },
+    {
+      "id": "5.9",
+      "title": "Captar com ações: IPO, follow-on e venture capital",
+      "kind": "lesson",
+      "module": "5",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "berk pp.839-868",
+        "rosen pp.406-481",
+        "top-cvm pp.211-233",
+        "ibri pp.32-53",
+        "educapro pp.9-18"
+      ],
+      "covers": "Por que abrir capital, bookbuilding, underpricing, VC e rodadas"
+    },
+    {
+      "id": "5.10",
+      "title": "M&A visto pelo mercado",
+      "kind": "lesson",
+      "module": "5",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "rosen pp.306-405 (partes)",
+        "berk pp.963-993",
+        "mck pp.605-652 (partes)"
+      ],
+      "covers": "Processo de venda e de compra, prêmio de controle, sinergias, desinvestimentos"
+    },
+    {
+      "id": "5.11",
+      "title": "Governança corporativa e relações com investidores",
+      "kind": "lesson",
+      "module": "5",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "top-cvm pp.122-210",
+        "berk pp.994-1017",
+        "ibri pp.54-93",
+        "mck pp.687-708"
+      ],
+      "covers": "Direitos do acionista, conselho, Novo Mercado, conflitos de agência, comunicação com o mercado"
+    },
+    {
+      "id": "P5",
+      "title": "Prática — escrever um memo de crédito",
+      "kind": "practice",
+      "module": "5",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "gatto pp.327-367 (memos de exemplo)",
+        "relatório de uma empresa da B2"
+      ],
+      "covers": "Teaser e memo completo de uma debênture real, com recomendação"
+    },
+    {
+      "id": "6.1",
+      "title": "Orçamento, reserva de emergência e o custo do crédito",
+      "kind": "lesson",
+      "module": "6",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "bancarios pp.53-73 (produtos de crédito)",
+        "conhecimento do tutor"
+      ],
+      "covers": "Orçamento, reserva, rotativo do cartão, cheque especial, CDC, consignado, custo efetivo total"
+    },
+    {
+      "id": "6.2",
+      "title": "Decisões grandes: financiar, consórcio, alugar ou comprar",
+      "kind": "lesson",
+      "module": "6",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "bancarios pp.53-73 (leasing, consórcio)",
+        "berk pp.892-917 (partes)",
+        "conhecimento do tutor"
+      ],
+      "covers": "Financiamento imobiliário (SAC × Price aplicados), consórcio × financiamento, alugar × comprar (imóvel e carro), leasing"
+    },
+    {
+      "id": "6.3",
+      "title": "Imposto de renda sobre investimentos",
+      "kind": "lesson",
+      "module": "6",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "cpa20 pp.79-86",
+        "cpa10 pp.62-66",
+        "top-cvm pp.116-117",
+        "orama p.25"
+      ],
+      "covers": "Tabela regressiva, come-cotas, isenções (LCI/LCA, ações até R$ 20 mil), FII, IOF, compensação de prejuízo, declaração"
+    },
+    {
+      "id": "6.4",
+      "title": "Previdência: PGBL × VGBL",
+      "kind": "lesson",
+      "module": "6",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "bancarios pp.39-52",
+        "cpa20 p.95",
+        "conhecimento do tutor"
+      ],
+      "covers": "PGBL × VGBL, tabela progressiva × regressiva, portabilidade, quando vale a pena"
+    },
+    {
+      "id": "6.5",
+      "title": "Seguros e título de capitalização",
+      "kind": "lesson",
+      "module": "6",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "bancarios pp.39-52",
+        "conhecimento do tutor"
+      ],
+      "covers": "Seguro de vida, auto e residencial como decisão de risco; por que capitalização costuma ser ruim"
+    },
+    {
+      "id": "6.6",
+      "title": "Perfil do investidor e alocação por objetivo",
+      "kind": "lesson",
+      "module": "6",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "cpa10 pp.19-30, 39-44",
+        "cpa20 pp.97-108",
+        "bkm pp.988-1023",
+        "graham pp.102-146"
+      ],
+      "covers": "Suitability, horizonte e objetivos, alocação estratégica, rebalanceamento"
+    },
+    {
+      "id": "P6",
+      "title": "Projeto — plano financeiro pessoal",
+      "kind": "practice",
+      "module": "6",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "os materiais do módulo",
+        "planilha do aluno"
+      ],
+      "covers": "Orçamento, reserva, metas, carteira por objetivo e o IR dela, numa planilha"
+    },
+    {
+      "id": "P7",
+      "title": "Prática — simulado CPA-20",
+      "kind": "practice",
+      "module": "6",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "cpa20 pp.161-216 (um simulado)"
+      ],
+      "covers": "Questões de todo o conteúdo regulatório e de produtos"
+    },
+    {
+      "id": "7.1",
+      "title": "Graham: investimento × especulação e margem de segurança",
+      "kind": "lesson",
+      "module": "7",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "graham pp.32-78, 202-239, 526-560"
+      ],
+      "covers": "Investidor defensivo × empreendedor, o Sr. Mercado, margem de segurança"
+    },
+    {
+      "id": "7.2",
+      "title": "Munger: modelos mentais e erros de julgamento",
+      "kind": "lesson",
+      "module": "7",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "munger pp.60-90, 162-224, 481-612 (partes)"
+      ],
+      "covers": "Grade de modelos mentais, círculo de competência, psicologia do erro"
+    },
+    {
+      "id": "8.1",
+      "title": "Impostos, provisões e previdência na reorganização",
+      "kind": "lesson",
+      "module": "8",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "mck pp.433-462, 477-486"
+      ],
+      "covers": "Impostos operacionais × caixa, provisões, obrigações de previdência"
+    },
+    {
+      "id": "8.2",
+      "title": "Capital-light, retorno alternativo e inflação",
+      "kind": "lesson",
+      "module": "8",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "mck pp.487-526"
+      ],
+      "covers": "Empresas de pouco capital, CFROI e afins, inflação no modelo"
+    },
+    {
+      "id": "8.3",
+      "title": "Valuation entre países",
+      "kind": "lesson",
+      "module": "8",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "mck pp.527-544"
+      ],
+      "covers": "Moeda, inflação e custo de capital em avaliações cross-border"
+    },
+    {
+      "id": "8.4",
+      "title": "Alto crescimento, cíclicas, startups e empresas sem lucro",
+      "kind": "lesson",
+      "module": "8",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "mck pp.729-752",
+        "dam-iv pp.630-720"
+      ],
+      "covers": "Avaliar de trás para frente, cenários, ciclos, empresas privadas"
+    },
+    {
+      "id": "8.5",
+      "title": "Gestão para valor",
+      "kind": "lesson",
+      "module": "8",
+      "milestones": [],
+      "fluency": true,
+      "sources": [
+        "mck pp.547-604, 653-686"
+      ],
+      "covers": "Portfólio corporativo, estrutura de capital e payout pela ótica da gestão"
+    }
+  ]
+}
