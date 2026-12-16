@@ -339,10 +339,19 @@
       "title": "Prática — Fabozzi Workbook, capítulos 1 a 7",
       "kind": "practice",
       "module": "2",
-      "milestones": [],
+      "milestones": [
+        "preco-por-fluxo",
+        "yield-e-retorno-total",
+        "spot-forward-bootstrapping",
+        "duration-pelos-precos",
+        "convexidade-e-limites"
+      ],
       "fluency": true,
       "sources": [
-        "fab-wb pp.15-194 (problemas, partes) e pp.195-356 (soluções)"
+        "fab-wb pp.45-46",
+        "fab-wb pp.49-54",
+        "fab-wb pp.58-62",
+        "fab-wb pp.215-238 (soluções)"
       ],
       "covers": "Problemas de preço, yield, spot/forward, duration e convexidade"
     },
@@ -551,12 +560,19 @@
       "title": "Diversificação internacional e ativos alternativos",
       "kind": "lesson",
       "module": "3",
-      "milestones": [],
+      "milestones": [
+        "por-que-olhar-para-fora",
+        "retorno-em-reais-do-ativo-estrangeiro",
+        "hedge-cambial-e-seus-limites",
+        "atribuicao-internacional",
+        "hedge-funds-estrategias-e-custos",
+        "vieses-e-private-equity"
+      ],
       "fluency": true,
       "sources": [
         "bkm pp.896-963",
-        "top-cvm pp.72-91 (BDR)",
-        "produtos slides 15, 18"
+        "top-cvm pp.82-85 (BDR)",
+        "produtos pp.15-18"
       ],
       "covers": "BDRs e ETFs internacionais, risco cambial na carteira, private equity, hedge funds, FIIs"
     },
@@ -565,10 +581,22 @@
       "title": "Prática — problemas do BKM, capítulos 5 a 10",
       "kind": "practice",
       "module": "3",
-      "milestones": [],
+      "milestones": [
+        "retorno-risco-cenarios",
+        "utilidade-cal-sharpe",
+        "fronteira-correlacao",
+        "beta-risco-sistematico",
+        "sml-e-alfa",
+        "apt-orb"
+      ],
       "fluency": true,
       "sources": [
-        "bkm problemas de fim de capítulo (pp.154-369)"
+        "bkm pp.192-193",
+        "bkm p.221",
+        "bkm pp.261-264",
+        "bkm p.310",
+        "bkm pp.339-341",
+        "bkm pp.366-369"
       ],
       "covers": "Montar CAL, fronteira, beta e SML com números novos, em planilha"
     },
@@ -577,12 +605,22 @@
       "title": "Termo e futuro: a mecânica na B3",
       "kind": "lesson",
       "module": "4",
-      "milestones": [],
+      "milestones": [
+        "papeis-no-mercado",
+        "termo-liquidacao-e-risco",
+        "futuro-padronizacao-e-convergencia",
+        "ajuste-diario-e-margem",
+        "camara-de-compensacao",
+        "termo-ou-futuro-na-b3"
+      ],
       "fluency": true,
       "sources": [
         "hull pp.27-77",
-        "top-deriv pp.11-76 (partes)",
-        "top-cvm pp.308-347"
+        "top-deriv pp.19-26",
+        "top-deriv pp.31-41",
+        "top-deriv pp.46-57",
+        "top-cvm pp.308-334",
+        "top-cvm p.344"
       ],
       "covers": "Hedger × especulador × arbitrador, ajuste diário, margem, câmara"
     },
@@ -591,11 +629,18 @@
       "title": "Hedge com futuros",
       "kind": "lesson",
       "module": "4",
-      "milestones": [],
+      "milestones": [
+        "hedge-de-venda-e-compra",
+        "risco-de-base",
+        "razao-de-hedge-otima",
+        "hedge-de-carteira-com-indice",
+        "rolagem-e-liquidez"
+      ],
       "fluency": true,
       "sources": [
         "hull pp.78-107",
-        "berk pp.1018-1058 (partes)"
+        "berk pp.1025-1034",
+        "berk pp.1054-1057 (problemas)"
       ],
       "covers": "Risco de base, razão de hedge ótima, hedge de carteira com índice"
     },
@@ -604,7 +649,13 @@
       "title": "Preço a termo e futuro",
       "kind": "lesson",
       "module": "4",
-      "milestones": [],
+      "milestones": [
+        "arbitragem-e-preco-a-termo",
+        "renda-e-custo-de-carregamento",
+        "valor-do-contrato-e-termo-versus-futuro",
+        "ativos-de-consumo-e-rendimento-de-conveniencia",
+        "contango-e-backwardation"
+      ],
       "fluency": true,
       "sources": [
         "hull pp.137-166"
