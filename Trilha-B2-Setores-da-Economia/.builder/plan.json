@@ -1,6 +1,6 @@
 {
   "phase": "writing",
-  "updated_at": "2026-12-16T06:50:12.976Z",
+  "updated_at": "2026-12-16T06:53:39.666Z",
   "creator_source_dir": "materials/extracted (148 extratos já prontos, sem os PDFs); 5 PDFs novos baixados pelo criador em C:/Users/mferp/Downloads e copiados para materials/raw/",
   "decisions": {
     "structure": "design-from-materials: setores definidos pelos grupos de extratos (10–45) e pelo plano da B2 no README geral; ementa em .builder/work/ementa-proposta.md (49 unidades + 0), aguardando aprovação. Pedido do criador: não enxugar, curso em que se aprende por completo; não repetir o que a B1 já cobre.",
@@ -235,23 +235,23 @@
     {
       "id": "5.3",
       "title": "Setor elétrico brasileiro",
-      "status": "written",
+      "status": "reviewed",
       "animations": false,
       "notes": "BEN solar 11,4% (p.36) × 11,3% (p.37); release eqtl vento −9,1% × −11,4% (p.28); p.14 truncada; abertura do mercado livre a verificar."
     },
     {
       "id": "5.4",
       "title": "Setor elétrico americano",
-      "status": "written",
+      "status": "reviewed",
       "animations": false,
       "notes": "Fluência ceg-10k sem nome na aula; vst-10k p.209 cita a empresa reservada (não usar). Créditos fiscais eólica/solar (5/7/2026) a reconferir."
     },
     {
       "id": "5.5",
       "title": "Mineração: minério de ferro e cobre",
-      "status": "pending",
+      "status": "written",
       "animations": false,
-      "notes": ""
+      "notes": "Fluência Freeport (fcx-10k); Rio Tinto só como 2ª tentativa. ANM 468,8 Mt × USGS 420 Mt; BHP FY jun; preço em 4 bases."
     },
     {
       "id": "5.6",
@@ -422,7 +422,7 @@
     "5.2": "margem por m³ de uma distribuidora hipotética",
     "5.3": "uma distribuidora hipotética com números novos",
     "5.4": "Constellation (`ceg-10k`)",
-    "5.5": "Freeport ou Rio Tinto",
+    "5.5": "Freeport (`fcx-10k`); Rio Tinto (`rio-20f`) na segunda tentativa",
     "5.6": "Bunge (`bg-10k`)",
     "5.7": "explicar a cadeia de um insumo novo",
     "6.1": "explicar o backlog de um fabricante hipotético",
