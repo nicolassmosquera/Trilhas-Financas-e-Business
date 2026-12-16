@@ -915,11 +915,11 @@
       "kind": "lesson",
       "module": "7",
       "milestones": [
-        "como-ganha-dinheiro",
-        "estrutura-de-custos",
-        "regulacao",
-        "metricas",
-        "empresas-lado-a-lado"
+        "economia-do-medicamento",
+        "patente-pipeline-e-cliff",
+        "concentracao-e-capacidade",
+        "preco-nos-eua",
+        "brasil-e-lado-a-lado"
       ],
       "fluency": true,
       "visuals": false,
@@ -953,7 +953,7 @@
         "safra-tegma"
       ],
       "covers": "Hub and spoke; custo por pacote; a Amazon como cliente e concorrente; transporte de veículos (Tegma)",
-      "fluency_task": "explicar a rede de uma transportadora nova"
+      "fluency_task": "avaliar a economia de uma transportadora nova (margem, densidade, perda do grande cliente)"
     },
     {
       "id": "8.2",

@@ -1,6 +1,6 @@
 {
   "phase": "writing",
-  "updated_at": "2026-12-16T11:53:44.499Z",
+  "updated_at": "2026-12-16T12:01:07.624Z",
   "creator_source_dir": "materials/extracted (148 extratos já prontos, sem os PDFs); 5 PDFs novos baixados pelo criador em C:/Users/mferp/Downloads e copiados para materials/raw/",
   "decisions": {
     "structure": "design-from-materials: setores definidos pelos grupos de extratos (10–45) e pelo plano da B2 no README geral; ementa em .builder/work/ementa-proposta.md (49 unidades + 0), aguardando aprovação. Pedido do criador: não enxugar, curso em que se aprende por completo; não repetir o que a B1 já cobre.",
@@ -312,23 +312,23 @@
     {
       "id": "7.3",
       "title": "Farmacêutico: patente, P&D e preço",
-      "status": "pending",
+      "status": "reviewed",
       "animations": false,
-      "notes": ""
+      "notes": "Tabelas de patente Pfizer (pp.25,27) e pipeline Lilly (p.60) desalinhadas; nvo-20f sem demonstrações; CRS trata de estados, IRA vem dos 10-K; Hypera p.2 tem parágrafo de GLP-1 (não usar)."
     },
     {
       "id": "8.1",
       "title": "Encomendas e redes de entrega",
-      "status": "pending",
+      "status": "reviewed",
       "animations": false,
-      "notes": ""
+      "notes": "Safra/Tegma de mar/2011 (2010E × 2010A); FedEx FY maio; ADV FedEx base 5 dias × UPS por dia útil; fdx pp.87-88 gráficos ausentes. Unidade densa: a fluência pode ficar para a sessão seguinte (previsto na skill)."
     },
     {
       "id": "8.2",
       "title": "Ferrovias",
-      "status": "pending",
+      "status": "reviewed",
       "animations": false,
-      "notes": ""
+      "notes": "Capex UNP 3,5 bi (carta) × 3.791 (p.65); OR da Rumo 59,4% é conta nossa; crs-railauto p.1 cita empresa reservada (não usar)."
     },
     {
       "id": "8.3",
@@ -432,7 +432,7 @@
     "7.1": "Odontoprev (`cs-odpv`)",
     "7.2": "explicar um hospital hipotético",
     "7.3": "Novo Nordisk (`nvo-20f`)",
-    "8.1": "explicar a rede de uma transportadora nova",
+    "8.1": "avaliar a economia de uma transportadora nova (margem, densidade, perda do grande cliente)",
     "8.2": "operating ratio com números novos",
     "8.3": "RASK, CASK e resultado de uma aérea hipotética",
     "8.4": "explicar a economia de uma locadora hipotética",

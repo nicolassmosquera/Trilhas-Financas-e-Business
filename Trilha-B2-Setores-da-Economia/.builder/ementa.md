@@ -92,7 +92,7 @@ Os slugs são abreviados aqui (por exemplo, `wmt-10k`); as páginas de cada seç
 
 | id | Unidade | Fontes | Fluência | Cobre |
 |---|---|---|---|---|
-| 8.1 | Encomendas e redes de entrega | `ups-10k`, `fdx-10k`, `bts`, `safra-tegma` | explicar a rede de uma transportadora nova | Hub and spoke; custo por pacote; a Amazon como cliente e concorrente; transporte de veículos (Tegma) |
+| 8.1 | Encomendas e redes de entrega | `ups-10k`, `fdx-10k`, `bts`, `safra-tegma` | avaliar a economia de uma transportadora nova (margem, densidade, perda do grande cliente) | Hub and spoke; custo por pacote; a Amazon como cliente e concorrente; transporte de veículos (Tegma) |
 | 8.2 | Ferrovias | `unp-10k`, `rail-3t26`, `crs-railauto`, `crs-surface` | operating ratio com números novos | Operating ratio e PSR; ferrovia privada americana × concessão brasileira; grãos e o Arco Norte |
 | 8.3 | Aviação comercial | `dal-10k`, `azul-3t26`, `anac` | RASK, CASK e resultado de uma aérea hipotética | RASK × CASK; combustível e câmbio; o programa de fidelidade como banco; Chapter 11 das aéreas (B1 3.3) |
 | 8.4 | Mobilidade: plataforma × frota | `uber-10k`, `rent-transcr`, `anac` | explicar a economia de uma locadora hipotética | Uber como marketplace; locadora como financeira de carro (depreciação e valor residual); terceirização de frotas |
