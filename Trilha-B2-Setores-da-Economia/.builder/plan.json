@@ -1,6 +1,6 @@
 {
   "phase": "writing",
-  "updated_at": "2026-12-16T11:40:09.440Z",
+  "updated_at": "2026-12-16T11:53:44.499Z",
   "creator_source_dir": "materials/extracted (148 extratos já prontos, sem os PDFs); 5 PDFs novos baixados pelo criador em C:/Users/mferp/Downloads e copiados para materials/raw/",
   "decisions": {
     "structure": "design-from-materials: setores definidos pelos grupos de extratos (10–45) e pelo plano da B2 no README geral; ementa em .builder/work/ementa-proposta.md (49 unidades + 0), aguardando aprovação. Pedido do criador: não enxugar, curso em que se aprende por completo; não repetir o que a B1 já cobre.",
@@ -284,30 +284,30 @@
     {
       "id": "6.3",
       "title": "Montadoras: margem, financeira e concessionária",
-      "status": "pending",
+      "status": "reviewed",
       "animations": false,
-      "notes": ""
+      "notes": "Contas deduzidas marcadas (MC GMNA 27%, crédito 20,4%/33,6%, ociosidade ~55%); crs-dealers de 2010; Lei Ferrari/Mover como conhecimento próprio."
     },
     {
       "id": "6.4",
       "title": "Tesla e a transição elétrica",
-      "status": "pending",
+      "status": "reviewed",
       "animations": false,
-      "notes": ""
+      "notes": "Fluência Voltara Motors; preço por kWh, crédito US$ 7.500, tarifas, II brasileiro e BYD Camaçari fora do material, a reconferir."
     },
     {
       "id": "7.1",
       "title": "Planos de saúde",
-      "status": "pending",
+      "status": "reviewed",
       "animations": false,
-      "notes": ""
+      "notes": "ANS pp.7-9 figura-imagem ausente; legenda Hapvida p.6 embaralhada (conferida pela p.7); lucro do setor 24,4 × 22,7 bi; provisão SUS 9M25 diverge."
     },
     {
       "id": "7.2",
       "title": "Hospitais, farmácias e PBMs",
-      "status": "pending",
+      "status": "reviewed",
       "animations": false,
-      "notes": ""
+      "notes": "CRS erra donos (Anthem/OptumRx): corrigido pela cvs-10k. Regulação PBM atual não verificada."
     },
     {
       "id": "7.3",
