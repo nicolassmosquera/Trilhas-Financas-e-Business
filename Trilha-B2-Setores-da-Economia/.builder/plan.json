@@ -1,6 +1,6 @@
 {
   "phase": "writing",
-  "updated_at": "2026-12-16T06:38:31.266Z",
+  "updated_at": "2026-12-16T06:50:12.976Z",
   "creator_source_dir": "materials/extracted (148 extratos já prontos, sem os PDFs); 5 PDFs novos baixados pelo criador em C:/Users/mferp/Downloads e copiados para materials/raw/",
   "decisions": {
     "structure": "design-from-materials: setores definidos pelos grupos de extratos (10–45) e pelo plano da B2 no README geral; ementa em .builder/work/ementa-proposta.md (49 unidades + 0), aguardando aprovação. Pedido do criador: não enxugar, curso em que se aprende por completo; não repetir o que a B1 já cobre.",
@@ -221,30 +221,30 @@
     {
       "id": "5.1",
       "title": "Petróleo: da reserva ao barril",
-      "status": "written",
+      "status": "reviewed",
       "animations": false,
       "notes": "20-F Petrobras: poços 1.804 (2024) × 1.105 (2025) sem explicação (não usar); produção do R/P ≠ produção total."
     },
     {
       "id": "5.2",
       "title": "Refino, distribuição e o preço dos combustíveis",
-      "status": "pending",
+      "status": "reviewed",
       "animations": false,
-      "notes": ""
+      "notes": "Tabelas da Vibra embaralhadas (reconstruídas por soma); ponte por segmento não fecha no release; terminais divergem 20-F pp.108/109/115; PPI = conhecimento próprio."
     },
     {
       "id": "5.3",
       "title": "Setor elétrico brasileiro",
-      "status": "pending",
+      "status": "written",
       "animations": false,
-      "notes": ""
+      "notes": "BEN solar 11,4% (p.36) × 11,3% (p.37); release eqtl vento −9,1% × −11,4% (p.28); p.14 truncada; abertura do mercado livre a verificar."
     },
     {
       "id": "5.4",
       "title": "Setor elétrico americano",
-      "status": "pending",
+      "status": "written",
       "animations": false,
-      "notes": ""
+      "notes": "Fluência ceg-10k sem nome na aula; vst-10k p.209 cita a empresa reservada (não usar). Créditos fiscais eólica/solar (5/7/2026) a reconferir."
     },
     {
       "id": "5.5",
