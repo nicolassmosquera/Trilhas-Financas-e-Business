@@ -1305,7 +1305,7 @@
     "pages": 77,
     "language": "en",
     "role": "primary",
-    "notes": "Extraído com pdftotext -layout (camada de texto). O PDF original não está nesta máquina (extração feita em outra máquina); páginas com tabela confusa devem ser conferidas pela soma dos totais ou pelo texto do próprio relatório. Página = índice do PDF."
+    "notes": "Extraído com pdftotext -layout (camada de texto). O PDF original não está nesta máquina (extração feita em outra máquina); páginas com tabela confusa devem ser conferidas pela soma dos totais ou pelo texto do próprio relatório. Página = índice do PDF. O Item 7 (MD&A) e as demonstrações estão no Exhibit 13, fora do extrato: sem DRE nem combined ratio realizados."
   },
   {
     "slug": "pld-10k",

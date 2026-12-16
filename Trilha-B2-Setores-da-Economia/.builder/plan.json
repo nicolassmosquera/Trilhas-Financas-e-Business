@@ -1,6 +1,6 @@
 {
   "phase": "writing",
-  "updated_at": "2026-12-16T01:39:23.493Z",
+  "updated_at": "2026-12-16T01:45:57.190Z",
   "creator_source_dir": "materials/extracted (148 extratos já prontos, sem os PDFs); 5 PDFs novos baixados pelo criador em C:/Users/mferp/Downloads e copiados para materials/raw/",
   "decisions": {
     "structure": "design-from-materials: setores definidos pelos grupos de extratos (10–45) e pelo plano da B2 no README geral; ementa em .builder/work/ementa-proposta.md (49 unidades + 0), aguardando aprovação. Pedido do criador: não enxugar, curso em que se aprende por completo; não repetir o que a B1 já cobre.",
@@ -151,30 +151,30 @@
     {
       "id": "3.5",
       "title": "Seguros: o negócio de vender promessas",
-      "status": "pending",
+      "status": "reviewed",
       "animations": false,
-      "notes": ""
+      "notes": "Porto p.12 combinado 87,7% × 90,5% (DRE/p.8): usa 90,5%. Extrato da Progressive sem DRE/combined ratio (Item 7 no Exhibit 13, fora do material)."
     },
     {
       "id": "3.6",
       "title": "O float e a regulação dos seguros",
-      "status": "pending",
+      "status": "reviewed",
       "animations": false,
-      "notes": ""
+      "notes": "SUSEP 2023 (dados 2022), pizzas ilegíveis: só percentuais do texto. Escrita em paralelo à 3.5: checar sobreposição."
     },
     {
       "id": "4.1",
       "title": "Software e nuvem",
-      "status": "pending",
+      "status": "written",
       "animations": false,
-      "notes": ""
+      "notes": "Totvs só na fluência (aula sem números dela). Receita diferida DFC +9.361 × balanço +8.447 avisado. Teams/UE e LGPD = conhecimento próprio."
     },
     {
       "id": "4.2",
       "title": "Publicidade digital",
-      "status": "pending",
+      "status": "written",
       "animations": false,
-      "notes": ""
+      "notes": "Volume×preço não fecha na rede do Google (−0,5% × −1,9%); TAC 2024 20,7% × 20,75%; gráficos da Meta perdidos no extrato."
     },
     {
       "id": "4.3",

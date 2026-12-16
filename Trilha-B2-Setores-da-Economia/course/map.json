@@ -395,11 +395,11 @@
       "kind": "lesson",
       "module": "3",
       "milestones": [
-        "como-ganha-dinheiro",
-        "estrutura-de-custos",
-        "regulacao",
-        "metricas",
-        "empresas-lado-a-lado"
+        "ciclo-invertido",
+        "combined-ratio",
+        "reservas-e-financeiro",
+        "auto-brasil-eua",
+        "ecossistema-e-mercado"
       ],
       "fluency": true,
       "visuals": false,
@@ -417,18 +417,22 @@
       "kind": "lesson",
       "module": "3",
       "milestones": [
-        "como-ganha-dinheiro",
-        "estrutura-de-custos",
-        "regulacao",
-        "metricas",
-        "empresas-lado-a-lado"
+        "o-que-e-float",
+        "custo-e-retorno-do-float",
+        "float-de-custo-positivo",
+        "onde-investir-e-limites",
+        "resseguro-brasil-eua",
+        "mercado-brasileiro"
       ],
       "fluency": true,
       "visuals": false,
       "sources": [
         "brk-10k",
         "crs-seguros",
-        "susep"
+        "susep",
+        "pgr-10k",
+        "porto-3t26",
+        "itub-20f"
       ],
       "covers": "O float da Berkshire; resseguro; a regulação estadual americana × SUSEP centralizada; mercado brasileiro em números",
       "fluency_task": "explicar o float de uma seguradora hipotética"
@@ -439,11 +443,11 @@
       "kind": "lesson",
       "module": "4",
       "milestones": [
-        "como-ganha-dinheiro",
-        "estrutura-de-custos",
-        "regulacao",
-        "metricas",
-        "empresas-lado-a-lado"
+        "licenca-para-assinatura",
+        "nuvem-e-custo-de-servir",
+        "margem-de-software-e-de-nuvem",
+        "erp-brasileiro-e-fosso-fiscal",
+        "regulacao-e-metricas"
       ],
       "fluency": true,
       "visuals": false,
