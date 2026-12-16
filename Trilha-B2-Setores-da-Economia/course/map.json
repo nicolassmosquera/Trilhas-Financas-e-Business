@@ -1128,7 +1128,7 @@
       "fluency": true,
       "visuals": false,
       "sources": [
-        "todas as anteriores"
+        "nvda-10k", "tsm-20f", "msft-10k", "mcd-10k", "itub-20f", "pgr-10k", "unp-10k", "rail-3t26", "vz-10k", "azul-3t26", "dhi-10k", "gm-10k"
       ],
       "covers": "Margens, capital empregado, ciclicidade, regulação e concentração lado a lado; o que muda entre Brasil e EUA",
       "fluency_task": "classificar um setor novo nos eixos do mapa"
@@ -1146,7 +1146,7 @@
       "fluency": true,
       "visuals": false,
       "sources": [
-        "escolha do aluno (de preferência um par que não foi fluência)"
+        "itub-20f", "jpm-10k", "viv-20f", "vz-10k", "azul-3t26", "dal-10k", "eqtl-2t26", "duk-10k", "sbs-20f", "awk-10k", "hapv-3t26", "unh-10k", "rail-3t26", "unp-10k", "mult-3t26", "spg-10k"
       ],
       "covers": "Análise completa de um setor por um par de empresas, com as perguntas fixas do curso",
       "fluency_task": "o relatório do projeto"

@@ -95,11 +95,15 @@ Os setores, um a um. Cada aula mostra como o setor ganha dinheiro, onde está o 
 
 | Módulo | Setores | Unidades |
 |---|---|---|
-| 1 · Consumo e serviços | Varejo, e-commerce, bancos, pagamentos e fintechs, seguros, bebidas, alimentos e proteína, moda, restaurantes e franquias, educação | 11 |
-| 2 · Tecnologia, mídia e telecom | Software e nuvem, publicidade digital, semicondutores e IA, telecom, mídia e streaming | 6 |
-| 3 · Energia, commodities e indústria | Petróleo e gás, setor elétrico (Brasil e EUA), mineração, agronegócio, aeroespacial e defesa, automóveis | 8 |
-| 4 · Saúde, logística, imóveis e infraestrutura | Planos e hospitais, farmacêutico, logística, aviação e mobilidade, incorporação, REITs, saneamento e concessões | 8 |
-| 5 · Síntese | O mapa dos setores e um projeto comparando um par Brasil × EUA | 2 |
+| 1 · O método | Anatomia de um setor e os relatórios brasileiros | 1 |
+| 2 · Consumo | Varejo, e-commerce, bebidas, proteína, moda, franquias, restaurantes, educação | 10 |
+| 3 · Serviços financeiros | Bancos, banco digital, adquirência, seguros e float | 6 |
+| 4 · Tecnologia, mídia e telecom | Software e nuvem, publicidade, semicondutores, IA, telecom, streaming, conglomerados de mídia | 8 |
+| 5 · Energia e commodities | Petróleo, refino e distribuição, setor elétrico (Brasil e EUA), mineração, agronegócio | 7 |
+| 6 · Indústria | Aviação comercial, defesa, montadoras, Tesla | 4 |
+| 7 · Saúde | Planos de saúde, hospitais e PBMs, farmacêutico | 3 |
+| 8 · Logística, mobilidade, imóveis e infraestrutura | Encomendas, ferrovias, aviação, mobilidade, incorporação, REITs e FIIs, saneamento, concessões | 8 |
+| 9 · Síntese | O mapa dos setores e um projeto comparando um par Brasil × EUA | 2 |
 
 **Materiais:**
 - os relatórios anuais das próprias empresas: 10-K e 20-F na SEC, e os releases de resultados das brasileiras;

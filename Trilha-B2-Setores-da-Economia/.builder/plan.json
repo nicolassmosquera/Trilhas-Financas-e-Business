@@ -361,30 +361,30 @@
     {
       "id": "8.7",
       "title": "Saneamento",
-      "status": "pending",
+      "status": "reviewed",
       "animations": false,
-      "notes": ""
+      "notes": "5 marcos; fluência: concessão do município hipotético Capão Alto (lacuna em ligações, capex, receita requerida e tarifa de equilíbrio, glosa, contraste EUA), gabarito conferido. Limites: 20-F não traz número do WACC nem do custo de construção (margem sem construção marcada como hipótese IFRIC 12); tabela de ligações do 20-F p.51 ambígua (não usar); índices de esgoto do SINISA têm base implícita ≠ população dos participantes; lei-11445 compilada tem versões de MP intercaladas (usar redação da 14.026); tarifa +6,47% do 20-F é reajuste de jan/2026 (2025 congelada); Sabesp 2025 e SINISA ano-ref. 2024; ordem do cabeçalho de natureza jurídica no SINISA inferida. Tarifa de equilíbrio × aplicação e a TIR do exemplo de Olímpia são o gancho para a 8.8 (reequilíbrio)."
     },
     {
       "id": "8.8",
       "title": "Concessões e resíduos",
-      "status": "pending",
+      "status": "reviewed",
       "animations": false,
-      "notes": ""
+      "notes": "Release da Motiva não explica a mecânica do reequilíbrio nem nomeia agências (ANTT/ARTESP/ANAC, TIR, IFRIC 12 sinalizados como conhecimento próprio); EV 12,2 bi x equity 5,2 bi (Aeroportos) e margem 66,2% x 42,3% como armadilhas; extrato WM p.115 corta a linha do capex; WM sem EBITDA nas páginas lidas; ancorada na 8.7 (licitação, matriz de riscos, indenização de bens reversíveis do art. 10-A, TIR de Olímpia, tarifa de equilíbrio × aplicação); fonte de cada cifra conferida por página (reequilíbrio em p.11, 15 e 24). Fluência: Via Buritis."
     },
     {
       "id": "9.1",
       "title": "O mapa dos setores",
-      "status": "pending",
+      "status": "written",
       "animations": false,
-      "notes": ""
+      "notes": "Síntese: quadro de 11 setores com números recuperados (nvda, tsm, msft, mcd, itub, pgr, unp, vz, azul, dhi, gm) e bases diferentes de propósito; contas nossas sinalizadas (capex/receita, margens da Verizon e da UP). Fluência: cimento com a Pedraforte Cimentos (fictícia, números inventados); 2ª tentativa com outro setor novo."
     },
     {
       "id": "P1",
       "title": "Projeto: um par Brasil × EUA",
-      "status": "pending",
+      "status": "written",
       "animations": false,
-      "notes": ""
+      "notes": "Menu de 8 pares (Itaú×JPM, Vivo×Verizon, Azul×Delta, Equatorial×Duke, Sabesp×AWK, Hapvida×UNH, Rumo×UNP, Multiplan×Simon), nenhuma empresa de fluência; fluência = relatório com 4 critérios; esboço de calibração Sabesp×AWK com números conferidos; par do aluno aceito com aviso. Tabela da p.1 do release da Azul embaralhada: ler imagem."
     }
   ],
   "known_issues": [
