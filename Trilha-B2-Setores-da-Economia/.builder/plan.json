@@ -1,6 +1,6 @@
 {
   "phase": "writing",
-  "updated_at": "2026-12-16T01:45:57.190Z",
+  "updated_at": "2026-12-16T01:47:17.638Z",
   "creator_source_dir": "materials/extracted (148 extratos já prontos, sem os PDFs); 5 PDFs novos baixados pelo criador em C:/Users/mferp/Downloads e copiados para materials/raw/",
   "decisions": {
     "structure": "design-from-materials: setores definidos pelos grupos de extratos (10–45) e pelo plano da B2 no README geral; ementa em .builder/work/ementa-proposta.md (49 unidades + 0), aguardando aprovação. Pedido do criador: não enxugar, curso em que se aprende por completo; não repetir o que a B1 já cobre.",
@@ -165,14 +165,14 @@
     {
       "id": "4.1",
       "title": "Software e nuvem",
-      "status": "written",
+      "status": "reviewed",
       "animations": false,
       "notes": "Totvs só na fluência (aula sem números dela). Receita diferida DFC +9.361 × balanço +8.447 avisado. Teams/UE e LGPD = conhecimento próprio."
     },
     {
       "id": "4.2",
       "title": "Publicidade digital",
-      "status": "written",
+      "status": "reviewed",
       "animations": false,
       "notes": "Volume×preço não fecha na rede do Google (−0,5% × −1,9%); TAC 2024 20,7% × 20,75%; gráficos da Meta perdidos no extrato."
     },
