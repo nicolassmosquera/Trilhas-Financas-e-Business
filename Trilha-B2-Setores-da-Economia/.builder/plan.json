@@ -1,6 +1,6 @@
 {
   "phase": "writing",
-  "updated_at": "2026-12-16T01:47:17.638Z",
+  "updated_at": "2026-12-16T01:55:05.461Z",
   "creator_source_dir": "materials/extracted (148 extratos já prontos, sem os PDFs); 5 PDFs novos baixados pelo criador em C:/Users/mferp/Downloads e copiados para materials/raw/",
   "decisions": {
     "structure": "design-from-materials: setores definidos pelos grupos de extratos (10–45) e pelo plano da B2 no README geral; ementa em .builder/work/ementa-proposta.md (49 unidades + 0), aguardando aprovação. Pedido do criador: não enxugar, curso em que se aprende por completo; não repetir o que a B1 já cobre.",
@@ -179,23 +179,23 @@
     {
       "id": "4.3",
       "title": "Semicondutores: fabless, foundry e o gargalo",
-      "status": "pending",
+      "status": "reviewed",
       "animations": false,
-      "notes": ""
+      "notes": "NT$×US$, ano fiscal Nvidia em jan; resultado de segmentos 139.297 × consolidado 130.387; rótulos Customer A/B da TSMC."
     },
     {
       "id": "4.4",
       "title": "A economia da IA: quem ganha dinheiro na cadeia",
-      "status": "pending",
+      "status": "reviewed",
       "animations": false,
-      "notes": ""
+      "notes": "AI Index p.191 capex Google >150 bi × 10-K 91,4 bi (usa 10-K). Custo por token e finanças dos labs = conhecimento próprio."
     },
     {
       "id": "4.5",
       "title": "Telecom: a economia da rede",
-      "status": "pending",
+      "status": "written",
       "animations": false,
-      "notes": ""
+      "notes": "EBITDA TIM p.115×p.117 (usa 13.421.719); extrato da Vivo sem ARPU/churn; vz-10k pp.11/85/122 e t-10k p.62 citam T-Mobile (proibidas)."
     },
     {
       "id": "4.6",

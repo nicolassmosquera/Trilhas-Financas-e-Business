@@ -505,11 +505,11 @@
       "kind": "lesson",
       "module": "4",
       "milestones": [
-        "como-ganha-dinheiro",
-        "estrutura-de-custos",
-        "regulacao",
-        "metricas",
-        "empresas-lado-a-lado"
+        "cadeia-e-margem",
+        "capex-e-depreciacao",
+        "treinar-e-inferir",
+        "energia-gargalo",
+        "retorno-e-regulacao"
       ],
       "fluency": true,
       "visuals": false,
@@ -518,7 +518,6 @@
         "nvda-10k",
         "msft-10k",
         "googl-10k",
-        "meta-10k",
         "crs-datacenters"
       ],
       "covers": "Chips → nuvem → modelos → aplicações; o capex dos hyperscalers; custo de treinar × inferir; energia e data centers",
