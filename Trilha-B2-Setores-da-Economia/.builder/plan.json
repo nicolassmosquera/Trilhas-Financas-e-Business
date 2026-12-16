@@ -1,6 +1,6 @@
 {
   "phase": "writing",
-  "updated_at": "2026-12-16T01:33:00.861Z",
+  "updated_at": "2026-12-16T01:39:23.493Z",
   "creator_source_dir": "materials/extracted (148 extratos já prontos, sem os PDFs); 5 PDFs novos baixados pelo criador em C:/Users/mferp/Downloads e copiados para materials/raw/",
   "decisions": {
     "structure": "design-from-materials: setores definidos pelos grupos de extratos (10–45) e pelo plano da B2 no README geral; ementa em .builder/work/ementa-proposta.md (49 unidades + 0), aguardando aprovação. Pedido do criador: não enxugar, curso em que se aprende por completo; não repetir o que a B1 já cobre.",
@@ -137,16 +137,16 @@
     {
       "id": "3.3",
       "title": "O banco digital: Nubank",
-      "status": "pending",
+      "status": "reviewed",
       "animations": false,
-      "notes": ""
+      "notes": "6 marcos. Avisos: ARPAC 13,3 gerencial × 12,89 IFRS; carteira 32,7/18,5/21,7 conforme definição; receita por geografia p.60 não soma."
     },
     {
       "id": "3.4",
       "title": "Adquirência e fintechs de pagamento",
-      "status": "pending",
+      "status": "reviewed",
       "animations": false,
-      "notes": ""
+      "notes": "Stone p.122 coluna de variação errada (usar p.121); tabelas de receita por produto do PayPal são imagens ausentes; CDI Stone 14,26% × Selic 3.1 14,90% (bases diferentes)."
     },
     {
       "id": "3.5",

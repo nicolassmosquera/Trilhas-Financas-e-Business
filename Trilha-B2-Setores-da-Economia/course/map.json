@@ -352,10 +352,11 @@
       "module": "3",
       "milestones": [
         "como-ganha-dinheiro",
-        "estrutura-de-custos",
-        "regulacao",
-        "metricas",
-        "empresas-lado-a-lado"
+        "custo-de-servir",
+        "cac-e-safra",
+        "risco-e-funding",
+        "brasil-regulacao-e-expansao",
+        "nubank-x-itau"
       ],
       "fluency": true,
       "visuals": false,
@@ -372,11 +373,12 @@
       "kind": "lesson",
       "module": "3",
       "milestones": [
-        "como-ganha-dinheiro",
-        "estrutura-de-custos",
-        "regulacao",
-        "metricas",
-        "empresas-lado-a-lado"
+        "onde-no-arranjo-ganha",
+        "receita-financeira-e-selic",
+        "tpv-e-take-rate",
+        "guerra-de-precos-e-pix",
+        "paypal-checkout-braintree-venmo",
+        "regulacao-e-lado-a-lado"
       ],
       "fluency": true,
       "visuals": false,
