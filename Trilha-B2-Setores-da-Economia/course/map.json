@@ -735,8 +735,8 @@
       "milestones": [
         "como-ganha-dinheiro",
         "estrutura-de-custos",
-        "regulacao",
         "metricas",
+        "regulacao",
         "empresas-lado-a-lado"
       ],
       "fluency": true,
@@ -758,8 +758,9 @@
       "milestones": [
         "como-ganha-dinheiro",
         "estrutura-de-custos",
-        "regulacao",
-        "metricas",
+        "ciclo-das-maquinas",
+        "braco-financeiro",
+        "regulacao-e-farm-bill",
         "empresas-lado-a-lado"
       ],
       "fluency": true,

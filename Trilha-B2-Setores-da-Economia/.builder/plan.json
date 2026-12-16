@@ -1,6 +1,6 @@
 {
   "phase": "writing",
-  "updated_at": "2026-12-16T06:53:39.666Z",
+  "updated_at": "2026-12-16T11:35:49.048Z",
   "creator_source_dir": "materials/extracted (148 extratos já prontos, sem os PDFs); 5 PDFs novos baixados pelo criador em C:/Users/mferp/Downloads e copiados para materials/raw/",
   "decisions": {
     "structure": "design-from-materials: setores definidos pelos grupos de extratos (10–45) e pelo plano da B2 no README geral; ementa em .builder/work/ementa-proposta.md (49 unidades + 0), aguardando aprovação. Pedido do criador: não enxugar, curso em que se aprende por completo; não repetir o que a B1 já cobre.",
@@ -249,37 +249,37 @@
     {
       "id": "5.5",
       "title": "Mineração: minério de ferro e cobre",
-      "status": "written",
+      "status": "reviewed",
       "animations": false,
       "notes": "Fluência Freeport (fcx-10k); Rio Tinto só como 2ª tentativa. ANM 468,8 Mt × USGS 420 Mt; BHP FY jun; preço em 4 bases."
     },
     {
       "id": "5.6",
       "title": "Agronegócio: a fazenda e a trading",
-      "status": "pending",
+      "status": "reviewed",
       "animations": false,
-      "notes": ""
+      "notes": "Não reconciliados: FOB porto × preço faturado; WASDE 186,0 × Conab 181,6; crush de bolsa × Crushing ADM; terra própria × arrendada SLC."
     },
     {
       "id": "5.7",
       "title": "Agronegócio: insumos, máquinas e crédito",
-      "status": "pending",
+      "status": "reviewed",
       "animations": false,
-      "notes": ""
+      "notes": "Tabelas-imagem perdidas (Corteva por linha, CRS fig.1, MD&A Deere); provisão Deere p.159 embaralhada. Fluência AgroBio Cerrado exige equilíbrio em sacas/ha: conferir se a técnica é ensinada."
     },
     {
       "id": "6.1",
       "title": "Aviação comercial: Boeing × Embraer",
-      "status": "pending",
+      "status": "written",
       "animations": false,
-      "notes": ""
+      "notes": "Backlog Embraer 20-F pp.50/52 = pedidos acumulados (p.117); quantidade contábil 737/787 < pedidos sem explicação; ba-10k pp.8/78 citam empresas reservadas."
     },
     {
       "id": "6.2",
       "title": "Defesa",
-      "status": "pending",
+      "status": "written",
       "animations": false,
-      "notes": ""
+      "notes": "Lockheed governo EUA 72% (texto) × 71,2% (tabela); lmt pp.7/12/47 e erj pp.72/78 nomeiam a RTX (proibidas). Orçamento 2026 a reconferir."
     },
     {
       "id": "6.3",
