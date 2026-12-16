@@ -44,7 +44,10 @@
       "hull cap.5 (pp.163-166)": "4.3: marcos 5.1-5.3, 5.5, 5.6, 5.8, 5.9, 5.15, 5.21, 5.25, 5.29, 5.30; 2ª tentativa 5.4, 5.10-5.12, 5.27, 5.31, 5.33; 5.17 e 5.23 só como extra opcional",
       "berk cap.30 probs.": "4.2 (exceto 1-4 seguro, 10-14 juros/BS: ficam para 4.4/4.8 se usados; prob.6 margem pode ir para 4.1)",
       "bkm caps. 25-26 (problemas)": "3.11",
-      "hull caps.1-2 (pp.43-45, 74-77)": "4.1, exceto problemas de opções do cap.1 (1.3, 1.4, 1.7-1.11, 1.13-1.18, 1.22-1.23, 1.25-1.29, 1.31-1.34, 1.36-1.41) e 2.32 → 4.6; 1.35 e 2.31 (carrego) → 4.3 (não usados lá); hull 3.22 (termo do ouro) → 4.3 (não usado)"
+      "hull caps.1-2 (pp.43-45, 74-77)": "4.1, exceto problemas de opções do cap.1 (1.3, 1.4, 1.7-1.11, 1.13-1.18, 1.22-1.23, 1.25-1.29, 1.31-1.34, 1.36-1.41) e 2.32 → 4.6; 1.35 e 2.31 (carrego) → 4.3 (não usados lá); hull 3.22 (termo do ouro) → 4.3 (não usado)",
+      "hull pp.912-950 (exercícios do cap. brasileiro) e exemplos numéricos do top-deriv pp.45-115": "P4 (aulas 4.4/4.5 podem ensinar o texto, mas não usam esses exercícios em marco nem fluência)",
+      "berk cap.21 (pp.771-805)": "4.7: seções 21.1, 21.3, probs. 1-8, 19, 20(a)(c), 21-24; 4.8: 9-13, 16-17a, 20(b)(d), 25-29; 17b-c e 18 → 4.9 (não usados); 14-15 inutilizáveis (Fig.20.10 ausente)",
+      "hull caps.13, 15, 17, 19": "a aula que cita o capítulo (13→4.7, 15/17→4.8, 19→4.9)"
     },
     "languages": [
       "pt",
@@ -76,7 +79,8 @@
       "2026-12-16: Nicolas pediu lotes de 6 redatores simultâneos (acima do limite de 3 do guia), só escrita; revisão depois.",
       "2026-12-16: Nicolas pediu um segundo lote de 6 em paralelo ao primeiro (12 redatores simultâneos).",
       "2026-12-16 (máquina Windows): PDFs originais e .builder/work/ (ementa-proposta.md, herdado-da-F1.md) não estão nesta máquina; redatores trabalham só pelos extratos e sinalizam trechos incoerentes. Regras comuns dos redatores em .builder/work/regras-redator.md. Redatores não editam map.json/plan.json; o builder atualiza.",
-      "2026-12-16: lote 3 escrito: 3.11, P2, P3, 4.1, 4.2, 4.3 (próximo: 4.4-4.9)."
+      "2026-12-16: lotes 3 (3.11, P2, P3, 4.1-4.3) e 4 (4.4-4.9) escritos.",
+      "2026-12-16: o criador autorizou seguir sem pedir confirmação a cada lote: escrever, registrar e fazer commit lote a lote."
     ]
   },
   "syllabus_approved_at": "2026-12-13",
@@ -307,44 +311,44 @@
     {
       "id": "4.4",
       "title": "Futuros de juros e o DI futuro",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Fluência: hedge com DI1 de R$30 mi de debêntures a 100% do DI, 126 du, 13,40%: comprar taxa (vender PU), PU 93.906,03, 319 contratos, ajuste +19,8 mil a 13,55% e −39,7 mil a 13,10%, custo efetivo ≈13,40% com DI de 14,20% (conferido pelo builder). 2ª tentativa: hull 6.7, 6.16-6.18, 6.25, 6.27, 6.30, 6.31. Corrigidos: hull Tab.6.2 (17/06), Ex.37.4 expoente 2/252→21/252, Ex.37.5-37.6 (988.995,90; ajuste −R$7,30), Ex.37.3 typos; top-deriv p.92 2,7720→2,7220, p.98 dias corridos. Confirmar ponto do DDI (US$0,50 no material)."
     },
     {
       "id": "4.5",
       "title": "Swaps",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Fluência: swap de moedas BRL×USD fixo×fixo, 2 anos restantes (recebe R$25 mi a 11%, paga US$5 mi a 6%, S 5,40, curvas 10%/4% contínuas): ≈ −R$2,768 mi por títulos e por termos (F1 5,734, F2 6,088), sinal e exposição de crédito (conferido pelo builder). Marcos usam hull 7.1, 7.7; 2ª tentativa 7.3, 7.5, 7.12, 7.23, 7.25. DI×pré com números novos. Corrigidos: hull p.202 B_fix+B_fl→B_fix−B_fl, sinais em p.203/p.205, p.193 Fig.7.1→7.3. top-deriv p.73 (GHY, mistura 21/252 e 30/360) é da P4."
     },
     {
       "id": "4.6",
       "title": "Opções: mecânica, propriedades e estratégias",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Fluência: Vento Sul Energia (S 40, K 42, 6m, r 10%, dividendo 1,00 em 2m, call 3,20, put 4,60): arbitragem de paridade (44,14 × 44,60), put justa 4,14 (conferido pelo builder), straddle 42 × strangle 38/46 em 7 cenários. 2ª tentativa: hull 11.11, 11.12, 11.14, 11.15, 11.24, 12.7, 12.12, 12.21, 12.22, berk 18-19. Extrato: Tab.11.1 e Ex.11.3 sem ≥/≤ e sinais. educapro: tabela de séries (agosto H/T), 'Petrobras PM'→PN; regras B3 a confirmar."
     },
     {
       "id": "4.7",
       "title": "Árvores binomiais",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Fluência: Cajueiro Têxtil, S 100, u 1,25, d 0,8, r 8% contínuo, put K 110, 2 passos de 6 meses: p 0,5351, europeia 13,77, americana 15,70 (exercício em S=80), Δ −0,567, B +72,44; erro do colega com 75% de alta (6,12). Conferido pelo builder. 2ª tentativa: hull 13.13, 13.22, 13.24, 13.28 ou berk 3/4. Corrigidos: hull eq.13.10 (1+p)²→(1−p)², p.334 1,053→1,0513."
     },
     {
       "id": "4.8",
       "title": "Black-Scholes-Merton",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Fluência: PLNE (S 48, K 50, T 0,75, r 11%, σ 28%): d1 0,293, d2 0,051, c 5,58, p 3,62; vol implícita de 5,20 entre 25-26%; μ não entra, N(d2) neutro; call de dólar (S 5,40, K 5,50, r 10%, rf 4%, σ 16%, T 0,5) 0,269/US$, sem rf 0,333 (conferido pelo builder). Berk seções 21.2, 21.4, probs. 11-13, 16-17a, 25-26; 17b-c e 18 (sensibilidades) liberados para a 4.9; 14-15 dependem da Fig.20.10 (ausente). Corrigido: hull p.399 prob.15.9 σ/√T→σ√T; 15.12(c) embaralhado."
     },
     {
       "id": "4.9",
       "title": "Gregas e gestão de uma carteira de opções",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Fluência: adaptada do hull 19.24 com posições COMPRADAS (o extrato perdeu os sinais; no original são vendidas e os sinais das respostas invertem — nota inserida pelo builder no skill): Δ 450, Γ 6.000, V 4.000; (a) vender 4.000 negociadas, comprar 1.950 £; (b) vender 5.000, comprar 2.550 £. 2ª tentativa: 19.25 na mesma versão. Corrigidos: sinais perdidos nos Exs. 19.5 e p.472, p.462 put/call, p.481 £468.422."
     },
     {
       "id": "4.10",
@@ -573,6 +577,7 @@
     "bkm cap.16 vai só até 16.4 (a ementa fala em 16.3-16.5). fab pp.574-592: 'duration' = duration modificada (4,82; a Exhibit 8 arredonda 4,83).",
     "bkm p.399: Tabela 11.1 com cabeçalho colado no extract; pp.404-407: problemas 13c e CFA 1-7 com numeração embaralhada no extract.",
     "bkm p.862 Tab.24.1: beta de Q impresso 1,3 (texto e alfa pedem 1,25); p.860: M² −1,29%. cpa20 p.113: 'Sharpe não pode ser negativo' (falso); p.114: Sharpe modificado com σ errado no denominador; p.120 sem camada de texto. Tracking error: σ(e) no BKM, σ(R_fundo−R_bench) na CPA.",
-    "hull pp.156-161 (extract): sinais perdidos nas Tabs. 5.5 e 5.6 e na eq. 5.12; p.161 |r−q| deveria ser r−q. fab-wb cap.6 Q4: current yields ≠ cupom/preço; cap.5 Q10/11 dependem do Exhibit 5 (ausente)."
+    "hull pp.156-161 (extract): sinais perdidos nas Tabs. 5.5 e 5.6 e na eq. 5.12; p.161 |r−q| deveria ser r−q. fab-wb cap.6 Q4: current yields ≠ cupom/preço; cap.5 Q10/11 dependem do Exhibit 5 (ausente).",
+    "hull (extract): sinais perdidos em vários números negativos (Tab.2.1, Tabs.5.5-5.6, eq.5.12, Exs.19.5, p.472, prob.19.24 — posições vendidas aparecem sem o sinal). hull eq.13.10 (1+p)² deveria ser (1−p)²; p.334 1,053→1,0513; p.86 'hedge de venda' é de compra; p.107 0,005→0,05."
   ]
 }

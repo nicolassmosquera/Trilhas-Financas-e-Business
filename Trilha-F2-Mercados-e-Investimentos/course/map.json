@@ -667,12 +667,19 @@
       "title": "Futuros de juros e o DI futuro",
       "kind": "lesson",
       "module": "4",
-      "milestones": [],
+      "milestones": [
+        "convencoes-e-futuros-de-titulos",
+        "eurodolar-fra-e-duracao",
+        "di1-pu-e-taxa",
+        "di1-ajuste-e-liquidacao",
+        "di1-hedge-e-curva",
+        "ddi-e-cupom-cambial"
+      ],
       "fluency": true,
       "sources": [
         "hull pp.167-187",
-        "hull pp.912-950 (DI1, DDI, cupom cambial)",
-        "top-deriv pp.83-115 (partes)"
+        "hull pp.912-950",
+        "top-deriv pp.91-109"
       ],
       "covers": "Futuros de juros, o DI1 em PU e em taxa, cupom cambial"
     },
@@ -681,11 +688,18 @@
       "title": "Swaps",
       "kind": "lesson",
       "module": "4",
-      "milestones": [],
+      "milestones": [
+        "mecanica-do-swap",
+        "swap-como-carteira-de-titulos",
+        "swap-como-carteira-de-fras",
+        "swap-di-pre",
+        "swap-de-moedas",
+        "vantagem-comparativa-e-risco"
+      ],
       "fluency": true,
       "sources": [
         "hull pp.188-222",
-        "top-deriv pp.83-115 (partes)"
+        "top-deriv pp.72-76"
       ],
       "covers": "Swap de juros e de moedas, swap DI × pré, avaliação"
     },
@@ -694,10 +708,19 @@
       "title": "Opções: mecânica, propriedades e estratégias",
       "kind": "lesson",
       "module": "4",
-      "milestones": [],
+      "milestones": [
+        "contratos-e-payoffs",
+        "fatores-e-limites",
+        "paridade-put-call",
+        "protecao-e-estruturas-com-a-acao",
+        "travas-e-combinacoes",
+        "opcoes-e-estrutura-de-capital"
+      ],
       "fluency": true,
       "sources": [
         "hull pp.253-318",
+        "hull pp.46-50 (problemas 1.x)",
+        "hull p.77 (problema 2.32)",
         "berk pp.739-770",
         "educapro pp.56-60"
       ],
@@ -708,11 +731,19 @@
       "title": "Árvores binomiais",
       "kind": "lesson",
       "module": "4",
-      "milestones": [],
+      "milestones": [
+        "replicacao-um-passo",
+        "neutralidade-ao-risco",
+        "arvore-de-varios-passos",
+        "calibracao-e-convergencia",
+        "opcao-americana-e-outros-ativos"
+      ],
       "fluency": true,
       "sources": [
         "hull pp.319-348",
-        "berk pp.771-805 (partes)"
+        "berk pp.772-779",
+        "berk pp.791-794",
+        "berk pp.802-805 (problemas)"
       ],
       "covers": "Replicação, neutralidade ao risco, árvore de vários passos, opção americana"
     },
@@ -721,11 +752,21 @@
       "title": "Black-Scholes-Merton",
       "kind": "lesson",
       "module": "4",
-      "milestones": [],
+      "milestones": [
+        "lognormalidade-e-volatilidade",
+        "a-ideia-por-tras",
+        "a-formula",
+        "volatilidade-implicita",
+        "indice-e-moeda",
+        "opcao-como-acao-alavancada"
+      ],
       "fluency": true,
       "sources": [
         "hull pp.369-405",
-        "berk pp.771-805 (partes)"
+        "hull pp.421-438",
+        "berk pp.780-790",
+        "berk pp.794-796",
+        "berk pp.803-805 (problemas)"
       ],
       "covers": "Lognormalidade, a fórmula, volatilidade implícita; opções sobre índice e moeda (hull pp.421-438)"
     },
@@ -734,7 +775,14 @@
       "title": "Gregas e gestão de uma carteira de opções",
       "kind": "lesson",
       "module": "4",
-      "milestones": [],
+      "milestones": [
+        "hedge-ingenuo-e-stop-loss",
+        "delta-e-hedge-dinamico",
+        "teta-e-gama",
+        "vega-e-ro",
+        "neutralizar-carteira",
+        "opcao-sintetica-e-seguro"
+      ],
       "fluency": true,
       "sources": [
         "hull pp.457-491"
