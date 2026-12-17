@@ -42,12 +42,13 @@
       "bkm cap.11 probs. 18, 20, 21": "3.7 segunda tentativa",
       "bkm cap.24 probs. 9, 21, CFA 14": "3.10 segunda tentativa",
       "hull cap.5 (pp.163-166)": "4.3: marcos 5.1-5.3, 5.5, 5.6, 5.8, 5.9, 5.15, 5.21, 5.25, 5.29, 5.30; 2ª tentativa 5.4, 5.10-5.12, 5.27, 5.31, 5.33; 5.17 e 5.23 só como extra opcional",
-      "berk cap.30 probs.": "4.2 (exceto 1-4 seguro, 10-14 juros/BS: ficam para 4.4/4.8 se usados; prob.6 margem pode ir para 4.1)",
+      "berk cap.30 probs.": "4.2: os do hedge com futuros; 4.11: 1-4 (seguro) e 11-14 (juros); 10 (BS cambial) sem uso",
       "bkm caps. 25-26 (problemas)": "3.11",
       "hull caps.1-2 (pp.43-45, 74-77)": "4.1, exceto problemas de opções do cap.1 (1.3, 1.4, 1.7-1.11, 1.13-1.18, 1.22-1.23, 1.25-1.29, 1.31-1.34, 1.36-1.41) e 2.32 → 4.6; 1.35 e 2.31 (carrego) → 4.3 (não usados lá); hull 3.22 (termo do ouro) → 4.3 (não usado)",
       "hull pp.912-950 (exercícios do cap. brasileiro) e exemplos numéricos do top-deriv pp.45-115": "P4 (aulas 4.4/4.5 podem ensinar o texto, mas não usam esses exercícios em marco nem fluência)",
       "berk cap.21 (pp.771-805)": "4.7: seções 21.1, 21.3, probs. 1-8, 19, 20(a)(c), 21-24; 4.8: 9-13, 16-17a, 20(b)(d), 25-29; 17b-c e 18 → 4.9 (não usados); 14-15 inutilizáveis (Fig.20.10 ausente)",
-      "hull caps.13, 15, 17, 19": "a aula que cita o capítulo (13→4.7, 15/17→4.8, 19→4.9)"
+      "hull caps.13, 15, 17, 19": "a aula que cita o capítulo (13→4.7, 15/17→4.8, 19→4.9)",
+      "gatto pp.327-329 (memos VCC/HCA)": "P5"
     },
     "languages": [
       "pt",
@@ -79,7 +80,7 @@
       "2026-12-16: Nicolas pediu lotes de 6 redatores simultâneos (acima do limite de 3 do guia), só escrita; revisão depois.",
       "2026-12-16: Nicolas pediu um segundo lote de 6 em paralelo ao primeiro (12 redatores simultâneos).",
       "2026-12-16 (máquina Windows): PDFs originais e .builder/work/ (ementa-proposta.md, herdado-da-F1.md) não estão nesta máquina; redatores trabalham só pelos extratos e sinalizam trechos incoerentes. Regras comuns dos redatores em .builder/work/regras-redator.md. Redatores não editam map.json/plan.json; o builder atualiza.",
-      "2026-12-16: lotes 3 (3.11, P2, P3, 4.1-4.3) e 4 (4.4-4.9) escritos.",
+      "2026-12-16: lotes 3 (3.11, P2, P3, 4.1-4.3), 4 (4.4-4.9) e 5 (4.10, 4.11, P4, 5.1-5.3) escritos.",
       "2026-12-16: o criador autorizou seguir sem pedir confirmação a cada lote: escrever, registrar e fazer commit lote a lote."
     ]
   },
@@ -353,44 +354,44 @@
     {
       "id": "4.10",
       "title": "Opções reais",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Fluência: Tupã Logística (V0 110, K 120, V1 154/88, rf 10%): VPL −10, p* 0,5, esperar vale 15,45 (conferido pelo builder), construir hoje com revenda a 100 VPL −4,55, erro de descontar à WACC 16,19. 2ª tentativa: berk 22-26 (24 com conferência). Pool: berk 1-26, hull 35.1-35.8, dam-iv pp.822-823 e 843-844. Extratos: figuras sem texto, λ perdido hull pp.886-888, berk p.813 'NPV 7 0' e limiar 6,66 com hipótese oculta, berk p.824 fórmulas fora de ordem, mck p.796 tabela embaralhada; dam-iv Ambev: BS ≈218, o 203 é da árvore."
     },
     {
       "id": "4.11",
       "title": "Value at risk e gestão de risco na empresa",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Fluência: fundo Quatro Rios (R$12 mi ações σ 1,6%/dia, R$8 mi dólar σ 0,9%, ρ −0,3, limite VaR 10d R$1,5 mi): σP≈184 mil, VaR 1d≈427 mil, 10d≈1,35 mi, diversificação≈590 mil (conferido pelo builder); histórico 5ª perda 560 mil, ES≈760 mil; stress 2,56 mi; backtest 13 excedências/500. Hull 22.13, 22.14, 22.20 dependem de planilhas externas (não usar); berk 14(b) e hull 22.10 ambíguos. Corrigidos: hull p.568 $5→US$5 mi, p.578 vantagem→desvantagem e Prob.22.21 inexistente; berk p.1053 exchange→interest rates."
     },
     {
       "id": "P4",
       "title": "Prática — derivativos no mercado brasileiro",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Fluência: hedge cambial da importadora Maresia (US$500 mil; adaptado do estudo de caso do hull p.949 com dados fechados): sem hedge 2.175.000/2.075.000, call 4,20 2.129.375/2.104.375, NDF 2.162.000, 10 DOL a 4,2656 2.132.800, ajuste a 4,10 R$82.800 (conferido pelo builder). Reservas: hull Ex.37.10 (ABC) e 37.23 (ORT). Trava/collar com ação fictícia (Serra Azul PN; o material não traz Petrobras), números criados e sinalizados. Erros: top-deriv p.65, Ex.37.9 tabela embaralhada, Ex.37.10 cupom e typos, 37.11 ambígua, caso p.949 com dados incoerentes."
     },
     {
       "id": "5.1",
       "title": "O mercado de crédito alavancado e o ciclo de crédito",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Fluência: Lumen Embalagens — notes 8% semestral 3 anos a 90 (yield 12,07%, spread 797 bp sobre Treasury 4,1%), choques de +150 bp no Treasury e +300 bp no spread, cotação 89/91 com accrued, flex de 125 bp e hung deal (yield e cotação conferidos pelo builder). Gatto sem exercícios nessas páginas. Erros: gatto p.86 Lehman 'Chapter 7' (foi 11), data da Enron pp.79×82, p.106 duration como payback, p.122 carry, p.126 'fully unwritten'. Fig.3.5 ausente."
     },
     {
       "id": "5.2",
       "title": "Analisar um crédito: os sete passos",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Fluência: Tramontana Eletro S.A. — EBITDA ajustado 312 (gestão 337 somando frete recorrente), alavancagem 1,44x 1º lien / 2,24x total, cobertura 2,8x, ajustada por aluguéis 2,9x, liquidez 200 (caixa + borrowing base, não o limite), FCF 74/30, vencimento de 250 no ano 3, opinião em 8 linhas. Erros: gatto p.231 LTV 321.500→321.000, p.190 WorldCom 2022→2002, JCP SSS −25,1/−25,2 e ratings por datas; fab Exhibit A3 medianas inadequadas para Bergen; fab p.461 dívida longa reclassificada. Figuras do gatto sem texto (6.3, 6.11, 8.11, 9.4, 9.7, 9.18). Fora do material: 4 Cs mapeados, IFRS 16 × regra de 8x."
     },
     {
       "id": "5.3",
       "title": "Projeção, estrutura e covenants; o memo de crédito",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Fluência: Embalagens Vale Verde — EBITDA da gestão 104,4, piso com cushion de 20% 83,52, covenant 4,31x; estresse (receita 425, variável 54%) EBITDA 45,5, 7,9x, cobertura 0,44x; quebra a receita 486,5 (−8,2%); liquidação 235,52: banco 100%, debêntures 22,2% (imobilizado a 50%: 1,5%). Não é memo completo (P5). gatto pp.327-329 (memos VCC/HCA) reservadas para P5. Erros: gatto p.293 pesos D/E invertidos texto×tabela, p.271 revolver anos 1-4 × tabela, p.299 Fig.12.3 sem texto."
     },
     {
       "id": "5.4",

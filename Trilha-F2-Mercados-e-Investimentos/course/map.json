@@ -794,7 +794,14 @@
       "title": "Opções reais",
       "kind": "lesson",
       "module": "4",
-      "milestones": [],
+      "milestones": [
+        "flexibilidade-e-vpl-contingente",
+        "opcao-de-esperar",
+        "avaliando-com-neutralidade-ao-risco",
+        "expandir-e-abandonar",
+        "estagios-e-regras-de-bolso",
+        "quando-usar-e-abusos"
+      ],
       "fluency": true,
       "sources": [
         "berk pp.806-837",
@@ -809,12 +816,21 @@
       "title": "Value at risk e gestão de risco na empresa",
       "kind": "lesson",
       "module": "4",
-      "milestones": [],
+      "milestones": [
+        "ler-o-var",
+        "var-parametrico",
+        "var-historico",
+        "opcoes-stress-e-backtest",
+        "o-que-da-errado",
+        "seguro-e-juros-na-empresa"
+      ],
       "fluency": true,
       "sources": [
         "hull pp.558-586",
         "hull pp.898-911",
-        "berk pp.1018-1058 (partes)"
+        "berk pp.1018-1025",
+        "berk pp.1038-1053",
+        "berk pp.1054-1058 (problemas)"
       ],
       "covers": "VaR histórico e paramétrico, stress test, o que dá errado com derivativos"
     },
@@ -823,11 +839,22 @@
       "title": "Prática — derivativos no mercado brasileiro",
       "kind": "practice",
       "module": "4",
-      "milestones": [],
+      "milestones": [
+        "dolar-futuro-e-contratos",
+        "swap-dolar-pre",
+        "swap-di-pre-banco",
+        "di1-contas-e-curva",
+        "trava-e-collar-com-acao",
+        "certo-ou-errado-e-hedge"
+      ],
       "fluency": true,
       "sources": [
-        "hull pp.912-950 (exercícios)",
-        "top-deriv pp.45-115 (exemplos)"
+        "hull pp.938-941",
+        "hull pp.946-949",
+        "top-deriv p.53",
+        "top-deriv pp.61-65",
+        "top-deriv pp.72-73",
+        "top-deriv pp.91-92"
       ],
       "covers": "Hedge cambial de um importador, trava com opções de Petrobras, swap DI × pré"
     },
@@ -836,10 +863,19 @@
       "title": "O mercado de crédito alavancado e o ciclo de crédito",
       "kind": "lesson",
       "module": "5",
-      "milestones": [],
+      "milestones": [
+        "mercado-alavancado",
+        "loans-e-bonds",
+        "ciclo-de-credito",
+        "terminologia-e-retorno",
+        "lbo-pelo-credor"
+      ],
       "fluency": true,
       "sources": [
-        "gatto pp.57-127"
+        "gatto pp.57-72",
+        "gatto pp.73-95",
+        "gatto pp.96-111",
+        "gatto pp.112-127"
       ],
       "covers": "Loans × bonds, high yield, ciclos de crédito, terminologia, LBO pelo lado do credor"
     },
@@ -848,7 +884,14 @@
       "title": "Analisar um crédito: os sete passos",
       "kind": "lesson",
       "module": "5",
-      "milestones": [],
+      "milestones": [
+        "fontes-e-usos",
+        "qualitativa-e-4cs",
+        "rentabilidade-ajustada",
+        "caixa-e-liquidez",
+        "estrutura-de-capital",
+        "visao-de-credito"
+      ],
       "fluency": true,
       "sources": [
         "gatto pp.128-246",
@@ -861,7 +904,13 @@
       "title": "Projeção, estrutura e covenants; o memo de crédito",
       "kind": "lesson",
       "module": "5",
-      "milestones": [],
+      "milestones": [
+        "casos-e-premissas",
+        "projecao-de-estresse",
+        "valor-e-recuperacao",
+        "estrutura-e-covenants",
+        "recomendacao-e-memo"
+      ],
       "fluency": true,
       "sources": [
         "gatto pp.247-326"
