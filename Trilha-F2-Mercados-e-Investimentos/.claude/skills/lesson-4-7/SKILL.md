@@ -20,7 +20,7 @@ Fluência: sim — uma tarefa de transferência julgada no fim.
 - [hull pp.345-348] — apêndice: derivação de Black-Scholes-Merton como limite da árvore. Leitura opcional, para o aluno curioso; a derivação é da 4.8, não a conduza.
 - [berk pp.772-779] — Berk, seção 21.1 (modelo de dois estados, um período; fórmula de apreçamento; multiperíodo; "tornando o modelo realista"): segundo ângulo, com a carteira replicante explícita (Δ e B em dinheiro), a estratégia dinâmica e a Figura 21.1 (a reta da carteira cruza a opção só nos dois estados). Exemplos 21.1 e 21.2.
 - [berk pp.791-794] — Berk, seção 21.3 (probabilidades neutras ao risco): ρ, o mundo neutro ao risco "mais pessimista", Exemplo 21.8.
-- [berk pp.802-805] — problemas do cap. 21: desta unidade, os de 1 a 8 (modelo binomial) e 19, 20(a)(c), 21, 22, 23, 24 (probabilidades neutras ao risco). Ficam para a 4.8: 9 e 10 (dívida e patrimônio como opção sobre os ativos da firma), 11-18 (Black-Scholes, volatilidade implícita, replicação em tempo contínuo), 20(b)(d), 25 e 26 (retorno esperado, beta e alavancagem da opção), 27-29.
+- [berk pp.802-805] — problemas do cap. 21: desta unidade, os de 1 a 8 (modelo binomial) e 19, 20(a)(c), 21, 22, 23, 24 (probabilidades neutras ao risco). Ficam para a 4.8: 9 e 10 (dívida e patrimônio como opção sobre os ativos da firma), 11-17a (Black-Scholes, volatilidade implícita, replicação em tempo contínuo; 17b-c e 18 ficam sem uso), 20(b)(d), 25 e 26 (retorno esperado, beta e alavancagem da opção), 27-29.
 
 Nenhuma página foi lida visualmente: os extratos estão coerentes. As figuras das árvores (Hull 13.1-13.13, Berk) vêm como imagens sem texto; os números delas estão no texto ao redor, ou reconstruídos abaixo.
 

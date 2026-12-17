@@ -318,9 +318,9 @@
     {
       "id": "4.4",
       "title": "Futuros de juros e o DI futuro",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: hedge com DI1 de R$30 mi de debêntures a 100% do DI, 126 du, 13,40%: comprar taxa (vender PU), PU 93.906,03, 319 contratos, ajuste +19,8 mil a 13,55% e −39,7 mil a 13,10%, custo efetivo ≈13,40% com DI de 14,20% (conferido pelo builder). 2ª tentativa: hull 6.7, 6.16-6.18, 6.25, 6.27, 6.30, 6.31. Corrigidos: hull Tab.6.2 (17/06), Ex.37.4 expoente 2/252→21/252, Ex.37.5-37.6 (988.995,90; ajuste −R$7,30), Ex.37.3 typos; top-deriv p.92 2,7720→2,7220, p.98 dias corridos. Confirmar ponto do DDI (US$0,50 no material)."
+      "notes": "Fluência: hedge com DI1 de R$30 mi de debêntures a 100% do DI, 126 du, 13,40%: comprar taxa (vender PU), PU 93.906,03, 319 contratos, ajuste +19,8 mil a 13,55% e −39,7 mil a 13,10%, custo efetivo ≈13,40% com DI de 14,20% (conferido pelo builder). 2ª tentativa: hull 6.7, 6.16-6.18, 6.25, 6.27, 6.30, 6.31. Corrigidos: hull Tab.6.2 (17/06), Ex.37.4 expoente 2/252→21/252, Ex.37.5-37.6 (988.995,90; ajuste −R$7,30), Ex.37.3 typos; top-deriv p.92 2,7720→2,7220, p.98 dias corridos. Confirmar ponto do DDI (US$0,50 no material). Revisão 2026-12-17: fator 352,11; marcos ganharam aplicações numéricas (ajuste do dia e resultado com ajustes capitalizados, números próprios); diff check pass."
     },
     {
       "id": "4.5",
@@ -339,23 +339,23 @@
     {
       "id": "4.7",
       "title": "Árvores binomiais",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: Cajueiro Têxtil, S 100, u 1,25, d 0,8, r 8% contínuo, put K 110, 2 passos de 6 meses: p 0,5351, europeia 13,77, americana 15,70 (exercício em S=80), Δ −0,567, B +72,44; erro do colega com 75% de alta (6,12). Conferido pelo builder. 2ª tentativa: hull 13.13, 13.22, 13.24, 13.28 ou berk 3/4. Corrigidos: hull eq.13.10 (1+p)²→(1−p)², p.334 1,053→1,0513."
+      "notes": "Fluência: Cajueiro Têxtil, S 100, u 1,25, d 0,8, r 8% contínuo, put K 110, 2 passos de 6 meses: p 0,5351, europeia 13,77, americana 15,70 (exercício em S=80), Δ −0,567, B +72,44; erro do colega com 75% de alta (6,12). Conferido pelo builder. 2ª tentativa: hull 13.13, 13.22, 13.24, 13.28 ou berk 3/4. Corrigidos: hull eq.13.10 (1+p)²→(1−p)², p.334 1,053→1,0513. Revisão 2026-12-17: pass."
     },
     {
       "id": "4.8",
       "title": "Black-Scholes-Merton",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: PLNE (S 48, K 50, T 0,75, r 11%, σ 28%): d1 0,293, d2 0,051, c 5,58, p 3,62; vol implícita de 5,20 entre 25-26%; μ não entra, N(d2) neutro; call de dólar (S 5,40, K 5,50, r 10%, rf 4%, σ 16%, T 0,5) 0,269/US$, sem rf 0,333 (conferido pelo builder). Berk seções 21.2, 21.4, probs. 11-13, 16-17a, 25-26; 17b-c e 18 (sensibilidades) liberados para a 4.9; 14-15 dependem da Fig.20.10 (ausente). Corrigido: hull p.399 prob.15.9 σ/√T→σ√T; 15.12(c) embaralhado."
+      "notes": "Fluência: PLNE (S 48, K 50, T 0,75, r 11%, σ 28%): d1 0,293, d2 0,051, c 5,58, p 3,62; vol implícita de 5,20 entre 25-26%; μ não entra, N(d2) neutro; call de dólar (S 5,40, K 5,50, r 10%, rf 4%, σ 16%, T 0,5) 0,269/US$, sem rf 0,333 (conferido pelo builder). Berk seções 21.2, 21.4, probs. 11-13, 16-17a, 25-26; 17b-c e 18 (sensibilidades) liberados para a 4.9; 14-15 dependem da Fig.20.10 (ausente). Corrigido: hull p.399 prob.15.9 σ/√T→σ√T; 15.12(c) embaralhado. Revisão 2026-12-17: Sources do Berk cap.21 alinhado (17b-c e 18 sem uso, também na 4.7); marco a-ideia-por-tras com betas 0,5/1,8 para não repetir a fluência (c); diff check pass, última pendência corrigida pelo builder."
     },
     {
       "id": "4.9",
       "title": "Gregas e gestão de uma carteira de opções",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: adaptada do hull 19.24 com posições COMPRADAS (o extrato perdeu os sinais; no original são vendidas e os sinais das respostas invertem — nota inserida pelo builder no skill): Δ 450, Γ 6.000, V 4.000; (a) vender 4.000 negociadas, comprar 1.950 £; (b) vender 5.000, comprar 2.550 £. 2ª tentativa: 19.25 na mesma versão. Corrigidos: sinais perdidos nos Exs. 19.5 e p.472, p.462 put/call, p.481 £468.422."
+      "notes": "Fluência: adaptada do hull 19.24 com posições COMPRADAS (o extrato perdeu os sinais; no original são vendidas e os sinais das respostas invertem — nota inserida pelo builder no skill): Δ 450, Γ 6.000, V 4.000; (a) vender 4.000 negociadas, comprar 1.950 £; (b) vender 5.000, comprar 2.550 £. 2ª tentativa: 19.25 na mesma versão. Corrigidos: sinais perdidos nos Exs. 19.5 e p.472, p.462 put/call, p.481 £468.422. Revisão 2026-12-17: pass."
     },
     {
       "id": "4.10",
