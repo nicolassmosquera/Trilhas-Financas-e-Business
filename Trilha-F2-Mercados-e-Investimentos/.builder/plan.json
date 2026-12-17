@@ -539,16 +539,16 @@
     {
       "id": "8.1",
       "title": "Impostos, provisões e previdência na reorganização",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Escrita 2026-12-17. Fluência: Metalúrgica Quaresma (EBITA 800, imposto operacional 272, de caixa 254, NOPAT 546 com imposto de caixa — convenção do mck —, capital investido 3.360, ROIC 16,3%, valor do acionista 4.590,8). Exhibit 23.2 (p.480) embaralhado no extrato; usado o 23.3. mck sem exercícios de fim de capítulo."
+      "notes": "Escrita 2026-12-17. Fluência: Metalúrgica Quaresma (EBITA 800, imposto operacional 272, de caixa 254, NOPAT 546 com imposto de caixa — convenção do mck —, capital investido 3.360, ROIC 16,3%, valor do acionista 4.590,8). Exhibit 23.2 (p.480) embaralhado no extrato; usado o 23.3. mck sem exercícios de fim de capítulo. Revisão 2026-12-17: uma só Prediction, retomada da F1 5.8/5.3 (ponte focada no novo), aviso de núcleo × opcionais, equívocos sem ensaiar a fluência, juros 126, valor bruto não passa, 4.482 explicado; diff check pass."
     },
     {
       "id": "8.2",
       "title": "Capital-light, retorno alternativo e inflação",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Escrita 2026-12-17. Fluência: Cambuí (ROIC 160%→600%, LE 90,6→88,65, LE/receita 13,85% × Guaporé 4,95%) e Sabiá (WACC nominal 19,84%, valor 4.000 real = nominal, 2.276,4 com repasse incompleto). Exhibit 26.7 (p.522) cortado no extrato; erro do original em p.518 (1.277,8) anotado no skill."
+      "notes": "Escrita 2026-12-17. Fluência: Cambuí (ROIC 160%→600%, LE 90,6→88,65, LE/receita 13,85% × Guaporé 4,95%) e Sabiá (WACC nominal 19,84%, valor 4.000 real = nominal, 2.276,4 com repasse incompleto). Exhibit 26.7 (p.522) cortado no extrato; erro do original em p.518 (1.277,8) anotado no skill. Revisão 2026-12-17: Fisher = F2 3.1/F1 3.2, retomadas F1 5.1/5.2/5.7; fluência com Parte 3 nova (Cerâmica Ingá — renomeada de Tucum pelo builder por colisão com a 8.3: NOPAT nominal 136,5 / real 97,2, perda monetária 20, FCF 86,5 / 69,2); 84 × 79; equívocos com o Exhibit 26.6; diff check pass."
     },
     {
       "id": "8.3",
