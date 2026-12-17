@@ -489,9 +489,9 @@
     {
       "id": "6.4",
       "title": "Previdência: PGBL × VGBL",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita 2026-12-17. Fluência: Letícia, R$ 24 mil/ano por 10 anos, resgate no ano 20; PGBL com restituição reaplicada ≈1.104.365 > Tesouro ≈936.557 > VGBL ≈870.812 (sem reaplicar: PGBL ≈846.812). Conferido pelo builder; a restituição é reaplicada no mesmo momento do aporte (simplificação: na prática chega no ano seguinte, ≈1.082.261). Quase tudo fora do material (bancarios de 2008), marcado confirmar."
     },
     {
       "id": "6.5",

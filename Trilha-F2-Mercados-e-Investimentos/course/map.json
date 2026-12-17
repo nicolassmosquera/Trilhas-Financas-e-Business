@@ -1176,10 +1176,18 @@
       "title": "Previdência: PGBL × VGBL",
       "kind": "lesson",
       "module": "6",
-      "milestones": [],
+      "milestones": [
+        "previdencia-aberta-e-fechada",
+        "pgbl-deducao-e-diferimento",
+        "tabelas-e-escolha",
+        "custos-e-alternativas",
+        "portabilidade-e-sucessao",
+        "quando-vale-a-pena"
+      ],
       "fluency": true,
       "sources": [
-        "bancarios pp.39-52",
+        "bancarios pp.50-52",
+        "bancarios pp.72-73",
         "cpa20 p.95",
         "conhecimento do tutor"
       ],
