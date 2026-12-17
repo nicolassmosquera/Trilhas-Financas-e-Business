@@ -1289,7 +1289,7 @@
       "sources": [
         "graham pp.32-60",
         "graham pp.202-231 (partes)",
-        "graham pp.526-548"
+        "graham pp.526-549"
       ],
       "covers": "Investidor defensivo × empreendedor, o Sr. Mercado, margem de segurança"
     },
@@ -1318,10 +1318,17 @@
       "title": "Impostos, provisões e previdência na reorganização",
       "kind": "lesson",
       "module": "8",
-      "milestones": [],
+      "milestones": [
+        "imposto-operacional",
+        "imposto-de-caixa-e-diferidos",
+        "provisoes",
+        "previdencia",
+        "ponte-ate-o-acionista"
+      ],
       "fluency": true,
       "sources": [
-        "mck pp.433-462, 477-486"
+        "mck pp.433-462",
+        "mck pp.477-485"
       ],
       "covers": "Impostos operacionais × caixa, provisões, obrigações de previdência"
     },
