@@ -447,16 +447,16 @@
     {
       "id": "5.10",
       "title": "M&A visto pelo mercado",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Escrita 2026-12-17. Fluência: Berk cap.28 prob. 14 (troca de ações sem sinergia; 37,14 / 27,86 / prêmio efetivo 11,4%, conferido pelo builder). Casos próprios: Granito/Aroeira, Altiplano. top-cvm pp.220-227 (OPA, tag along) com normas a confirmar."
+      "notes": "Escrita 2026-12-17. Fluência: Berk cap.28 prob. 14 (troca de ações sem sinergia; 37,14 / 27,86 / prêmio efetivo 11,4%, conferido pelo builder). Casos próprios: Granito/Aroeira, Altiplano. top-cvm pp.220-227 (OPA, tag along) com normas a confirmar. Revisão 2026-12-17: HP/Compaq sem a relação da fluência, regra dos probs. 9 e 14, 2ª tentativa só o 15, Brasil opcional com confirmar, aviso de unidade longa; últimas incoerências (Sources, split-off) corrigidas pelo builder; diff check pass."
     },
     {
       "id": "5.11",
       "title": "Governança corporativa e relações com investidores",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Escrita 2026-12-17. Fluência: pirâmide familiar 60%·55%·51% (fluxo 16,83%, ganho ≈R$ 24,95 mi/ano, TD 1.000 × 1.250, desconto 20%) + conduta do RI + duas medidas. Extratos defasados (CVM 358/480, Novo Mercado 2012-13) marcados confirmar. Berk Fig. 29.3: 10% impresso, conta dá 9,3%."
+      "notes": "Escrita 2026-12-17. Fluência: pirâmide familiar 60%·55%·51% (fluxo 16,83%, ganho ≈R$ 24,95 mi/ano, TD 1.000 × 1.250, desconto 20%) + conduta do RI + duas medidas. Extratos defasados (CVM 358/480, Novo Mercado 2012-13) marcados confirmar. Berk Fig. 29.3: 10% impresso, conta dá 9,3%. Revisão 2026-12-17: notas de fontes, Carvalhal (era Pampa) na 2ª tentativa, opcionais ampliados; diff check pass."
     },
     {
       "id": "P5",
