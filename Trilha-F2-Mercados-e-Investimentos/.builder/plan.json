@@ -360,9 +360,9 @@
     {
       "id": "4.10",
       "title": "Opções reais",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: Tupã Logística (V0 110, K 120, V1 154/88, rf 10%): VPL −10, p* 0,5, esperar vale 15,45 (conferido pelo builder), construir hoje com revenda a 100 VPL −4,55, erro de descontar à WACC 16,19. 2ª tentativa: berk 22-26 (24 com conferência). Pool: berk 1-26, hull 35.1-35.8, dam-iv pp.822-823 e 843-844. Extratos: figuras sem texto, λ perdido hull pp.886-888, berk p.813 'NPV 7 0' e limiar 6,66 com hipótese oculta, berk p.824 fórmulas fora de ordem, mck p.796 tabela embaralhada; dam-iv Ambev: BS ≈218, o 203 é da árvore."
+      "notes": "Fluência: Tupã Logística (V0 110, K 120, V1 154/88, rf 10%): VPL −10, p* 0,5, esperar vale 15,45 (conferido pelo builder), construir hoje com revenda a 100 VPL −4,55, erro de descontar à WACC 16,19. 2ª tentativa: berk 22-26 (24 com conferência). Pool: berk 1-26, hull 35.1-35.8, dam-iv pp.822-823 e 843-844. Extratos: figuras sem texto, λ perdido hull pp.886-888, berk p.813 'NPV 7 0' e limiar 6,66 com hipótese oculta, berk p.824 fórmulas fora de ordem, mck p.796 tabela embaralhada; dam-iv Ambev: BS ≈218, o 203 é da árvore. Revisão 2026-12-17: pass."
     },
     {
       "id": "4.11",
@@ -376,7 +376,7 @@
       "title": "Prática — derivativos no mercado brasileiro",
       "status": "written",
       "animations": "none",
-      "notes": "Fluência: hedge cambial da importadora Maresia (US$500 mil; adaptado do estudo de caso do hull p.949 com dados fechados): sem hedge 2.175.000/2.075.000, call 4,20 2.129.375/2.104.375, NDF 2.162.000, 10 DOL a 4,2656 2.132.800, ajuste a 4,10 R$82.800 (conferido pelo builder). Reservas: hull Ex.37.10 (ABC) e 37.23 (ORT). Trava/collar com ação fictícia (Serra Azul PN; o material não traz Petrobras), números criados e sinalizados. Erros: top-deriv p.65, Ex.37.9 tabela embaralhada, Ex.37.10 cupom e typos, 37.11 ambígua, caso p.949 com dados incoerentes."
+      "notes": "Fluência: hedge cambial da importadora Maresia (US$500 mil; adaptado do estudo de caso do hull p.949 com dados fechados): sem hedge 2.175.000/2.075.000, call 4,20 2.129.375/2.104.375, NDF 2.162.000, 10 DOL a 4,2656 2.132.800, ajuste a 4,10 R$82.800 (conferido pelo builder). Reservas: hull Ex.37.10 (ABC) e 37.23 (ORT). Trava/collar com ação fictícia (Pedra Branca PN; o material não traz Petrobras), números criados e sinalizados. Erros: top-deriv p.65, Ex.37.9 tabela embaralhada, Ex.37.10 cupom e typos, 37.11 ambígua, caso p.949 com dados incoerentes."
     },
     {
       "id": "5.1",
@@ -402,23 +402,23 @@
     {
       "id": "5.4",
       "title": "Financiar a empresa com dívida e leasing",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: Transportadora Pampa (frota R$600 mil, IR 34%, dívida 14%, leasing 180/ano × 5): VPL do leasing a 9,24% ≈ −16,9 mil (conferido pelo builder), TIR após IR ≈10,33%, empréstimo equivalente ≈616,9, parcela de indiferença ≈173,4; call a 1.020 (VPL ≈ +84,10/título). 2ª tentativa: berk 25.7, 25.8(a)(b), 25.9, 24.11; 24.12 e 25.3 em marcos. Erros: bancarios p.53 'factoring' descreve agências de fomento (factoring/vendor/compror por conhecimento próprio, sinalizados), pp.67/69 arrendador×arrendatária, p.66 truncada; berk Tab.24.3 vencimento × capa. Revisor: 'Pampa' repete o nome da 5.6 (Mineração Pampa)."
+      "notes": "Fluência: Transportadora Pampa (frota R$600 mil, IR 34%, dívida 14%, leasing 180/ano × 5): VPL do leasing a 9,24% ≈ −16,9 mil (conferido pelo builder), TIR após IR ≈10,33%, empréstimo equivalente ≈616,9, parcela de indiferença ≈173,4; call a 1.020 (VPL ≈ +84,10/título). 2ª tentativa: berk 25.7, 25.8(a)(b), 25.9, 24.11; 24.12 e 25.3 em marcos. Erros: bancarios p.53 'factoring' descreve agências de fomento (factoring/vendor/compror por conhecimento próprio, sinalizados), pp.67/69 arrendador×arrendatária, p.66 truncada; berk Tab.24.3 vencimento × capa. Revisor: 'Pampa' repete o nome da 5.6 (Mineração Jequitibá). Revisão 2026-12-17: fluência (d) reescrita (VPL do refinanciamento +84,10 e título não chamável 1.124,10 → opção ≈104,10), 2ª tentativa só 24.11, aviso de unidade longa (contradição núcleo/opcional sobre non-tax lease resolvida pelo builder); diff check pass."
     },
     {
       "id": "5.5",
       "title": "Securitização e a crise de 2008",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: pool R$200 mi (sênior 150, mezanino 30, subordinada 20), cascata em 3 cenários (4,8/23,4/56); dois mundos com default médio 8% (perda esperada sub 9,6×6,32, mez 0×3,0, sênior 0×0,28); pré-pagamento mês 18: 150 PSA CPR 5,4%, SMM 0,4615% (conferido pelo builder), R$552.922; 300 PSA R$1.135.570. 2ª tentativa: hull 8.16, 8.18-8.20. Erros: bkm p.52 ignora recuperação no 70/30; produtos p.11 NINJA 'sem garantias'. FIDC/CVM 175 fora do material."
+      "notes": "Fluência: pool R$200 mi (sênior 150, mezanino 30, subordinada 20), cascata em 3 cenários (4,8/23,4/56); dois mundos com default médio 8% (perda esperada sub 9,6×6,32, mez 0×3,0, sênior 0×0,28); pré-pagamento mês 18: 150 PSA CPR 5,4%, SMM 0,4615% (conferido pelo builder), R$552.922; 300 PSA R$1.135.570. 2ª tentativa: hull 8.16, 8.18-8.20. Erros: bkm p.52 ignora recuperação no 70/30; produtos p.11 NINJA 'sem garantias'. FIDC/CVM 175 fora do material. Revisão 2026-12-17: aviso de unidade longa; diff check pass."
     },
     {
       "id": "5.6",
       "title": "Risco de crédito e derivativos de crédito",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: Mineração Pampa — spreads 90/140 pb, R 35%: λ̄ 1,385%/2,154%, Q(4) 8,25%, taxa anos 3-4 2,92% (conferido pelo builder); CDS 3 anos λ 2,4%, r 4%: ≈159 pb; spread a 180 pb vale ≈R$0,56 mi ao comprador; neutra × histórica. 2ª tentativa: pool hull 24.x/25.x sem cópula/CDO. Extrato: p.617 '10 4 pb' = 10 pb, sinais de menos perdidos. Tab.24.5, 24.26, 25.21-23, 25.28-31 fora (CreditMetrics/cópula)."
+      "notes": "Fluência: Mineração Jequitibá — spreads 90/140 pb, R 35%: λ̄ 1,385%/2,154%, Q(4) 8,25%, taxa anos 3-4 2,92% (conferido pelo builder); CDS 3 anos λ 2,4%, r 4%: ≈159 pb; spread a 180 pb vale ≈R$0,56 mi ao comprador; neutra × histórica. 2ª tentativa: pool hull 24.x/25.x sem cópula/CDO. Extrato: p.617 '10 4 pb' = 10 pb, sinais de menos perdidos. Tab.24.5, 24.26, 25.21-23, 25.28-31 fora (CreditMetrics/cópula). Revisão 2026-12-17: caso renomeado (Jequitibá, renomeação completada pelo builder), Tabela 24.3 citada, (c) aceita 0,55-0,56, aviso de unidade longa com as pernas do CDS no núcleo; diff check pass."
     },
     {
       "id": "5.7",
