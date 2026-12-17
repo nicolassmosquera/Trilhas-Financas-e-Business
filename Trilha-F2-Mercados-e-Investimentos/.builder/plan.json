@@ -496,9 +496,9 @@
     {
       "id": "6.5",
       "title": "Seguros e título de capitalização",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita 2026-12-17. Fluência: Teodoro, necessidade de seguro de vida ≈R$ 393 mil; temporário R$ 400 mil a R$ 1.300/ano (perda esperada 800, sinistralidade 61,5%); capitalização 36 × 150, resgate 4.700, ≈ −0,79% a.m. contra CDB 0,75% a.m. (6.173). Conferido pelo builder (convenção de fim de mês). Parâmetros de capitalização de 2000 marcados confirmar. bancarios p.72 também citado pela 6.1 (a 6.1 deve só apontar para a 6.5)."
     },
     {
       "id": "6.6",

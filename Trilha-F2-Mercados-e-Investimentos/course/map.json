@@ -1198,10 +1198,17 @@
       "title": "Seguros e título de capitalização",
       "kind": "lesson",
       "module": "6",
-      "milestones": [],
+      "milestones": [
+        "risco-e-premio",
+        "absorver-ou-segurar",
+        "vida-e-dependentes",
+        "auto-e-residencial",
+        "capitalizacao"
+      ],
       "fluency": true,
       "sources": [
-        "bancarios pp.39-52",
+        "bancarios pp.39-50",
+        "bancarios p.72",
         "conhecimento do tutor"
       ],
       "covers": "Seguro de vida, auto e residencial como decisão de risco; por que capitalização costuma ser ruim"
