@@ -1356,7 +1356,13 @@
       "title": "Valuation entre países",
       "kind": "lesson",
       "module": "8",
-      "milestones": [],
+      "milestones": [
+        "consistencia-monetaria",
+        "metodos-spot-e-termo",
+        "custo-de-capital-global-e-local",
+        "wacc-domestico-ou-estrangeiro",
+        "risco-cambial-e-risco-pais"
+      ],
       "fluency": true,
       "sources": [
         "mck pp.527-544"
