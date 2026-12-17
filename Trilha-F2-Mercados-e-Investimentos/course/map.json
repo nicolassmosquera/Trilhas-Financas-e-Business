@@ -1336,10 +1336,18 @@
       "title": "Capital-light, retorno alternativo e inflação",
       "kind": "lesson",
       "module": "8",
-      "milestones": [],
+      "milestones": [
+        "capitalizar-investimentos",
+        "capital-leve-e-lucro-economico",
+        "roic-ou-cfroi",
+        "inflacao-e-valor",
+        "projecao-real-e-nominal"
+      ],
       "fluency": true,
       "sources": [
-        "mck pp.487-526"
+        "mck pp.487-501",
+        "mck pp.503-511",
+        "mck pp.513-526"
       ],
       "covers": "Empresas de pouco capital, CFROI e afins, inflação no modelo"
     },
