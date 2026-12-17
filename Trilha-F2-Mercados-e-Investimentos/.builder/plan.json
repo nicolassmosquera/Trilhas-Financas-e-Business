@@ -55,7 +55,7 @@
       "dam-iv cap.21 questões 1-6 (pp.627-629)": "5.8 (segunda tentativa)",
       "berk cap.29 probs. 1-20 (pp.1016-1017)": "5.11 (10, 16, 19, 20 na segunda tentativa)",
       "berk cap.28 probs. 1-18 (pp.991-993)": "5.10 (14 fluência; 15, 18, 16 segunda tentativa; 12, 13, 17 prática; 9 fora dos marcos)",
-      "bkm cap.28 (pp.1014-1015)": "6.6 (probs. 1-2 em marcos; 3-4 e CFA livres)"
+      "bkm cap.28 (pp.1014-1015)": "6.6 (prob. 2 no corpo da conversa; 1, 3-4 e CFA livres)"
     },
     "languages": [
       "pt",
@@ -490,23 +490,23 @@
     {
       "id": "6.4",
       "title": "Previdência: PGBL × VGBL",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Escrita 2026-12-17. Fluência: Letícia, R$ 24 mil/ano por 10 anos, resgate no ano 20; PGBL com restituição reaplicada ≈1.104.365 > Tesouro ≈936.557 > VGBL ≈870.812 (sem reaplicar: PGBL ≈846.812). Conferido pelo builder; a restituição é reaplicada no mesmo momento do aporte (simplificação: na prática chega no ano seguinte, ≈1.082.261). Quase tudo fora do material (bancarios de 2008), marcado confirmar."
+      "notes": "Escrita 2026-12-17. Fluência: Letícia, R$ 24 mil/ano por 10 anos, resgate no ano 20; PGBL com restituição reaplicada ≈1.104.365 > Tesouro ≈936.557 > VGBL ≈870.812 (sem reaplicar: PGBL ≈846.812). Conferido pelo builder; a restituição é reaplicada no mesmo momento do aporte (simplificação: na prática chega no ano seguinte, ≈1.082.261). Quase tudo fora do material (bancarios de 2008), marcado confirmar. Revisão 2026-12-17: regras dadas no enunciado, restituição atrasada aceita (1.082.261), restituição gasta como consumo, aviso de unidade longa, IOF VGBL confirmar; vazamento do desembolso de (c) no Background retirado pelo builder; diff check pass."
     },
     {
       "id": "6.5",
       "title": "Seguros e título de capitalização",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Escrita 2026-12-17. Fluência: Teodoro, necessidade de seguro de vida ≈R$ 393 mil; temporário R$ 400 mil a R$ 1.300/ano (perda esperada 800, sinistralidade 61,5%); capitalização 36 × 150, resgate 4.700, ≈ −0,79% a.m. contra CDB 0,75% a.m. (6.173). Conferido pelo builder (convenção de fim de mês). Parâmetros de capitalização de 2000 marcados confirmar. bancarios p.72 também citado pela 6.1 (a 6.1 deve só apontar para a 6.5)."
+      "notes": "Escrita 2026-12-17. Fluência: Teodoro, necessidade de seguro de vida ≈R$ 393 mil; temporário R$ 400 mil a R$ 1.300/ano (perda esperada 800, sinistralidade 61,5%); capitalização 36 × 150, resgate 4.700, ≈ −0,79% a.m. contra CDB 0,75% a.m. (6.173). Conferido pelo builder (convenção de fim de mês). Parâmetros de capitalização de 2000 marcados confirmar. bancarios p.72 também citado pela 6.1 (a 6.1 deve só apontar para a 6.5). Revisão 2026-12-17: capitalização 70/20/10 conforme fonte (TIR com sorteio −0,54% a.m.), sorteio 10× só muda variância, (c) com fim de mês, resgate 6.155, uma pergunta por marco (ajuste final do builder), DPVAT/SPVAT confirmar, aviso de unidade longa; diff check pass."
     },
     {
       "id": "6.6",
       "title": "Perfil do investidor e alocação por objetivo",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Escrita 2026-12-17. Fluência: Otávio, R$ 200 mil, reserva 30.000, entrada VP 69.497, sobra 100.503, y* 41,7% (41.876), rebalanceamento 40/60 com faixa ±5 (P +32%, livre +6% → 45,4%, R$ 6.271), conferido pelo builder. Erro do cpa10 p.43 (LFT × LTN) corrigido no skill. BKM cap.28 probs. 1-2 em marcos."
+      "notes": "Escrita 2026-12-17. Fluência: Otávio, R$ 200 mil, reserva 30.000, entrada VP 69.497, sobra 100.503, y* 41,7% (41.876), rebalanceamento 40/60 com faixa ±5 (P +32%, livre +6% → 45,4%, R$ 6.271), conferido pelo builder. Erro do cpa10 p.43 (LFT × LTN) corrigido no skill. BKM cap.28 probs. 1-2 em marcos. Revisão 2026-12-17: limite de 30% sobre a parcela da aposentadoria (teto 30.151), uma pergunta por marco, só o prob. 2 do BKM cap.28, aviso de unidade longa; diff check pass."
     },
     {
       "id": "P6",
