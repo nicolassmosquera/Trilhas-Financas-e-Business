@@ -1,5 +1,5 @@
 {
-  "phase": "writing",
+  "phase": "finalized",
   "updated_at": "2026-12-16T23:43:20.976Z",
   "creator_source_dir": "/home/nicolas-mosquera/Trilhas-Financas-e-Business (PDFs em materials/raw/; extrações em ../_extracoes/Trilha-F2-Mercados-e-Investimentos)",
   "decisions": {
@@ -81,7 +81,7 @@
       "model": "sonnet",
       "effort": null
     },
-    "animations": "where-motion-helps, decidido na fase 7; candidatas ◐ na ementa.",
+    "animations": "where-motion-helps; adiado (2026-12-17, Matheus): curso finalizado sem animações; reabrir com mode build para animar (fase 7). Nenhuma unidade com visuals no mapa ainda.",
     "audience_and_scope": "Estudante do ITA que fez a F1. Não repetir a F1 (lista em .builder/work/herdado-da-F1.md).",
     "other": [
       "2026-12-16: Nicolas pediu lotes de 6 redatores simultâneos (acima do limite de 3 do guia), só escrita; revisão depois.",
@@ -594,5 +594,6 @@
     "3.11 é densa (6 marcos cobrindo cap.25 e 26 do BKM); candidata a divisão se o criador quiser.",
     "5.1 e 5.2 são densas (5.2: gatto pp.128-246 + fab, 6 marcos). Decisão do builder (2026-12-17): manter unidades e mapa, com aviso de ritmo e núcleo/opcional no background; candidatas a divisão se o criador quiser."
   ],
-  "log": []
+  "log": [],
+  "finalized_at": "2026-12-17T14:28:28.678Z"
 }
