@@ -106,23 +106,23 @@
     {
       "id": "1.1",
       "title": "O que o sistema financeiro faz e quem é quem",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: Embalagens Aurora S.A., empréstimo bancário × debêntures, e três episódios a atribuir a órgão normativo/supervisor. top-cvm p.37 transcrita da imagem. Corrigidos no skill: Lei 6.385 chamada de 'Lei da S.A.', remissão de inciso, CPA-10 (corretoras/CVM, compulsório/CMN, 'um CNPJ por carteira'), BCB autônomo (LC 179/2021). Revisor: 'Aurora' também é o nome do caso da 1.4 — trocar um dos dois."
+      "notes": "Fluência: Embalagens Aurora S.A., empréstimo bancário × debêntures, e três episódios a atribuir a órgão normativo/supervisor. top-cvm p.37 transcrita da imagem. Corrigidos no skill: Lei 6.385 chamada de 'Lei da S.A.', remissão de inciso, CPA-10 (corretoras/CVM, compulsório/CMN, 'um CNPJ por carteira'), BCB autônomo (LC 179/2021). Revisor: 'Aurora' também é o nome do caso da 1.4 — trocar um dos dois. Revisão 2026-12-17: caso renomeado para Embalagens Boreal (1.6 → fundo Jatobá, 2.1 → Siderúrgica Itacolomi); diff check pass."
     },
     {
       "id": "1.2",
       "title": "Inflação, Selic e o mecanismo de transmissão",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: nota de analista pré-Copom (IPCA 6,2%, expectativa 5%, Selic 12%; Fisher, choque de custos, decisão, canais, preço de prefixado 12%→14%) — revisor: checar se a tarefa não está grande demais. Blanchard cap.4 = pp.96-115. Fora do material, sinalizado: meta contínua, compromissadas, Selic atual."
+      "notes": "Fluência: nota de analista pré-Copom (IPCA 6,2%, expectativa 5%, Selic 12%; Fisher, choque de custos, decisão, canais, preço de prefixado 12%→14%) — revisor: checar se a tarefa não está grande demais. Blanchard cap.4 = pp.96-115. Fora do material, sinalizado: meta contínua, compromissadas, Selic atual. Revisão 2026-12-17: item (d) da fluência removido (repetia o zero cupom da aula; tarefa grande demais); diff check pass."
     },
     {
       "id": "1.3",
       "title": "Política fiscal, PIB e a curva de juros",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: macro Q3 (p.21), perpetuidade 10%→12%. Q4 usado em marco; Q1 reserva de 2ª tentativa; Q2, Q5 prática opcional. Blanchard cap.14 = pp.340-348. Corrigidos no skill: gabarito do Q5 e o 'quase 18%' da p.19 (exato −16,5%). r>g e primário sinalizados como fora do material."
+      "notes": "Fluência: macro Q3 (p.21), perpetuidade 10%→12%. Q4 usado em marco; Q1 reserva de 2ª tentativa; Q2, Q5 prática opcional. Blanchard cap.14 = pp.340-348. Corrigidos no skill: gabarito do Q5 e o 'quase 18%' da p.19 (exato −16,5%). r>g e primário sinalizados como fora do material. Revisão 2026-12-17: Sources alinhada à alocação; aviso da p.19 cobre a perpetuidade D_mod=10; diff check pass."
     },
     {
       "id": "1.4",
