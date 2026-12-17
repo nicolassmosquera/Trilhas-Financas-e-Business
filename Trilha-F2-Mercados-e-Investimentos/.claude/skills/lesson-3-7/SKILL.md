@@ -20,7 +20,7 @@ Fluência: sim — um estudo de evento novo, com cálculo e interpretação, fei
 - [berk pp.487-493] — second angle (13.6): tamanho, valor, momentum como alphas positivos; as duas conclusões (oportunidade ignorada x risco que o CAPM não captura) e as três razões pelas quais a carteira de mercado pode não ser eficiente (proxy, vieses comportamentais, preferências e riqueza não negociável).
 - [dam-iv pp.130-134] — second angle (Damodaran cap. 6): definição de mercado eficiente (preço é estimativa não viesada do valor), o que a eficiência não implica, condições necessárias, proposições sobre onde procurar ineficiências.
 - [dam-iv pp.135-140] — como se desenha um teste (estudo de evento em 5 passos, estudo de portfólio, os "pecados capitais" dos testes); [dam-iv pp.169-172] — gestores de dinheiro e problemas.
-- [berk pp.503-505] e [bkm pp.404-409] — problemas desta aula (os problemas do cap. 11 do BKM e os de eficiência do cap. 13 do Berk pertencem a esta unidade; os de vieses do cap. 13 do Berk vão para a 3.8).
+- [berk pp.503-505] e [bkm pp.404-409] — problemas desta aula (os problemas do cap. 11 do BKM pertencem a esta unidade; do cap. 13 do Berk, são desta unidade os 1-7, de "Competition and Capital Markets" e "Information and Rational Expectations", e os 14 em diante; os 8-13, de vieses, são da 3.8).
 
 O extract de bkm p.399 (Tabela 11.1) tem o cabeçalho colado; a leitura correta está no Background. Nenhuma página foi lida visualmente para esta unidade.
 

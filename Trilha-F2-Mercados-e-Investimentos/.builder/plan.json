@@ -50,7 +50,8 @@
       "hull caps.13, 15, 17, 19": "a aula que cita o capítulo (13→4.7, 15/17→4.8, 19→4.9)",
       "gatto pp.327-329 (memos VCC/HCA)": "P5",
       "berk cap.23 (pp.839-868)": "5.9",
-      "berk caps.24-25 (pp.869-917)": "5.4"
+      "berk caps.24-25 (pp.869-917)": "5.4",
+      "berk cap.13 (pp.503-505)": "3.7: 1-7 e 14 em diante; 3.8: 8-13"
     },
     "languages": [
       "pt",
@@ -247,30 +248,30 @@
     {
       "id": "3.6",
       "title": "APT e modelos multifatoriais",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: dois fatores, carteira Z bem diversificada, retorno de equilíbrio 6,8%, arbitragem com pesos 1,2/−0,5/0,3 (R$24 mil sobre R$2 mi). Probs. cap.10 1, 5, 10, 18 e cap.13 12 usados em marcos. Corrigidos: bkm p.358 '−0,51'→'−0,051' (soma 0,71); referências cruzadas erradas nas pp.360-361. NEFIN/Brasil sinalizado fora do material."
+      "notes": "Fluência: dois fatores, carteira Z bem diversificada, retorno de equilíbrio 6,8%, arbitragem com pesos 1,2/−0,5/0,3 (R$24 mil sobre R$2 mi). Probs. cap.10 1, 5, 10, 18 e cap.13 12 usados em marcos. Corrigidos: bkm p.358 '−0,51'→'−0,051' (soma 0,71); referências cruzadas erradas nas pp.360-361. NEFIN/Brasil sinalizado fora do material. Revisão 2026-12-17: pass."
     },
     {
       "id": "3.7",
       "title": "Eficiência de mercado",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: estudo de evento com Arcos e Brisa (AR e CAR pelo modelo de mercado, semiforte × deriva pós-anúncio, 3 razões contra 'ineficiência explorável'). 2ª tentativa: BKM cap.11 probs. 18, 20, 21. Extract: Tab. 11.1 (p.399) com cabeçalho colado; probs. 13c e CFA 1-7 (pp.404-407) com numeração embaralhada. A 'errata' dos 'dois' vencedores de moedas é arredondamento (≈1,5), não erro."
+      "notes": "Fluência: estudo de evento com Arcos e Brisa (AR e CAR pelo modelo de mercado, semiforte × deriva pós-anúncio, 3 razões contra 'ineficiência explorável'). 2ª tentativa: BKM cap.11 probs. 18, 20, 21. Extract: Tab. 11.1 (p.399) com cabeçalho colado; probs. 13c e CFA 1-7 (pp.404-407) com numeração embaralhada. A 'errata' dos 'dois' vencedores de moedas é arredondamento (≈1,5), não erro. Revisão 2026-12-17: alocação do Berk cap.13 explicitada; diff check pass."
     },
     {
       "id": "3.8",
       "title": "Finanças comportamentais",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência em 3 partes: diagnosticar 4 falas (disposição, contabilidade mental, excesso de confiança, manada); desconto de 25% de holding e limites à arbitragem; crítica de data mining em 60 regras de média móvel. Munger só pp.523-526 e 573-575. Errata: BKM Ex.12.3 'million' deveria ser 'billion'."
+      "notes": "Fluência em 3 partes: diagnosticar 4 falas (disposição, contabilidade mental, excesso de confiança, manada); desconto de 25% de holding e limites à arbitragem; crítica de data mining em 60 regras de média móvel. Munger só pp.523-526 e 573-575. Errata: BKM Ex.12.3 'million' deveria ser 'billion'. Revisão 2026-12-17: caso dos Equívocos trocado (vazava a fala 1 da Marina); custo da contabilidade mental no gabarito; diff check pass."
     },
     {
       "id": "3.9",
       "title": "Analisar ações como investidor",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: tese de uma página sobre a 'Cerrado Ferrovias' (Gordon com g=ROE·b, valor sem crescimento, PVGO −3,57, g implícito 8,44% no preço de R$36, sensibilidade a k, gatilhos). Cita top-cvm pp.126-127 (ON × PN). Revisor: tributação de dividendos está como 'conferir' — a reforma do IR de 2025 (Lei 15.270, retenção de 10% acima de R$50 mil/mês desde 2026) deve entrar, sinalizada."
+      "notes": "Fluência: tese de uma página sobre a 'Cerrado Ferrovias' (Gordon com g=ROE·b, valor sem crescimento, PVGO −3,57, g implícito 8,44% no preço de R$36, sensibilidade a k, gatilhos). Cita top-cvm pp.126-127 (ON × PN).  Revisão 2026-12-17: uma só Prediction; Lei 15.270/2025 sinalizada; frase do b>100% explicitada; diff check pass."
     },
     {
       "id": "3.10",
