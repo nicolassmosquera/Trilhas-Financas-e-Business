@@ -97,7 +97,7 @@ Segunda tentativa (se o aluno quiser ou for reprovado): outro problema desta uni
 
 ## Out of scope
 
-Gregas além do N(d1) como delta mencionado de passagem, hedge dinâmico, rebalanceamento e a sensibilidade do preço a σ, r e T (Berk 18 e 17b-c ficam para a 4.9); árvores binomiais (4.7); sorriso de volatilidade e opções sobre futuros (Hull caps. 18 e 20, fora do recorte); opção como capital da empresa endividada (Berk 21.5, módulo 5); opções reais (4.10); VaR (4.11). Se o aluno perguntar "por que o modelo erra na crise", estacione: diga só que σ e r constantes e saltos são limites, e que o sorriso é o jeito de o mercado remendá-lo.
+Gregas além do N(d1) como delta mencionado de passagem, hedge dinâmico, rebalanceamento e a sensibilidade do preço a σ, r e T (Berk 18 e 17b-c ficam sem uso; o tema é da 4.9); árvores binomiais (4.7); sorriso de volatilidade e opções sobre futuros (Hull caps. 18 e 20, fora do recorte); opção como capital da empresa endividada (Berk 21.5, módulo 5); opções reais (4.10); VaR (4.11). Se o aluno perguntar "por que o modelo erra na crise", estacione: diga só que σ e r constantes e saltos são limites, e que o sorriso é o jeito de o mercado remendá-lo.
 
 ## Next
 
