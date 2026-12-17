@@ -463,9 +463,9 @@
     {
       "id": "P5",
       "title": "Prática — escrever um memo de crédito",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Escrita 2026-12-17. Aluno traz a emissora (decisão do criador). Fluência: (A) memo completo da emissora dos marcos, (B) choque novo do tutor (−25% EBITDA ou +300 bp CDI/IPCA) e teaser de uma segunda emissora feito sozinho; critérios só com os números colados. gatto pp.321-367."
+      "notes": "Escrita 2026-12-17. Aluno traz a emissora (decisão do criador). Fluência: (A) memo completo da emissora dos marcos, (B) choque novo do tutor (−25% EBITDA ou +300 bp CDI/IPCA) e teaser de uma segunda emissora feito sozinho; critérios só com os números colados. gatto pp.321-367. Revisão 2026-12-17: marco recomendacao-e-memo fecha só a recomendação (memo completo é a fluência A), fórmula da cobertura explícita; diff check pass."
     },
     {
       "id": "6.1",
