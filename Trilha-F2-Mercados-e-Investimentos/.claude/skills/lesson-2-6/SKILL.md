@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao final, o aluno lê o preço de um título de crédito privado como "taxa livre de risco + spread" e decompõe esse spread. Dado um conjunto de títulos (debênture comum, incentivada, título público, um high yield), ele (i) calcula spread absoluto, relativo e razão de yields, (ii) separa o que no spread é crédito, opcionalidade, liquidez, tributação e fatores técnicos, (iii) compara títulos com tributação diferente em base comparável (equivalente bruto ou líquido) e (iv) explica o que um rating diz e não diz, e por que o spread alarga na recessão e é muito maior no grau especulativo.
 
-Fluency: yes — uma tarefa de transferência julgada no fim.
+Fluência: sim — uma tarefa de transferência julgada no fim.
 
 ## Sources
 
@@ -69,7 +69,7 @@ Nenhuma página precisou de leitura visual. Os gráficos (Exhibits 2, 4 e 7 do F
 
 **A tarefa (caso novo, feito sozinho).** Entregue ao aluno este enunciado:
 
-> Hoje, um título público indexado ao IPCA (NTN-B) de 7 anos paga **IPCA + 7,2% a.a.** Uma empresa de energia, com rating AA(bra) e projeto de infraestrutura, emite duas debêntures de 7 anos: a **incentivada** (isenta de IR para pessoa física) paga **IPCA + 7,5%**; a **comum** (tributada pela alíquota de 15%, a de prazo acima de 720 dias) paga **IPCA + 9,6%**. Considere IPCA constante de **4,5% a.a.** e que o IR incide sobre todo o rendimento nominal (juros mais correção), pago ao fim, e que a NTN-B também paga 15% de IR.
+> Hoje, um título público indexado ao IPCA (NTN-B) de 7 anos paga **IPCA + 7,2% a.a.** Uma empresa de energia, com rating AA(bra) e projeto de infraestrutura, emite duas debêntures de 7 anos: a **incentivada** (isenta de IR para pessoa física) paga **IPCA + 7,5%**; a **comum** (tributada pela alíquota de 15%, a de prazo acima de 720 dias) paga **IPCA + 9,6%**. Considere IPCA constante de **4,5% a.a.** e que o IR de 15% é retido a cada ano sobre o rendimento nominal daquele ano (juros mais correção), o que equivale a descontar 15% da taxa nominal anual; a NTN-B também paga 15% de IR, da mesma forma.
 > (a) Calcule o spread bruto de cada debênture sobre a NTN-B, em bps, e diga qual parece pagar mais.
 > (b) Refaça o cálculo em base líquida de IR: a taxa real líquida de cada um dos três títulos e o spread líquido de cada debênture sobre a NTN-B.
 > (c) Para um investidor de 15% de alíquota, qual debênture é melhor para esse investidor e por quanto (em bps de spread líquido)? Que componentes do spread bruto explicam a diferença entre os dois spreads *brutos*?
@@ -95,4 +95,4 @@ Análise de crédito completa (Gatto, 4 Cs em profundidade, covenants, memo de c
 
 ## Next
 
-Unit 2.7 — Gestão de carteiras de renda fixa. Leave the learner with: "se o spread de crédito alarga antes da recessão e a marcação a mercado dói, como um gestor monta uma carteira de renda fixa que carrega crédito sem tomar esse sustos de uma vez?"
+Unit 2.7 — Gestão de carteiras de renda fixa. Deixe o aluno com: "se o spread de crédito alarga antes da recessão e a marcação a mercado dói, como um gestor monta uma carteira de renda fixa que carrega crédito sem tomar esse sustos de uma vez?"

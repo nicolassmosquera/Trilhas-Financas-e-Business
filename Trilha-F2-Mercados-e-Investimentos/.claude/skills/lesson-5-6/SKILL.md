@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao final, o aluno extrai a probabilidade de default de um spread de crédito (λ ≈ s/(1−R)), converte taxa de risco em probabilidades de sobrevivência e de default por ano, explica por que as probabilidades implícitas nos spreads são muito maiores que as históricas e qual das duas usar em cada tarefa, lê o modelo de Merton como uma opção de compra sobre os ativos, descreve um CDS e calcula seu spread de equilíbrio como o valor em que a perna de prêmio iguala a perna contingente, e marca um CDS a mercado quando o spread cotado muda.
 
-Fluency: yes — a transfer task judged at the end.
+Fluência: sim — uma tarefa de transferência julgada no fim.
 
 ## Sources
 
@@ -97,4 +97,4 @@ Correlação de default, cópula gaussiana, VaR de crédito, CreditMetrics [hull
 
 ## Next
 
-Unit 5.7 — Distressed: falência, subordinação e recuperação. Leave the learner with: nós usamos R como um número único, mas a recuperação real depende da fila de credores e do valor da empresa na falência; quem fica na frente da fila e quanto cada classe realmente recebe, e como se ganha dinheiro em situações de estresse?
+Unit 5.7 — Distressed: falência, subordinação e recuperação. Deixe o aluno com: nós usamos R como um número único, mas a recuperação real depende da fila de credores e do valor da empresa na falência; quem fica na frente da fila e quanto cada classe realmente recebe, e como se ganha dinheiro em situações de estresse?

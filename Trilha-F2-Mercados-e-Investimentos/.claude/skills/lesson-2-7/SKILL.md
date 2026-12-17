@@ -10,13 +10,13 @@ user-invocable: false
 
 Ao final, o aluno monta e mantém uma carteira de renda fixa para cumprir obrigações futuras, e decide quando outra estratégia serve melhor. Dado um passivo (um ou vários pagamentos) e uma curva, ele (i) explica por que a duration igual ao horizonte neutraliza o risco de preço contra o de reinvestimento, (ii) calcula a duration do passivo, acha os pesos de uma carteira imunizada, confere as condições (valor presente igual, duration igual, ativos mais dispersos que o passivo) e refaz os pesos depois que o tempo e as taxas mudam, (iii) monta um casamento de fluxos e diz quando ele vale mais que a imunização, (iv) classifica um movimento ativo (swaps de Homer e Liebowitz, riding the yield curve) e calcula o retorno esperado numa análise de horizonte, e (v) situa o IMA como benchmark da gestão passiva e ativa no Brasil.
 
-Fluency: yes — uma tarefa de transferência avaliada no fim.
+Fluência: sim — uma tarefa de transferência avaliada no fim.
 
 ## Sources
 
 - [bkm pp.556-567] — BKM cap. 16, seções 16.3 (gestão passiva: fundos de índice, imunização, casamento de fluxos, limites) e 16.4 (gestão ativa, swaps, análise de horizonte): principal para a intuição e os exemplos 16.4 a 16.6. O cap. 16 deste livro só tem as seções 16.1 a 16.4 (não existe 16.5; o pedido original citava 16.3-16.5, a matéria é toda de 16.3-16.4). A seção 16.1-16.2 (duration, convexidade) é da 2.5 e é pré-requisito.
 - [bkm p.568] — resumo do capítulo, pontos 4 a 8.
-- [bkm pp.569-570] — problemas do capítulo da 2.7: 6, 9, 12, 13, 14, 15, 20 (os demais são de duration e convexidade, da 2.5). Reservados: não resolva nenhum na aula; servem de segunda tentativa (ver Fluency) e de dever opcional.
+- [bkm pp.569-570] — problemas do capítulo da 2.7: 6, 9, 12, 13, 14, 15, 20 (1-5, 7, 8, 16 e 21-25 são da 2.5; 10, 11, 17, 18 e 19 ficam livres como prática extra). Reservados: não resolva nenhum na aula; servem de segunda tentativa (ver Fluency) e de dever opcional.
 - [fab pp.574-592] — Fabozzi cap. 19 (imunização e casamento de fluxos): principal para a teoria completa: imunização de um passivo, rebalanceamento, risco de imunização (barbell × bullet), imunização contingente, passivos múltiplos (as três condições) e casamento de fluxos.
 - [fab p.579] — leia com cuidado: a "duration" das Exhibits 6 e 8 é a duration modificada (ver Background).
 
@@ -108,4 +108,4 @@ Cálculo e propriedades da duration e da convexidade, preço de títulos com a c
 
 ## Next
 
-Unit P2 — Prática Fabozzi Workbook caps. 1-7. Leave the learner with: se você imunizou o passivo e o benchmark do cliente é um índice, quanto do seu desempenho vai ser explicado pela duration, e como saber, só olhando o resultado, se você acertou a decisão ou deu sorte com a curva?
+Unit P2 — Prática Fabozzi Workbook caps. 1-7. Deixe o aluno com: se você imunizou o passivo e o benchmark do cliente é um índice, quanto do seu desempenho vai ser explicado pela duration, e como saber, só olhando o resultado, se você acertou a decisão ou deu sorte com a curva?

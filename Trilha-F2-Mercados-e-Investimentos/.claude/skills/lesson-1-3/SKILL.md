@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao final, o aluno lê uma curva de juros como uma afirmação do mercado (o que ele espera da Selic e quanto cobra pelo risco de emprestar por mais tempo) e separa na inclinação o que é expectativa monetária do que é prêmio, inclusive o fiscal. Decompõe o PIB em C, I, G e NX e prevê, em um caso novo, que componente reage a uma mudança de juros, de gasto público ou de câmbio. Percorre a cadeia macro até o preço do ativo (choque fiscal ou monetário → taxa livre de risco de longo prazo → custo de capital k → valor presente) e explica por que ativos de fluxo distante sofrem mais. Usa essa cadeia para decidir, em um caso novo, o que ocorre com o preço de uma ação.
 
-Fluency: yes — um problema numérico com explicação (exercício do material de macro), feito sozinho no fim.
+Fluência: sim — um problema numérico com explicação (exercício do material de macro), feito sozinho no fim.
 
 ## Sources
 
@@ -97,4 +97,4 @@ Câmbio, balanço de pagamentos e carry trade (1.4); formalização da estrutura
 
 ## Next
 
-Unit 1.4 — Câmbio e o balanço de pagamentos. Leave the learner with: se o risco fiscal faz a curva longa subir, o que acontece com o dólar, e por que um país que paga juros altos ainda assim vê a moeda se desvalorizar numa crise?
+Unit 1.4 — Câmbio e o balanço de pagamentos. Deixe o aluno com: se o risco fiscal faz a curva longa subir, o que acontece com o dólar, e por que um país que paga juros altos ainda assim vê a moeda se desvalorizar numa crise?

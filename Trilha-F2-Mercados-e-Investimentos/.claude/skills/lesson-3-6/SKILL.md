@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao final, o aluno decompõe o retorno de uma ação em surpresas de fatores macro e ruído específico; mostra, com uma estratégia de investimento líquido zero, por que carteiras bem diversificadas com os mesmos betas precisam ter o mesmo retorno esperado; calcula o retorno de equilíbrio pela SML multifatorial e monta o arbitrador quando o preço está fora da linha; lê uma regressão Fama-French (betas, t, alfa) e explica por que o alfa não entra na previsão de retorno esperado; e explica o que os testes empíricos (Fama-MacBeth, crítica de Roll, prêmios de tamanho e valor, "zoológico de fatores") dizem e não dizem sobre o CAPM e a APT.
 
-Fluency: yes — uma tarefa de transferência julgada no final.
+Fluência: sim — uma tarefa de transferência julgada no final.
 
 ## Sources
 
@@ -110,4 +110,4 @@ Para uma segunda tentativa, escolha outro problema do espírito do BKM cap.10 qu
 
 ## Next
 
-Unit 3.7 — Eficiência de mercado. Leave the learner with: "Um fundo gera alfa positivo contra o CAPM, mas zero contra um modelo de quatro fatores. Isso é uma falha do mercado ou do modelo de risco, e o que seria preciso para distinguir as duas coisas?"
+Unit 3.7 — Eficiência de mercado. Deixe o aluno com: "Um fundo gera alfa positivo contra o CAPM, mas zero contra um modelo de quatro fatores. Isso é uma falha do mercado ou do modelo de risco, e o que seria preciso para distinguir as duas coisas?"

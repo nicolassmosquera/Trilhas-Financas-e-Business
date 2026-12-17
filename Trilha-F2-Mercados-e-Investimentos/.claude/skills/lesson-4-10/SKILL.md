@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao final, o aluno reconhece a opção embutida numa decisão de investimento (esperar, expandir, abandonar), a mapeia nos cinco parâmetros de uma opção financeira (S, K, T, σ e o "dividendo" perdido ao esperar), avalia-a numa árvore de um passo por replicação ou probabilidade neutra ao risco (descontando à taxa livre de risco, nunca ao custo de capital do projeto), e diz, num caso novo, se o VPL tradicional subestima o projeto, em quanto e se o certo é investir já, esperar ou rejeitar. Também sabe dizer quando o argumento "tem opção" não se sustenta (testes de Damodaran) e quando basta uma árvore de decisão em vez de um modelo de opções.
 
-Fluency: yes — a transfer task judged at the end.
+Fluência: sim — uma tarefa de transferência julgada no fim.
 
 ## Sources
 
@@ -100,4 +100,4 @@ Black-Scholes e a árvore em si (4.7-4.8), gregas e hedge de uma carteira de op�
 
 ## Next
 
-Unit 4.11 — Value at risk e gestão de risco na empresa. Leave the learner with: a opção real vale porque a empresa pode reagir à incerteza; e a incerteza que pode quebrá-la antes de reagir? Como se resume em um número a pior perda plausível de uma carteira ou de uma empresa num horizonte, e o que esse número não diz?
+Unit 4.11 — Value at risk e gestão de risco na empresa. Deixe o aluno com: a opção real vale porque a empresa pode reagir à incerteza; e a incerteza que pode quebrá-la antes de reagir? Como se resume em um número a pior perda plausível de uma carteira ou de uma empresa num horizonte, e o que esse número não diz?

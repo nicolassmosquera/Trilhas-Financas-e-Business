@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao final, o aluno resolve questões de múltipla escolha no estilo CPA-10 sobre o sistema financeiro, a macro que move os preços, risco, ética e fundos: escolhe a alternativa, **justifica por que cada uma das outras está errada** (ou o que mudaria a pergunta) e reconhece quando o gabarito da apostila ficou defasado pela regulação. Não é uma aula nova: é treino de transferência das unidades 1.1 a 1.6. A CPA-10 premia quem separa conceitos vizinhos (CMN x Bacen x CVM x Anbima; risco de mercado x de liquidez; administrador x gestor x distribuidor); a prática treina essa separação.
 
-Fluency: yes — um item da CPA-10 resolvido sem ajuda, com justificativa.
+Fluência: sim — um item da CPA-10 resolvido sem ajuda, com justificativa.
 
 ## Sources
 

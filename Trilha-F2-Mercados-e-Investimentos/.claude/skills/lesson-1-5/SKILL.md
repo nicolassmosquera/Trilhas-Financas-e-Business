@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao fim da unidade o aluno segue uma ordem de compra de ações do clique no home broker até as ações na sua conta de custódia, e sabe dizer em cada etapa quem faz o quê. Ele distingue oferta primária de secundária e mercado primário de secundário (para onde vai o dinheiro), distingue bolsa de balcão organizado pelos critérios da norma, escolhe o tipo de ordem adequado a uma intenção e prevê como uma ordem é executada contra um livro de ofertas, soma os custos explícitos e implícitos de uma operação e calcula, numa compra a margem ou numa venda a descoberto, margem percentual, preço de margin call e retorno alavancado.
 
-Fluency: yes — um problema de margem do BKM e um cenário brasileiro de ordem, execução e liquidação, julgados no fim.
+Fluência: sim — um problema de margem do BKM e um cenário brasileiro de ordem, execução e liquidação, julgados no fim.
 
 ## Sources
 
@@ -111,4 +111,4 @@ Bookbuilding, precificação, underpricing, estabilização, SPAC e custo total 
 
 ## Next
 
-Unit 1.6 — Fundos de investimento. Leave the learner with: "se você pode comprar ações por conta própria, com custos de corretagem baixos, por que alguém entrega o dinheiro a um fundo e paga taxa de administração? O que o fundo tem que você não tem, e o que ele cobra por isso?"
+Unit 1.6 — Fundos de investimento. Deixe o aluno com: "se você pode comprar ações por conta própria, com custos de corretagem baixos, por que alguém entrega o dinheiro a um fundo e paga taxa de administração? O que o fundo tem que você não tem, e o que ele cobra por isso?"

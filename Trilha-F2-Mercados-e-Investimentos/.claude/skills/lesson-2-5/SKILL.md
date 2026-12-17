@@ -10,13 +10,13 @@ user-invocable: false
 
 Ao final, o aluno mede o risco de juros de um título e de uma carteira de renda fixa: calcula a duration de Macaulay de um fluxo, converte em duration modificada, estima a variação de preço por ΔP/P ≈ −D*·Δy com e sem o ajuste de convexidade, compara com a reprecificação completa e diz de que lado e por quê a estimativa erra; distingue duration modificada de efetiva (títulos com opção embutida); e explica a marcação a mercado (MtM) × "na curva" e por que um título público longo, sem risco de crédito, perde valor marcado quando os juros sobem.
 
-Fluency: yes — a transfer task judged at the end.
+Fluência: sim — uma tarefa de transferência julgada no fim.
 
 ## Sources
 
 - [fab pp.190-217] — primary (Fabozzi, cap. 7 do CFA L1): reprecificação completa × duration/convexidade; propriedades de volatilidade de preço; duration como aproximação linear e a reta tangente; duration modificada × efetiva; Macaulay × modificada; interpretações da duration; duration de carteira; ajuste de convexidade; PVBP; volatilidade do yield. O capítulo não tem problemas de fim de capítulo (o workbook é da P2: não use).
 - [bkm pp.539-555] — seções 16.1 e 16.2 do BKM: as seis relações de Malkiel, derivação passo a passo da duration (tabelas e planilhas 16.1-16.3), cinco regras da duration, convexidade (eq. 16.5), títulos resgatáveis, duration efetiva, MBS. p.539-541: intuição e tabelas 16.1-16.2; p.542-543: Macaulay e a planilha; p.544-545: D* e Exemplo 16.1; p.545-548: regras 1-5 e Tabela 16.3; p.548-550: convexidade e Exemplo 16.2; p.551-553: convexidade desejável, callable, duration efetiva (Exemplo 16.3); p.553-555: MBS e CMO (leitura opcional). 16.3 em diante (imunização, gestão ativa) é da 2.7.
-- [bkm pp.569-573] — problemas de fim de capítulo do cap. 16. Pertencem a esta unidade os que se referem às seções 16.1-16.2: 1-5, 7, 8, 16, 21-25 e os CFA 1-3, 5a e 7 (os que citam imunização, 9, 11-15, 17, 19-20 e swaps vão para 2.7). Aqui servem só como pool de segunda tentativa (ver Fluency) e para o aluno treinar depois.
+- [bkm pp.569-573] — problemas de fim de capítulo do cap. 16. Pertencem a esta unidade os que se referem às seções 16.1-16.2: 1-5, 7, 8, 16, 21-25 e os CFA 1-3, 5a e 7 (os da 2.7 são 6, 9, 12-15 e 20; os demais, 10, 11, 17, 18 e 19, ficam livres como prática extra, sem uso em marco nem fluência). Aqui servem só como pool de segunda tentativa (ver Fluency) e para o aluno treinar depois.
 - [ps p.10] — o ângulo brasileiro: marcação a mercado × marcação na curva, em português.
 
 Nenhuma página foi lida visualmente: os extratos de fab pp.190-217, bkm pp.539-555 e ps p.10 estão coerentes. Nos extratos do fab, as figuras (Exhibits 5, 7-16, 18, 19) vêm como imagens sem texto; as tabelas dos Exhibits 1, 2, 4, 6 e 17 estão corretas. Em [fab p.195], a tabela do Exhibit 6 omite o sinal de "+" nas variações para queda de yield (8,98 é +8,98%).
@@ -106,4 +106,4 @@ Imunização, casamento de fluxos, estratégias passiva × ativa e swaps de tít
 
 ## Next
 
-Unit 2.6 — Crédito privado: spreads, debêntures, CRI/CRA e ratings. Leave the learner with: se um título público longo já oscila tanto só por causa de juros, o que muda quando o emissor é uma empresa e o preço também desconta o risco de calote, e como o spread de crédito entra no yield que a duration agora mede?
+Unit 2.6 — Crédito privado: spreads, debêntures, CRI/CRA e ratings. Deixe o aluno com: se um título público longo já oscila tanto só por causa de juros, o que muda quando o emissor é uma empresa e o preço também desconta o risco de calote, e como o spread de crédito entra no yield que a duration agora mede?

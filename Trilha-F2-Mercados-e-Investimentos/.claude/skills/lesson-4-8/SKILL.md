@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao final, o aluno apreça uma opção europeia sobre ação, índice ou moeda pela fórmula de Black-Scholes-Merton, à mão e com a normal acumulada; diz o que cada ingrediente (S, K, r, σ, T, e q ou r_f) faz e por que o retorno esperado da ação não entra; interpreta N(d2) como probabilidade de exercício no mundo neutro ao risco e distingue-a da probabilidade real; extrai a volatilidade implícita de um preço de mercado e lê o preço como "preço em volatilidade"; dimensiona um seguro de portfólio com puts de índice; e explica por que a opção é uma posição alavancada na ação (o portfólio replicante), com beta maior que o da ação.
 
-Fluency: yes — a transfer task judged at the end.
+Fluência: sim — uma tarefa de transferência julgada no fim.
 
 ## Sources
 
@@ -101,4 +101,4 @@ Gregas além do N(d1) como delta mencionado de passagem, hedge dinâmico, rebala
 
 ## Next
 
-Unit 4.9 — Gregas e gestão de uma carteira de opções. Leave the learner with: se N(d1) diz quantas ações replicam a call hoje, o que acontece com esse número amanhã, quando o preço da ação, a volatilidade e o tempo mudam, e quanto custa manter a posição sem risco?
+Unit 4.9 — Gregas e gestão de uma carteira de opções. Deixe o aluno com: se N(d1) diz quantas ações replicam a call hoje, o que acontece com esse número amanhã, quando o preço da ação, a volatilidade e o tempo mudam, e quanto custa manter a posição sem risco?

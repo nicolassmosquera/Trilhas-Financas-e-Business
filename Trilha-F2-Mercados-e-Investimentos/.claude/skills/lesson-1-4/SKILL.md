@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao fim da unidade o aluno consegue: (1) ler uma cotação de câmbio e dizer quem compra e vende divisas no Brasil e por quê; (2) usar a identidade do balanço de pagamentos (conta corrente × conta financeira) para explicar por que um país com déficit externo precisa de fluxo de capital; (3) derivar o câmbio a termo pela paridade coberta de juros por arbitragem e dizer por que o termo **não** é uma previsão do dólar; (4) distinguir paridade coberta de descoberta e dizer onde mora o risco cambial; (5) montar a cobertura de uma empresa em dois passos, primeiro o hedge natural (casar moedas de receita e custo/dívida) e só depois o financeiro (termo), numa situação nova.
 
-Fluency: yes — um problema novo de empresa brasileira com exposição em dólar, julgado no fim.
+Fluência: sim — um problema novo de empresa brasileira com exposição em dólar, julgado no fim.
 
 ## Sources
 
@@ -111,4 +111,4 @@ Mecânica de futuros e termos da B3, margem, ajuste diário, precificação por 
 
 ## Next
 
-Unit 1.5 — Do pedido ao pregão: ofertas, bolsa, balcão e ordens. Leave the learner with: se o estrangeiro que compra um título do Tesouro precisa antes comprar reais, **por qual caminho o pedido dele chega ao mercado, quem o executa e onde ele fica custodiado?**
+Unit 1.5 — Do pedido ao pregão: ofertas, bolsa, balcão e ordens. Deixe o aluno com: se o estrangeiro que compra um título do Tesouro precisa antes comprar reais, **por qual caminho o pedido dele chega ao mercado, quem o executa e onde ele fica custodiado?**

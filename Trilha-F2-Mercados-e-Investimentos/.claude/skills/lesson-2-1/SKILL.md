@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao final, o aluno lê a descrição de um título de dívida que nunca viu e a decompõe em suas peças: emissor, prazo, valor de face, fórmula do cupom (fixo, flutuante, indexado), cronograma de amortização e opções embutidas (e de quem é cada opção). Dessa decomposição ele deduz, caso a caso, quais riscos o investidor carrega (juros, reinvestimento, chamada, crédito, liquidez, inflação, câmbio...) e em que direção o preço se move quando algo muda. O foco é estrutural e qualitativo: sem fórmula de preço (isso é a 2.3), só a intuição de que preço e taxa andam em sentidos opostos.
 
-Fluency: yes — uma tarefa de transferência, julgada no final.
+Fluência: sim — uma tarefa de transferência, julgada no final.
 
 ## Sources
 
@@ -104,4 +104,4 @@ Precificação, yield to maturity, spot e forward (2.3); curva de juros e estrut
 
 ## Next
 
-Unit 2.2 — Renda fixa no Brasil: Tesouro Direto, bancários e o FGC. Leave the learner with: "agora que você sabe ler um título pelas peças, em que peça cada título do Tesouro (LTN, LFT, NTN-B, NTN-F) e cada título bancário se encaixa, e por que um CDB de 120% do CDI e uma NTN-B com cupom real são riscos diferentes?"
+Unit 2.2 — Renda fixa no Brasil: Tesouro Direto, bancários e o FGC. Deixe o aluno com: "agora que você sabe ler um título pelas peças, em que peça cada título do Tesouro (LTN, LFT, NTN-B, NTN-F) e cada título bancário se encaixa, e por que um CDB de 120% do CDI e uma NTN-B com cupom real são riscos diferentes?"

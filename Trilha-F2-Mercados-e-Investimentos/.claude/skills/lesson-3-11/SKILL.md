@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao fim da aula o aluno consegue: (1) explicar, com números, por que a carteira de um brasileiro que só tem Brasil está longe da carteira de mercado e o que a diversificação internacional compra (e o que ela não compra numa crise); (2) calcular o retorno em reais de um ativo estrangeiro (um BDR, um ETF internacional) a partir do retorno na moeda local e da variação do câmbio, e dizer quando um hedge cambial elimina o risco e quando só reduz; (3) decompor o desempenho de uma carteira internacional em seleção de moeda, de país e de ativos contra um benchmark; (4) descrever o que é um hedge fund e um fundo de private equity, por que o alfa que eles mostram precisa de desconto (liquidez, viés de sobrevivência, caudas, taxas com natureza de opção) e fazer as contas básicas de um VC (diluição) e de um LBO (alavancagem); (5) situar BDRs, FIIs, FIPs e multimercados no mapa dos alternativos no Brasil.
 
-Fluency: yes — uma atribuição de desempenho internacional (problema do BKM), julgada no fim.
+Fluência: sim — uma atribuição de desempenho internacional (problema do BKM), julgada no fim.
 
 ## Sources
 

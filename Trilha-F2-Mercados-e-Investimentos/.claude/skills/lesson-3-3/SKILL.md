@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao final, o aluno calcula retorno esperado e desvio-padrão de uma carteira de dois ativos de risco a partir de covariância ou correlação, explica por que o risco da carteira não é a média dos riscos, encontra a carteira de variância mínima e a carteira ótima de risco (a tangente, de maior Sharpe) com o ativo livre de risco, e explica por que a mesma carteira de risco serve a investidores com aversões a risco diferentes (separação). Também distingue risco diversificável de risco sistemático e sabe dizer o que a fronteira eficiente é e o que não é.
 
-Fluency: yes — a transfer task judged at the end.
+Fluência: sim — uma tarefa de transferência julgada no fim.
 
 ## Sources
 
@@ -107,4 +107,4 @@ CAL, utilidade e aversão a risco (y*) e a escolha da fração em risco são da 
 
 ## Next
 
-Unit 3.4 — Modelos de índice e beta. Leave the learner with: se a fronteira exige uma matriz de covariância de n(n−1)/2 estimativas, como estimar o risco de 500 ações sem 124.750 números, e o que pode o retorno de um índice nos dizer sobre o quanto cada ação se move com o mercado?
+Unit 3.4 — Modelos de índice e beta. Deixe o aluno com: se a fronteira exige uma matriz de covariância de n(n−1)/2 estimativas, como estimar o risco de 500 ações sem 124.750 números, e o que pode o retorno de um índice nos dizer sobre o quanto cada ação se move com o mercado?

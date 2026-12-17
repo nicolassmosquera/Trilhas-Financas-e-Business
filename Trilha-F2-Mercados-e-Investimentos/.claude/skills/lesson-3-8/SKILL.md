@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao final, o aluno classifica um comportamento de investidor no viés certo (excesso de confiança, conservadorismo, representatividade, framing, contabilidade mental, aversão a arrependimento, efeito disposição, manada), diz que tipo de anomalia ou custo ele pode gerar e o contrapõe com o argumento das finanças padrão. Explica por que um preço errado não é, por si só, uma oportunidade de lucro (risco fundamental, custo de implementação, risco de modelo) e usa isso para analisar um caso novo de preço "errado". Apresenta a análise técnica (tendência, suporte/resistência, média móvel) e a critica com a HME e com o problema da mineração de dados.
 
-Fluency: yes — uma tarefa de transferência julgada ao final.
+Fluência: sim — uma tarefa de transferência julgada ao final.
 
 ## Sources
 
@@ -89,4 +89,4 @@ Formas da HME, estudos de eventos e anomalias empíricas (3.7); multifatoriais e
 
 ## Next
 
-Unit 3.9 — Analisar ações como investidor. Leave the learner with: se os preços podem estar errados por razões comportamentais, mas é difícil lucrar com isso, que método disciplinado de análise (macro, setor, múltiplos, tese) uma pessoa pode usar para decidir o que comprar sem cair nos vieses desta unidade?
+Unit 3.9 — Analisar ações como investidor. Deixe o aluno com: se os preços podem estar errados por razões comportamentais, mas é difícil lucrar com isso, que método disciplinado de análise (macro, setor, múltiplos, tese) uma pessoa pode usar para decidir o que comprar sem cair nos vieses desta unidade?

@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao final, o aluno escreve o modelo de índice único em excesso de retorno, decompõe a variância de uma ação e de uma carteira em parte sistemática (β²σ²_M) e específica (σ²(e)), calcula covariâncias, correlações e R² só a partir de betas e variâncias residuais, lê a saída de uma regressão (alfa, beta, erros-padrão, estatística t, R²) e decide o que ela autoriza concluir, ajusta um beta histórico para prever o beta futuro e explica o que o alfa (e a razão de informação) faz na montagem de uma carteira ativa em torno do índice.
 
-Fluency: yes — um caso novo (duas ações brasileiras contra o Ibovespa) que combina decomposição, teste do beta, beta ajustado e carteira de duas ações.
+Fluência: sim — um caso novo (duas ações brasileiras contra o Ibovespa) que combina decomposição, teste do beta, beta ajustado e carteira de duas ações.
 
 ## Sources
 
@@ -100,4 +100,4 @@ O CAPM, a SML e o que o alfa significa em equilíbrio (3.5): se o aluno pergunta
 
 ## Next
 
-Unit 3.5 — CAPM. Leave the learner with: se todos os investidores usam o mesmo modelo e a mesma informação, o que o alfa de equilíbrio de uma ação deveria ser, e o que isso diz sobre o prêmio por beta que o modelo de índice só descrevia?
+Unit 3.5 — CAPM. Deixe o aluno com: se todos os investidores usam o mesmo modelo e a mesma informação, o que o alfa de equilíbrio de uma ação deveria ser, e o que isso diz sobre o prêmio por beta que o modelo de índice só descrevia?

@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao final o aluno calcula o VaR de uma carteira de duas ou mais posições pelo método paramétrico (volatilidades diárias, correlação, z, escala por √N) e mede o benefício de diversificação; calcula o VaR e o expected shortfall por simulação histórica a partir de uma lista de perdas ordenadas; diz por que os dois métodos divergem e quando o paramétrico engana (caudas gordas, opções com gama); usa stress test e back testing para julgar um VaR; e transforma as lições dos grandes prejuízos com derivativos em decisões concretas sobre limites, controles e uso de hedge (e, com o Berk, sabe precificar um seguro justo e medir o risco de juros de um balanço pela duration).
 
-Fluency: yes — uma tarefa de transferência julgada no fim.
+Fluência: sim — uma tarefa de transferência julgada no fim.
 
 ## Sources
 
@@ -123,4 +123,4 @@ VaR e ES como estatísticas de cauda de uma série (3.1) e a variância de carte
 
 ## Next
 
-Unit P4 — Prática: derivativos no mercado brasileiro. Leave the learner with: quando uma gestora brasileira reporta um VaR de 1% do patrimônio e uma tesouraria quer um hedge cambial por NDF ou opção, quais perguntas ela deve fazer sobre o modelo, as hipóteses e o que o número não mostra?
+Unit P4 — Prática: derivativos no mercado brasileiro. Deixe o aluno com: quando uma gestora brasileira reporta um VaR de 1% do patrimônio e uma tesouraria quer um hedge cambial por NDF ou opção, quais perguntas ela deve fazer sobre o modelo, as hipóteses e o que o número não mostra?

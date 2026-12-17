@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao fim da unidade o aluno explica por que preços eficientes se movem de forma imprevisível (e por que isso não é irracionalidade), classifica um fato empírico ou uma estratégia de investimento pela forma da hipótese de mercado eficiente (HME) que ele testa, calcula retornos anormais e o retorno anormal acumulado (CAR) num estudo de evento e lê o resultado, e discute uma anomalia com as duas leituras possíveis (prêmio de risco ou ineficiência) sem tomá-la como prova de nenhuma. Também decide, com argumentos, o que a HME implica para gestão ativa e passiva e avalia o histórico de um gestor distinguindo sorte de habilidade.
 
-Fluency: yes — um estudo de evento novo, com cálculo e interpretação, feito sozinho.
+Fluência: sim — um estudo de evento novo, com cálculo e interpretação, feito sozinho.
 
 ## Sources
 
@@ -127,4 +127,4 @@ Vieses comportamentais (excesso de confiança, efeito disposição, manada, teor
 
 ## Next
 
-Unit 3.8 — Finanças comportamentais. Leave the learner with: se os preços podem se desviar do valor por causa de vieses dos investidores, por que os investidores racionais não eliminam o desvio por arbitragem? E se há limites a essa arbitragem, a HME de que fala a 3.7 ainda se sustenta?
+Unit 3.8 — Finanças comportamentais. Deixe o aluno com: se os preços podem se desviar do valor por causa de vieses dos investidores, por que os investidores racionais não eliminam o desvio por arbitragem? E se há limites a essa arbitragem, a HME de que fala a 3.7 ainda se sustenta?

@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao fim da unidade o aluno **deduz** a relação retorno esperado–beta a partir das escolhas ótimas de todos os investidores (e não apenas a aplica, como na F1): explica por que todos seguram a carteira de mercado, por que o prêmio de um ativo depende da covariância com o mercado e não da volatilidade total, distingue CML e SML, calcula beta, retorno exigido e alfa e interpreta o alfa como desvio da SML, e diz quais hipóteses sustentam o resultado, o que muda quando uma delas cai (zero-beta, bens não negociáveis, liquidez) e o que o CAPM não afirma.
 
-Fluency: yes — uma tarefa de transferência julgada no fim.
+Fluência: sim — uma tarefa de transferência julgada no fim.
 
 ## Sources
 

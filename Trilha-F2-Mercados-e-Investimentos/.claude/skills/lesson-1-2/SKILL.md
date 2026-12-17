@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao fim da unidade o aluno explica, com números, como uma decisão do Copom sobre a Selic chega ao preço de um título, ao crédito, ao investimento das empresas, ao câmbio e aos ativos; distingue inflação de demanda, de custos e inercial e diz quando a Selic é uma boa ferramenta e quando é uma ferramenta imperfeita; e lê um cenário (IPCA, meta, expectativas, Selic) calculando o juro real e justificando uma decisão de política monetária.
 
-Fluency: yes — uma nota de analista (cenário novo) julgada no fim.
+Fluência: sim — uma nota de analista (cenário novo) julgada no fim.
 
 ## Sources
 
@@ -92,4 +92,4 @@ Política fiscal, dívida pública, PIB, curva de juros e prêmio de risco fisca
 
 ## Next
 
-Unit 1.3 — Política fiscal, PIB e a curva de juros. Leave the learner with: se o Copom controla só a taxa de um dia, por que o juro para dez anos pode subir mesmo quando ele corta a Selic?
+Unit 1.3 — Política fiscal, PIB e a curva de juros. Deixe o aluno com: se o Copom controla só a taxa de um dia, por que o juro para dez anos pode subir mesmo quando ele corta a Selic?

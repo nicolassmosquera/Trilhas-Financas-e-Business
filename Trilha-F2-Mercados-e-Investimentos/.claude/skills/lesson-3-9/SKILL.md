@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao fim da unidade o aluno consegue pegar uma ação listada e percorrer o caminho macro, setor, empresa: classifica o setor (cíclico ou defensivo, fase do ciclo de vida, alavancagem operacional), estima o valor com o modelo de Gordon a partir de payout, ROE e custo do capital próprio, separa o valor em ativos existentes e PVGO, lê o P/L, o P/VP e o dividend yield de mercado como "o que o preço está supondo", e escreve uma tese de investimento com a premissa que precisa ser verdadeira e o que a invalidaria. Entende também as peculiaridades brasileiras: ações ON × PN e dividendos × JCP.
 
-Fluency: yes — uma tese de investimento numérica sobre uma empresa nova, feita sozinho.
+Fluência: sim — uma tese de investimento numérica sobre uma empresa nova, feita sozinho.
 
 ## Sources
 
@@ -91,4 +91,4 @@ Fluxo de caixa descontado e comparáveis completos, e leitura de demonstrativos:
 
 ## Next
 
-Unit 3.10 — Avaliar o desempenho de uma carteira. Leave the learner with: "Se você montasse uma carteira só com as ações que sua tese diz serem baratas, como saberia daqui a um ano se ganhou por habilidade ou só por ter assumido mais risco?"
+Unit 3.10 — Avaliar o desempenho de uma carteira. Deixe o aluno com: "Se você montasse uma carteira só com as ações que sua tese diz serem baratas, como saberia daqui a um ano se ganhou por habilidade ou só por ter assumido mais risco?"

@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao fim da aula o aluno consegue, dado um conjunto de fundos ou carteiras com retorno, desvio-padrão, beta e risco residual: calcular Sharpe, M², Treynor, alfa de Jensen e information ratio; escolher a medida certa conforme o papel do fundo na carteira do investidor (única carteira de risco, uma entre vários gestores, ou satélite ativo sobre um núcleo indexado); explicar por que um alfa maior não garante o melhor fundo; separar retorno ponderado pelo tempo de retorno ponderado pelo dinheiro; decompor o excesso de retorno sobre um benchmark em alocação e seleção; e dizer qual benchmark brasileiro (CDI, Ibovespa, IMA) cabe a cada tipo de fundo.
 
-Fluency: yes — uma tarefa de transferência feita no fim.
+Fluência: sim — uma tarefa de transferência feita no fim.
 
 ## Sources
 
@@ -125,4 +125,4 @@ Fatores de risco, Fama-French e modelos multifatoriais além do que o aluno já 
 
 ## Next
 
-Unit 3.11 — Diversificação internacional e ativos alternativos. Leave the learner with: se o benchmark de uma carteira global tem uma parte do retorno que vem da moeda, como separar o que veio da seleção de ações, da alocação entre países e da variação cambial?
+Unit 3.11 — Diversificação internacional e ativos alternativos. Deixe o aluno com: se o benchmark de uma carteira global tem uma parte do retorno que vem da moeda, como separar o que veio da seleção de ações, da alocação entre países e da variação cambial?

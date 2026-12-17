@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao final, o aluno determina o preço a termo (ou futuro) de um ativo de investimento a partir do preço à vista, da taxa de juros e da renda ou dos custos do ativo, sempre pelo argumento de arbitragem; monta e executa, passo a passo, a arbitragem que aparece quando o preço de mercado se afasta do preço teórico; calcula o valor de um contrato a termo já em andamento e distingue esse valor do preço a termo; explica por que o argumento falha para ativos de consumo e o que o rendimento de conveniência mede; e lê a forma da curva de futuros (contango, backwardation) em termos de custo de carregamento.
 
-Fluency: yes — a transfer task judged at the end.
+Fluência: sim — uma tarefa de transferência julgada no fim.
 
 ## Sources
 
@@ -97,4 +97,4 @@ Futuros de juros, DI1 e a convenção de contagem de dias (4.4; [hull cap. 6]); 
 
 ## Next
 
-Unit 4.4 — Futuros de juros e o DI futuro. Leave the learner with: se o "ativo" é uma taxa de juros e não uma mercadoria que se compra e se guarda, o que faz o papel do preço à vista e do custo de carregamento, e que preço do contrato o argumento de arbitragem consegue fixar?
+Unit 4.4 — Futuros de juros e o DI futuro. Deixe o aluno com: se o "ativo" é uma taxa de juros e não uma mercadoria que se compra e se guarda, o que faz o papel do preço à vista e do custo de carregamento, e que preço do contrato o argumento de arbitragem consegue fixar?

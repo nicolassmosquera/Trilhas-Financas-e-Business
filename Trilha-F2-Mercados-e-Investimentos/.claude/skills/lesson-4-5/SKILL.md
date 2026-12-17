@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao final, o aluno lê o fluxo de um swap de juros e de um swap de moedas fixa por fixa e diz para que cada um serve (transformar um ativo ou um passivo); explica por que um swap recém-fechado à taxa de swap vale zero e por que a taxa de swap é um rendimento par; avalia um swap já em andamento pelos dois caminhos (diferença de dois títulos e carteira de FRAs ou de termos cambiais) e mostra que dão o mesmo número; monta a mecânica de um swap DI × pré (as duas pontas, a liquidação única no vencimento, a marcação a mercado no meio da vida); estrutura um swap por vantagem comparativa e critica o argumento; e separa risco de mercado de risco de crédito num swap.
 
-Fluency: yes — a transfer task judged at the end.
+Fluência: sim — uma tarefa de transferência julgada no fim.
 
 ## Sources
 
@@ -100,4 +100,4 @@ O DI futuro, o DDI e o cupom cambial como contratos de bolsa (4.4); o cálculo d
 
 ## Next
 
-Unit 4.6 — Opções: mecânica, propriedades e estratégias. Leave the learner with: um swap, um termo e um futuro são compromissos de duas mãos — o que acontece com o valor de um contrato quando uma das partes tem o *direito*, mas não a obrigação, e qual é o preço de ter essa escolha?
+Unit 4.6 — Opções: mecânica, propriedades e estratégias. Deixe o aluno com: um swap, um termo e um futuro são compromissos de duas mãos — o que acontece com o valor de um contrato quando uma das partes tem o *direito*, mas não a obrigação, e qual é o preço de ter essa escolha?

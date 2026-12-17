@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao final, o aluno lê uma reestruturação pelo lado do investidor: explica por que empresas entram em falência/recuperação e as diferenças entre liquidar e reorganizar; monta o plano de recuperação por classes de crédito (administrativas, garantidas, quirografárias, subordinadas, ações) e acha a *fulcrum security*, a classe onde o valor "acaba"; mostra como o valor atribuído à empresa no plano decide quem recebe o quê (e por que cada classe briga por um valor diferente); aplica subordinação contratual e a regra da prioridade absoluta; e calcula o retorno de quem comprou o título com desconto e o troca por ação da empresa reorganizada, discutindo as estratégias para ganhar em estresse.
 
-Fluency: yes — a transfer task judged at the end (um plano de reestruturação com classes, valor do plano, fulcrum e retorno de quem compra o título a desconto).
+Fluência: sim — uma tarefa de transferência julgada no fim (um plano de reestruturação com classes, valor do plano, fulcrum e retorno de quem compra o título a desconto).
 
 ## Sources
 
@@ -102,4 +102,4 @@ O rito jurídico da recuperação judicial e do Chapter 11 (a B1 3.3), a anális
 
 ## Next
 
-Unit 5.8 — Como funciona e como se avalia um banco. Leave the learner with: o credor que viu empresas quebrarem agora olha para o banco, o credor e o devedor ao mesmo tempo: como o balanço de um banco difere do de uma empresa (alavancagem, depósitos, crédito), e que indicadores dizem se ele é saudável?
+Unit 5.8 — Como funciona e como se avalia um banco. Deixe o aluno com: o credor que viu empresas quebrarem agora olha para o banco, o credor e o devedor ao mesmo tempo: como o balanço de um banco difere do de uma empresa (alavancagem, depósitos, crédito), e que indicadores dizem se ele é saudável?

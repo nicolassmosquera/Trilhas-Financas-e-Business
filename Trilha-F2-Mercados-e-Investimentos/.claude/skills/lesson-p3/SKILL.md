@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao final, o aluno monta em planilha, sem receita pronta, as contas centrais do módulo 3: retorno esperado e desvio-padrão por cenários, a linha de alocação de capital (CAL) e o índice de Sharpe, a variância de uma carteira de dois ativos com covariância, o beta e o risco sistemático, o retorno exigido pela SML (e o alfa) e o retorno de equilíbrio por APT. E, ao final de cada conta, **diz o que ela significa para a decisão** (comprar, vender, diversificar, manter). Não é aula nova: é treino de transferência das unidades 3.1 a 3.6. O que se pratica é o par "monto a conta, depois leio o resultado": quem só sabe a fórmula erra o sinal do alfa, usa o desvio-padrão onde cabe o beta e esquece que diversificar não elimina o risco de mercado.
 
-Fluency: yes — um problema do BKM (CFA Problem do cap. 7) resolvido sem ajuda, com planilha ou conta à mão, mostrando as contas e interpretando o resultado.
+Fluência: sim — um problema do BKM (CFA Problem do cap. 7) resolvido sem ajuda, com planilha ou conta à mão, mostrando as contas e interpretando o resultado.
 
 ## Sources
 

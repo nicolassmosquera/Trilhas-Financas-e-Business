@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao final, o aluno, colocado no lugar do tesoureiro de uma empresa que precisa de recursos, escolhe entre crédito bancário, mercado e leasing e justifica a escolha. Ele (i) compara emissão pública e privada e bancos × mercado (custo, prazo, flexibilidade, covenants, liquidez), (ii) classifica uma dívida por garantia, senioridade e instrumento, (iii) decide se vale a pena chamar (call) e refinanciar uma emissão, comparando com a recompra no mercado, (iv) decide entre arrendar e financiar a compra com o VPL do leasing descontado ao custo da dívida após IR, e diz quanta dívida o leasing equivale, e (v) escolhe o produto bancário brasileiro certo para uma necessidade de caixa (capital de giro, conta garantida, desconto, vendor, compror, factoring) e calcula o custo efetivo de uma operação de desconto.
 
-Fluency: yes — uma tarefa de transferência, julgada no fim.
+Fluência: sim — uma tarefa de transferência, julgada no fim.
 
 ## Sources
 
@@ -117,4 +117,4 @@ Securitização, tranches, ABS/MBS/CDO e a crise de 2008 são da 5.5 (nesta unid
 
 ## Next
 
-Unit 5.5 — Securitização e a crise de 2008. Leave the learner with: "se um banco pode empacotar milhares de empréstimos, fatiar o fluxo em tranches sênior e júnior e vender cada fatia a um investidor diferente, quem fica com o risco de cada empréstimo, e o que acontece com a qualidade do crédito quando quem concede o empréstimo não é quem o carrega?"
+Unit 5.5 — Securitização e a crise de 2008. Deixe o aluno com: "se um banco pode empacotar milhares de empréstimos, fatiar o fluxo em tranches sênior e júnior e vender cada fatia a um investidor diferente, quem fica com o risco de cada empréstimo, e o que acontece com a qualidade do crédito quando quem concede o empréstimo não é quem o carrega?"

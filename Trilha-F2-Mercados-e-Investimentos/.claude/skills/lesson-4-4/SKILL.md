@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao final, o aluno lê e opera um contrato futuro de juros. Dado um preço cotado, diz o preço de caixa (com a contagem de dias certa); escolhe o título mais barato para entregar num futuro de títulos do Tesouro; lê a cotação do eurodólar (100 − R, US$ 25 por ponto-base) e dimensiona um hedge por duração. No DI1 da B3, converte taxa em PU e PU em taxa (PU = 100.000/(1+i)^(n/252)), diz que comprar taxa é ficar vendido em PU, calcula o ajuste diário e o resultado total até o vencimento, monta um hedge de uma dívida ou de uma aplicação pós-fixada e extrai a taxa a termo dos PUs de dois vencimentos. Por fim, explica o cupom cambial (o juro em dólar implícito em DI e câmbio) e como o DDI o negocia.
 
-Fluency: yes — um problema novo de hedge com DI1 (PU, número de contratos, ajuste, resultado até o vencimento e caixa).
+Fluência: sim — um problema novo de hedge com DI1 (PU, número de contratos, ajuste, resultado até o vencimento e caixa).
 
 ## Sources
 
@@ -114,4 +114,4 @@ Swaps de juros, de moeda e de commodity (4.5, inclusive o swap Pré × DI e DOL 
 
 ## Next
 
-Unit 4.5 — Swaps. Leave the learner with: um swap Pré × DI troca um fluxo prefixado por um indexado ao DI. Que posição de DI1 comprada e vendida o swap replica, e por que, ao contrário do futuro, o swap não é ajustado diariamente e carrega risco de crédito da contraparte?
+Unit 4.5 — Swaps. Deixe o aluno com: um swap Pré × DI troca um fluxo prefixado por um indexado ao DI. Que posição de DI1 comprada e vendida o swap replica, e por que, ao contrário do futuro, o swap não é ajustado diariamente e carrega risco de crédito da contraparte?

@@ -85,7 +85,8 @@
       "2026-12-16: lotes 3 (3.11, P2, P3, 4.1-4.3), 4 (4.4-4.9) e 5 (4.10, 4.11, P4, 5.1-5.3) escritos.",
       "2026-12-16: o criador autorizou seguir sem pedir confirmação a cada lote: escrever, registrar e fazer commit lote a lote.",
       "2026-12-17: o criador mandou voltar ao fluxo padrão: no máximo 3 subagentes ao mesmo tempo (o lote de 6 da 5.4-5.9 caiu no limite de uso), e fazer as revisões e checagens de diff.",
-      "2026-12-17: lote 6 (5.4-5.9) escrito. Revisões começaram: 1.1-1.3 (fix, corrigido pelo builder, em diff check), 1.4-1.6 em revisão."
+      "2026-12-17: lote 6 (5.4-5.9) escrito. Revisões começaram: 1.1-1.3 (fix, corrigido pelo builder, em diff check), 1.4-1.6 em revisão.",
+      "2026-12-17: a linha do template \"Fluency: yes — a transfer task judged at the end\" e \"Leave the learner with:\" traduzidas em todos os skills (o motor não as lê)."
     ]
   },
   "syllabus_approved_at": "2026-12-13",
@@ -176,23 +177,23 @@
     {
       "id": "2.4",
       "title": "A estrutura a termo dos juros",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: curvas pré e NTN-B de 2 e 4 anos, breakevens, forward 2→4, breakeven a termo ≈5,76%, crítica com prêmios de liquidez e de risco de inflação. 2ª tentativa: BKM cap.15 probs. 9-11. hull teorias pp.128-130. bkm p.510 número truncado ('around .4%')."
+      "notes": "Fluência: curvas pré e NTN-B de 2 e 4 anos, breakevens, forward 2→4, breakeven a termo ≈5,76%, crítica com prêmios de liquidez e de risco de inflação. 2ª tentativa: BKM cap.15 probs. 9-11. hull teorias pp.128-130. bkm p.510 número truncado ('around .4%'). Revisão 2026-12-17: pass."
     },
     {
       "id": "2.5",
       "title": "Risco de juros: duration, convexidade e marcação a mercado",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: prefixado 5 anos, cupom 7%, yield 12%, 5.000 títulos, choque +300 bp: preço, Macaulay/modificada, aproximações × exato, perda MtM, carregar até o vencimento, zero de mesmo prazo. 2ª tentativa: BKM cap.16 probs. 3, 16, 23, 24. Corrigidos: convenção de convexidade Fabozzi (81,95) × BKM (≈164), bkm p.550 'Eq. 16.4'→16.5, ps p.10 (MtM depende da duration). NTN-B/VNA sinalizado fora do material."
+      "notes": "Fluência: prefixado 5 anos, cupom 7%, yield 12%, 5.000 títulos, choque +300 bp: preço, Macaulay/modificada, aproximações × exato, perda MtM, carregar até o vencimento, zero de mesmo prazo. 2ª tentativa: BKM cap.16 probs. 3, 16, 23, 24. Corrigidos: convenção de convexidade Fabozzi (81,95) × BKM (≈164), bkm p.550 'Eq. 16.4'→16.5, ps p.10 (MtM depende da duration). NTN-B/VNA sinalizado fora do material. Revisão 2026-12-17: pass (frase da alocação do cap.16 alinhada)."
     },
     {
       "id": "2.6",
       "title": "Crédito privado: spreads, debêntures, CRI/CRA e ratings",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: incentivada IPCA+7,5% isenta × comum IPCA+9,6% (IR 15%) × NTN-B IPCA+7,2% (IR 15%), IPCA 4,5%: reais líquidos 7,50% / 7,51% / 5,47% (conferido pelo builder). top-cvm datado (ICVM 400/476); fab é de 2002, mercado dos EUA. Fora do material, sinalizados: Lei 12.431, escalas de rating, CRA, Res. CMN 5.118/2024."
+      "notes": "Fluência: incentivada IPCA+7,5% isenta × comum IPCA+9,6% (IR 15%) × NTN-B IPCA+7,2% (IR 15%), IPCA 4,5%: reais líquidos 7,50% / 7,51% / 5,47% (conferido pelo builder). top-cvm datado (ICVM 400/476); fab é de 2002, mercado dos EUA. Fora do material, sinalizados: Lei 12.431, escalas de rating, CRA, Res. CMN 5.118/2024. Revisão 2026-12-17: convenção do IR explicitada (retido ano a ano sobre o nominal); diff check pass."
     },
     {
       "id": "2.7",
@@ -213,14 +214,14 @@
       "title": "Risco e retorno: o registro histórico",
       "status": "written",
       "animations": "none",
-      "notes": "Fluência: série de 5 anos do fundo 'Alfa' (médias aritmética/geométrica e ½σ², σ amostral, retorno real composto, Sharpe; qual média prevê e qual relata). 2ª tentativa: BKM cap.5 probs. 7 e 13. Corrigidos: berk p.358 Ex.10.4 sinal (−8% a 18%); bkm p.187 Ex.5.9 remete a 5.8 (é 5.5). Tabs. 5.1/5.5 com células fundidas no extract. Revisor: 'Alfa' também é nome na 3.5."
+      "notes": "Fluência: série de 5 anos do fundo 'Juriti' (era 'Alfa') (médias aritmética/geométrica e ½σ², σ amostral, retorno real composto, Sharpe; qual média prevê e qual relata). 2ª tentativa: BKM cap.5 probs. 7 e 13. Corrigidos: berk p.358 Ex.10.4 sinal (−8% a 18%); bkm p.187 Ex.5.9 remete a 5.8 (é 5.5). Tabs. 5.1/5.5 com células fundidas no extract. Revisor: 'Alfa' também é nome na 3.5."
     },
     {
       "id": "3.2",
       "title": "Alocar entre o ativo livre de risco e o arriscado",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: fundo X (E 17%, σ 20%, rf 10%, captação 12%): duas inclinações, y* e equivalente certo com A=4, A=1,5 no 'joelho' y=1 (conferido pelo builder: 1,167 e 0,833). Corrigidos: Tabela 6.2 embaralhada no extract, p.209 '.10−.08'→'.10−.02', p.217 E(rC)=yE(rC)→E(rP). Probs. 17a e 20-22 truncados no extract."
+      "notes": "Fluência: fundo X (E 17%, σ 20%, rf 10%, captação 12%): duas inclinações, y* e equivalente certo com A=4, A=1,5 no 'joelho' y=1 (conferido pelo builder: 1,167 e 0,833). Corrigidos: Tabela 6.2 embaralhada no extract, p.209 '.10−.08'→'.10−.02', p.217 E(rC)=yE(rC)→E(rP). Probs. 17a e 20-22 truncados no extract. Revisão 2026-12-17: pass."
     },
     {
       "id": "3.3",

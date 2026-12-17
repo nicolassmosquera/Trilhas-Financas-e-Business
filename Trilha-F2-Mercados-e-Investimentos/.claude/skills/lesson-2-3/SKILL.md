@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao fim, o aluno precifica um título prefixado descontando cada fluxo (incluindo o PU de uma LTN e de uma NTN-F com contagem em dias úteis/252), explica por que preço e taxa andam em sentido contrário e por que títulos longos se movem mais, calcula e interpreta a YTM (e diz o que ela supõe), constrói taxas spot por bootstrapping a partir de títulos com cupom e deriva taxas a termo (forward) a partir das spots, num caso novo.
 
-Fluency: yes — um problema novo, com convenção brasileira, que junta PU, bootstrapping, forward e YTM.
+Fluência: sim — um problema novo, com convenção brasileira, que junta PU, bootstrapping, forward e YTM.
 
 ## Sources
 
@@ -98,4 +98,4 @@ Teorias da curva (expectativas, preferência por liquidez, segmentação), incli
 
 ## Next
 
-Unit 2.4 — A estrutura a termo dos juros. Leave the learner with: se as forwards são só consequência das spots, a curva de juros "prevê" a taxa futura? Por que a curva às vezes é crescente e às vezes é invertida?
+Unit 2.4 — A estrutura a termo dos juros. Deixe o aluno com: se as forwards são só consequência das spots, a curva de juros "prevê" a taxa futura? Por que a curva às vezes é crescente e às vezes é invertida?

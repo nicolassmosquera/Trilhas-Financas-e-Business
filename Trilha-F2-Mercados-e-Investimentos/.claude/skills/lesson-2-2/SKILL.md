@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao fim da unidade o aluno classifica cada título público e produto bancário pelo seu indexador, pela forma de pagamento (bullet ou cupom), pelo emissor e pelo risco que carrega; sabe dizer o que o FGC cobre e o que não cobre; e compara produtos com tributação diferente (LCI/LCA isentas × CDB e Tesouro sujeitos ao IR regressivo) convertendo tudo para a mesma base (o "gross-up"), decidindo com prazo, liquidez e limite do FGC na mão. A unidade é prática: o aluno já sabe o que é título, indexador e cupom (2.1) e juros compostos e taxa over/252 (F1); aqui ele aprende o cardápio brasileiro e a decidir dentro dele.
 
-Fluency: yes — uma tarefa de transferência (escolha e alocação entre produtos), julgada no fim.
+Fluência: sim — uma tarefa de transferência (escolha e alocação entre produtos), julgada no fim.
 
 ## Sources
 
@@ -113,4 +113,4 @@ Cálculo do PU, YTM, spot e forward: 2.3. Marcação a mercado como mecanismo, d
 
 ## Next
 
-Unit 2.3 — Preço e taxa: yield to maturity, spot e forward. Leave the learner with: "o Tesouro Prefixado de 3 anos tem preço, e a taxa de 12% foi contratada em cima desse preço; se o preço de hoje é um valor presente, como se calcula o preço exato, e que taxa é essa taxa de 12%?".
+Unit 2.3 — Preço e taxa: yield to maturity, spot e forward. Deixe o aluno com: "o Tesouro Prefixado de 3 anos tem preço, e a taxa de 12% foi contratada em cima desse preço; se o preço de hoje é um valor presente, como se calcula o preço exato, e que taxa é essa taxa de 12%?".

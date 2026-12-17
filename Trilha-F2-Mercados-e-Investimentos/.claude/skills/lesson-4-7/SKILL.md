@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao final, o aluno avalia uma opção europeia ou americana numa árvore binomial de um ou vários passos: monta a carteira que replica a opção (Δ ações e uma posição B no ativo sem risco) e explica por que o preço dela é o preço da opção; calcula a probabilidade neutra ao risco e obtém o mesmo preço por valor esperado descontado à taxa livre de risco; faz a indução retroativa, comparando em cada nó o valor de continuação com o exercício antecipado; escolhe u, d e p a partir da volatilidade e do tipo de ativo; e explica por que a probabilidade "real" de alta não entra no preço e por que a árvore, com passos cada vez menores, leva ao Black-Scholes-Merton.
 
-Fluency: yes — a transfer task judged at the end.
+Fluência: sim — uma tarefa de transferência julgada no fim.
 
 ## Sources
 
@@ -98,4 +98,4 @@ Black-Scholes-Merton, a derivação do apêndice, a volatilidade implícita e o 
 
 ## Next
 
-Unit 4.8 — Black-Scholes-Merton. Leave the learner with: se a árvore, com cada vez mais passos, converge para um número (6,76 no exemplo do put europeu), existe uma fórmula fechada para esse limite, e que parâmetros dessa fórmula o investidor precisa estimar, já que a probabilidade de alta nunca entrou na conta?
+Unit 4.8 — Black-Scholes-Merton. Deixe o aluno com: se a árvore, com cada vez mais passos, converge para um número (6,76 no exemplo do put europeu), existe uma fórmula fechada para esse limite, e que parâmetros dessa fórmula o investidor precisa estimar, já que a probabilidade de alta nunca entrou na conta?

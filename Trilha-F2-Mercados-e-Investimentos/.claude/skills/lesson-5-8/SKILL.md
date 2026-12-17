@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao final, o aluno lê a demonstração de resultado e o balanço de um banco como máquina de transformar captação em crédito: separa margem financeira, PDD, receitas de serviços e despesas, calcula eficiência e ROE, relaciona o crescimento da carteira ao capital regulatório (RWA e índice de Basileia), explica por que o DCF da firma não serve para banco (a dívida é matéria-prima) e avalia um banco novo pelo fluxo do acionista, chegando ao P/VP justo = (ROE − g)/(ke − g) e a como o P/VP reage a uma mudança em PDD ou capital.
 
-Fluency: yes — a transfer task judged at the end.
+Fluência: sim — uma tarefa de transferência julgada no fim.
 
 ## Sources
 
@@ -98,4 +98,4 @@ Análise de crédito de um tomador (5.2), seguro-depósito e FGC como produto (2
 
 ## Next
 
-Unit 5.9 — Captar com ações: IPO, follow-on e venture capital. Leave the learner with: se um banco com folga de capital pequena precisa crescer a carteira e o ROE está acima do ke, ele deve reter lucro ou emitir ações, e o que o mercado paga por uma ação nova (P/VP) muda essa decisão?
+Unit 5.9 — Captar com ações: IPO, follow-on e venture capital. Deixe o aluno com: se um banco com folga de capital pequena precisa crescer a carteira e o ROE está acima do ke, ele deve reter lucro ou emitir ações, e o que o mercado paga por uma ação nova (P/VP) muda essa decisão?

@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao final, o aluno resolve sozinho problemas de fim de capítulo de renda fixa no estilo CFA: precifica um título por fluxo (taxa única e taxas spot), lê e calcula yields (current yield, YTM, retorno total e dependência de reinvestimento), faz bootstrapping e forwards, e mede risco de taxa com duration e convexidade obtidas **dos preços** (reprecificação por choque), comparando a estimativa com o preço exato. Não é aula nova: é treino de transferência das unidades 2.3, 2.5 e 2.7. O que a prática acrescenta é o hábito de **conferir cada resposta por uma segunda rota** (preço de volta ao par, spot que reprecifica o título par, estimativa contra preço exato) e de explicar o sinal do erro.
 
-Fluency: yes — um problema do workbook (cap. 7, duration e convexidade a partir da tabela de preços) resolvido sem ajuda.
+Fluência: sim — um problema do workbook (cap. 7, duration e convexidade a partir da tabela de preços) resolvido sem ajuda.
 
 ## Sources
 

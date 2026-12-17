@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao final, o aluno faz sozinho, com calculadora ou planilha, as contas que o mercado brasileiro de derivativos pede de quem cuida do caixa de uma empresa: o dólar futuro pela paridade com o cupom cambial, o resultado de um swap dólar × pré e de um swap DI × pré, o PU e o ajuste do DI1, a taxa a termo entre dois vértices, e o payoff de uma trava e de um collar com opções sobre ação. E, ao fim de cada conta, **diz o que ela significa para o caixa e para o risco** (quem paga, quem recebe, o que ficou travado, o que ficou aberto). Não é aula nova: é treino de transferência das unidades 4.1 a 4.6. O que se pratica é o par "monto a conta, depois leio o sinal": quem só sabe a fórmula erra o lado do hedge, mistura base 252 com base 360 e esquece que o ajuste diário sai do caixa antes de o hedge compensar o passivo.
 
-Fluency: yes — um hedge cambial de um importador (caso adaptado do Estudo de Caso do Hull, cap. 37), resolvido sem ajuda, comparando instrumentos em dois cenários de câmbio, com as contas por escrito e a leitura do resultado.
+Fluência: sim — um hedge cambial de um importador (caso adaptado do Estudo de Caso do Hull, cap. 37), resolvido sem ajuda, comparando instrumentos em dois cenários de câmbio, com as contas por escrito e a leitura do resultado.
 
 ## Sources
 

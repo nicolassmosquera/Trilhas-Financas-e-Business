@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao fim da unidade o aluno calcula, a partir de uma série de retornos anuais ou de uma análise de cenários, o retorno de holding period (HPR), as médias aritmética e geométrica, o desvio-padrão, o retorno real e o índice de Sharpe; sabe dizer qual média serve para relatar o passado e qual para prever o futuro; e explica por que o desvio-padrão sozinho não conta toda a história do risco (assimetria, caudas gordas, VaR e expected shortfall) e por que uma amostra histórica, mesmo longa, estima mal o retorno esperado.
 
-Fluency: yes — uma tarefa de transferência julgada no fim.
+Fluência: sim — uma tarefa de transferência julgada no fim.
 
 ## Sources
 
@@ -23,7 +23,7 @@ Nenhuma página precisou ser lida visualmente; os extracts de bkm pp.154-195 e b
 
 **A espinha.** A unidade vai de "um retorno" para "uma distribuição de retornos" para "o que a história nos deixa dizer sobre ela". Ordem sugerida (levemente diferente da do livro, que abre com APR/EAR e juros de equilíbrio): (1) o HPR e a diferença entre nominal e real, o que o aluno já domina da F1; (2) cenários, valor esperado e variância, de modo que o desvio-padrão seja *derivado* como "o susto típico"; (3) série histórica como cenários equiprováveis, e aqui aparecem as duas médias; (4) prêmio de risco e Sharpe como razão; (5) o registro histórico e a incerteza da própria estimativa; (6) caudas. Os juros de equilíbrio (oferta e demanda de fundos, Figura 5.1, [bkm pp.158-159]) e os impostos sobre o juro real são leitura de apoio, sem milestone.
 
-**Retorno e inflação.** HPR = (preço final − preço inicial + dividendos) / preço inicial [bkm p.163, eq. 5.10]; dividend yield + ganho de capital. Berk escreve o mesmo como R_{t+1} = Div/P_t + (P_{t+1}−P_t)/P_t e compõe retornos de subperíodos: 1 + R_anual = ∏(1 + R_Q) [berk p.352]. Taxa efetiva (EAR) × APR: 1+EAR = (1+APR/n)^n [bkm pp.155-156]; exemplo do cartão: 1,5% a.m. dá APR 18% e EAR 19,56% [bkm p.156]. Real × nominal: 1 + r_real = (1 + r_nom)/(1 + i) [bkm p.158, eq. 5.5]; a aproximação r_nom − i superestima o real pelo fator (1+i): 8% e 5% dão 2,86% exato, 3% aproximado [bkm p.159, Ex. 5.3]. Explore o caso "inflação alta": a aproximação quebra feio (Problema 13 do BKM: HPR nominal de 80%, inflação de 70%; exato 5,9%, aproximado 10%). Ponto essencial: mesmo um ativo com nominal sem risco tem retorno *real* arriscado, porque a inflação futura é incerta [bkm p.159].
+**Retorno e inflação.** HPR = (preço final − preço inicial + dividendos) / preço inicial [bkm p.163, eq. 5.10]; dividend yield + ganho de capital. Berk escreve o mesmo como R_{t+1} = Div/P_t + (P_{t+1}−P_t)/P_t e compõe retornos de subperíodos: 1 + R_anual = ∏(1 + R_Q) [berk p.352]. Taxa efetiva (EAR) × APR: 1+EAR = (1+APR/n)^n [bkm pp.155-156]; exemplo do cartão: 1,5% a.m. dá APR 18% e EAR 19,56% [bkm p.156]. Real × nominal: 1 + r_real = (1 + r_nom)/(1 + i) [bkm p.158, eq. 5.5]; a aproximação r_nom − i superestima o real pelo fator (1+i): 8% e 5% dão 2,86% exato, 3% aproximado [bkm p.159, Ex. 5.3]. Explore o caso "inflação alta": a aproximação quebra feio (por exemplo, HPR nominal de 120% com inflação de 100%: exato 2,2/2,0 − 1 = 10%, aproximado 20%). Ponto essencial: mesmo um ativo com nominal sem risco tem retorno *real* arriscado, porque a inflação futura é incerta [bkm p.159].
 
 **Cenários, variância, desvio-padrão.** E(r) = Σ p(s) r(s) e Var = Σ p(s)[r(s) − E(r)]² [bkm p.164, eqs. 5.11-5.12]; o desvio-padrão devolve a unidade (de %² para %). Exemplo do livro (Spreadsheet 5.1): quatro cenários (boom 25%, normal 45%, recessão 25%, crash 5%) com HPR 31%, 14%, −6,75%, −52%, E(r) = 9,76%, σ² = 0,0380, σ = 19,49% [bkm p.164] (recalculei: confere). Pause aqui e pergunte *por que elevar ao quadrado* (para os desvios positivos e negativos não se cancelarem) e *o que o σ não distingue* (surpresa boa × ruim) [bkm pp.164-165]. σ descreve o risco por completo só se a distribuição for aproximadamente simétrica; no caso normal, E(r) e σ caracterizam tudo.
 
@@ -44,7 +44,7 @@ Nenhuma página precisou ser lida visualmente; os extracts de bkm pp.154-195 e b
 **Equívocos para caçar.**
 - "Média de 0% significa que não perdi nada": a pergunta do −20%/+20%.
 - "Uso a geométrica para tudo" ou "a aritmética para tudo": peça o uso de cada uma com dois verbos, *relatar* e *prever*.
-- "Retorno real = nominal − inflação, sempre": a aproximação serve com inflação baixa; teste com 80% e 70%.
+- "Retorno real = nominal − inflação, sempre": a aproximação serve com inflação baixa; teste com 120% e 100%.
 - "O σ é o risco": surpresa boa não é risco; σ não vê assimetria nem cauda; pergunte o que o σ de uma distribuição positivamente assimétrica faz com a medida de risco (superestima).
 - "O Sharpe de ações é 0,48 então o próximo ano rende...": a história não é promessa; o prêmio histórico é uma estimativa com erro-padrão grande.
 - "Mais anos de dados = melhor estimativa do σ *e* da média": a frequência melhora o σ, mas só a duração melhora a média.
@@ -73,7 +73,7 @@ Nenhuma página precisou ser lida visualmente; os extracts de bkm pp.154-195 e b
 
 ## Fluency
 
-**Tarefa (caso novo, números ainda não vistos).** Entregue ao aluno, sem resolver nem ajudar: o fundo *Alfa Multimercado* teve, em cinco anos consecutivos, retornos nominais anuais de +22%, −18%, +9%, +31% e −12%. No mesmo período, o ativo livre de risco (use "CDI" hipotético) rendeu 6,0%, 3,0%, 4,5%, 9,0% e 13,0%, e a inflação foi de 4,0%, 5,0%, 10,0%, 6,0% e 4,5% (todos os números são inventados para o exercício). Peça:
+**Tarefa (caso novo, números ainda não vistos).** Entregue ao aluno, sem resolver nem ajudar: o fundo *Juriti Multimercado* teve, em cinco anos consecutivos, retornos nominais anuais de +22%, −18%, +9%, +31% e −12%. No mesmo período, o ativo livre de risco (use "CDI" hipotético) rendeu 6,0%, 3,0%, 4,5%, 9,0% e 13,0%, e a inflação foi de 4,0%, 5,0%, 10,0%, 6,0% e 4,5% (todos os números são inventados para o exercício). Peça:
 
 (a) a média aritmética, a média geométrica (retorno composto anual) e uma verificação de que a diferença entre elas é coerente com ½σ²;
 (b) o desvio-padrão amostral dos retornos do fundo;
@@ -92,7 +92,7 @@ Feito pelo aluno sozinho, em planilha (print ou arquivo) ou à mão (foto), com 
 
 **Expected answer.** Fatores: 1,22 · 0,82 · 1,09 · 1,31 · 0,88 = 1,25705 (valor final de R$ 1); g = 1,25705^(1/5) − 1 ≈ 4,68%; a = 6,4%. σ² amostral = 0,04473 (σ ≈ 21,15%); com n: σ² = 0,03578 (σ ≈ 18,92%); a − ½σ² ≈ 4,16% (n−1) ou 4,61% (n), contra g = 4,68%: aproximação razoável, melhor com n. Inflação acumulada: 1,04 · 1,05 · 1,10 · 1,06 · 1,045 = 1,3306; (1,25705/1,3306) = 0,9447 → −5,5% acumulado; anualizado 0,9447^(1/5) − 1 ≈ −1,13%. Excessos sobre o CDI: +16%, −21%, +4,5%, +22%, −25%; média −0,70%, σ amostral ≈ 21,35%; Sharpe ≈ −0,033. Interpretação: o fundo teve nominal positivo e composto de 4,7% a.a., mas o CDI composto rendeu ≈ 7,1% a.a. e a inflação ≈ 5,9% a.a., então perdeu para o CDI e em poder de compra; o prêmio realizado foi negativo. Média para prever: aritmética (estimador não enviesado de E(r) de um ano); para relatar o histórico: geométrica. Rotas alternativas aceitáveis: Excel/Python em vez de à mão; Sharpe com média geométrica dos excessos não é o padrão, mas aceite se explicado. (Comparação auxiliar para o tutor: o CDI composto dá 1,06·1,03·1,045·1,09·1,13 = 1,4052 → ≈ 7,0% a.a.)
 
-Segunda tentativa: troque a série por outra do mesmo formato (mesmos cinco anos, mas retornos diferentes, ao menos um ano com queda maior que 25%, e inflação em um ano acima de 15%) e inclua o cálculo do HPR de um ano com dividendos para a abertura; ou use o Problema 7 e o Problema 13 do BKM [bkm pp.190-192] *somente* se o aluno ainda não os viu na prática; confira os números antes.
+Segunda tentativa: troque a série por outra do mesmo formato (mesmos cinco anos, mas retornos diferentes, ao menos um ano com queda maior que 25%, e inflação em um ano acima de 15%) e inclua o cálculo do HPR de um ano com dividendos para a abertura; ou use o Problema 7 e o Problema 13 do BKM [bkm pp.190-192] (reservados a esta segunda tentativa); confira os números antes.
 
 ## Out of scope
 
@@ -100,4 +100,4 @@ Aversão ao risco, utilidade, alocação entre ativo livre de risco e arriscado 
 
 ## Next
 
-Unit 3.2 — Alocar entre o ativo livre de risco e o arriscado. Leave the learner with: se o Sharpe de um fundo é 0,3 e o de outro 0,5, o que cada investidor deveria fazer com o dinheiro, e o que decide *quanto* arriscar além do número da recompensa por unidade de risco?
+Unit 3.2 — Alocar entre o ativo livre de risco e o arriscado. Deixe o aluno com: se o Sharpe de um fundo é 0,3 e o de outro 0,5, o que cada investidor deveria fazer com o dinheiro, e o que decide *quanto* arriscar além do número da recompensa por unidade de risco?

@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao final, o aluno situa uma dívida no mercado de crédito alavancado e fala a língua de quem negocia crédito. Dado um instrumento e um cenário, ele (i) diz se é high yield bond, leveraged loan (BSL) ou crédito privado e o que isso muda em garantia, taxa (flutuante × fixa), liquidez e quem pode comprar; (ii) localiza a economia e o mercado numa fase do ciclo de crédito e prevê o comportamento de preços, emissão e padrões de concessão; (iii) calcula yield, múltiplo de dinheiro (MOM) e spread a partir de um preço, reprecifica o título quando o yield exigido muda e lê uma cotação de mesa (bid/ask, tamanho, accrued); e (iv) explica o LBO pelo lado do credor: quanto de dívida, quem financia, o que são *flex* e *hung deal*.
 
-Fluency: yes — uma tarefa de transferência julgada no fim.
+Fluência: sim — uma tarefa de transferência julgada no fim.
 
 ## Sources
 
@@ -130,4 +130,4 @@ Análise de crédito passo a passo (fontes e usos, rentabilidade, caixa, estrutu
 
 ## Next
 
-Unit 5.2 — Analisar um crédito: os sete passos. Leave the learner with: se um credor vai emprestar a uma empresa recém-comprada por LBO, que perguntas ele precisa responder antes de aceitar o spread, na ordem em que um analista as faria, e que informação, entre as que o sponsor entrega, ele deve checar antes de acreditar?
+Unit 5.2 — Analisar um crédito: os sete passos. Deixe o aluno com: se um credor vai emprestar a uma empresa recém-comprada por LBO, que perguntas ele precisa responder antes de aceitar o spread, na ordem em que um analista as faria, e que informação, entre as que o sponsor entrega, ele deve checar antes de acreditar?

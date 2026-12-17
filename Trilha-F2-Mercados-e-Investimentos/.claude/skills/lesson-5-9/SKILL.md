@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao fim da unidade o aluno olha uma empresa que precisa de capital e decide, com argumentos, se e como ela deve captar com ações: pelos motivos e custos de abrir o capital, pelo mix primária × secundária, pelo desenho do IPO e do follow-on. Ele calcula uma rodada de VC (preço por ação, pós-money, participação, diluição) e distribui o valor de uma saída entre fundadores e investidores com preferência de liquidação. Descreve o caminho de um IPO no Brasil, da escolha do coordenador ao anúncio de encerramento, explica como o bookbuilding forma o preço e o que o greenshoe faz, e mede o custo total de um IPO (spread direto mais dinheiro deixado na mesa pelo underpricing) e quem o paga.
 
-Fluency: yes — um problema de fim de capítulo do Berk sobre os custos de um IPO bem-sucedido, julgado no fim.
+Fluência: sim — um problema de fim de capítulo do Berk sobre os custos de um IPO bem-sucedido, julgado no fim.
 
 ## Sources
 

@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao final, o aluno lê e desenha o payoff e o lucro das quatro posições básicas em opções (call e put, comprada e vendida) e de combinações (protective put, covered call, travas de alta e de baixa, borboleta, straddle, strangle); explica, sem modelo de preço, como cada um dos seis fatores move o preço de uma opção e quais limites a arbitragem impõe; deduz a paridade put-call, usa-a para achar o preço de uma opção a partir de outra e monta a arbitragem quando ela falha (inclusive com dividendos); traduz uma visão de mercado (alta, baixa, estabilidade, "salto" sem direção) na estrutura de opções que a expressa e diz o que cada uma custa em risco; e lê a ação e a dívida de uma empresa como opções sobre os ativos dela.
 
-Fluency: yes — a transfer task judged at the end.
+Fluência: sim — uma tarefa de transferência julgada no fim.
 
 ## Sources
 
@@ -103,4 +103,4 @@ Preço de uma opção por modelo (árvores e neutralidade ao risco: 4.7; Black-S
 
 ## Next
 
-Unit 4.7 — Árvores binomiais (replicação, neutralidade ao risco). Leave the learner with: acabamos de provar, só por arbitragem, que o valor de uma opção fica entre dois limites e que a call e a put estão presas uma à outra; mas qual é o *número* exato entre os limites, e por que ele não depende de a probabilidade de a ação subir ser 30% ou 80%?
+Unit 4.7 — Árvores binomiais (replicação, neutralidade ao risco). Deixe o aluno com: acabamos de provar, só por arbitragem, que o valor de uma opção fica entre dois limites e que a call e a put estão presas uma à outra; mas qual é o *número* exato entre os limites, e por que ele não depende de a probabilidade de a ação subir ser 30% ou 80%?

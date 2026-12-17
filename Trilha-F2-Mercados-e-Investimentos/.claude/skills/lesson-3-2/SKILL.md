@@ -12,7 +12,7 @@ Ao final, o aluno mede a aversão a risco com a utilidade média-variância, tra
 
 O portfólio arriscado P é sempre dado nesta unidade; como montá-lo a partir de ativos é a 3.3.
 
-Fluency: yes — um problema novo de alocação, julgado ao final.
+Fluência: sim — um problema novo de alocação, julgado ao final.
 
 ## Sources
 

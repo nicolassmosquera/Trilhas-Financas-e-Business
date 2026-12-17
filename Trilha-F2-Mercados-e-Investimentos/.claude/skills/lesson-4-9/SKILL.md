@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao final, o aluno explica por que posições cobertas, a descoberto e stop-loss não hedgeiam uma opção lançada e por que o delta hedge (rebalanceado) hedgeia; calcula delta, gama, vega, teta e rô de uma opção europeia pelas fórmulas de Black–Scholes–Merton (inclusive com rendimento q, para índice e moeda) e interpreta cada número; lê o par teta–gama como a troca "decaimento do tempo × curvatura"; e, dada uma carteira com deltas, gamas e vegas conhecidos, calcula a posição em opções negociadas e no ativo que a deixa neutra em delta e gama (ou delta e vega, ou os três), sem esquecer de refazer o delta depois de cada opção acrescentada.
 
-Fluency: yes — a transfer task judged at the end.
+Fluência: sim — uma tarefa de transferência julgada no fim.
 
 ## Sources
 

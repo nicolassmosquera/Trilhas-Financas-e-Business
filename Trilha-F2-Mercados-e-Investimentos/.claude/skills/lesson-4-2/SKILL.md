@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao final, o aluno monta um hedge com futuros em um caso novo: diz se a posição é vendida ou comprada, explica o resultado como "preço futuro inicial + base final" e identifica de onde vem o risco que sobra (a base); calcula a razão de hedge de variância mínima h* = ρσ_S/σ_F e o número de contratos N*, e lê a efetividade do hedge (ρ²); dimensiona o hedge de uma carteira de ações com contrato de índice (N* = β·V_A/V_F), inclusive para só reduzir o beta, e diz o que sobra (o desempenho da carteira contra o mercado); e explica por que um hedge economicamente correto pode quebrar a empresa por caixa (ajuste diário, rolagem). Também sabe dizer quando a empresa não deve fazer hedge, ou deve fazer só parte.
 
-Fluency: yes — um problema novo que combina cross hedge de milho (razão de hedge, contratos, resultado, base) e redução de beta de uma carteira com mini-índice.
+Fluência: sim — um problema novo que combina cross hedge de milho (razão de hedge, contratos, resultado, base) e redução de beta de uma carteira com mini-índice.
 
 ## Sources
 
@@ -94,4 +94,4 @@ Preço do futuro e do termo (custo de carregamento, convergência e arbitragem) 
 
 ## Next
 
-Unit 4.3 — Preço a termo e futuro. Leave the learner with: o hedge de venda do exemplo do petróleo "garante" cerca do preço futuro, que era 79 contra um spot de 80; de onde vem essa diferença de 1 dólar entre F e S, e o que fixa o preço futuro de um contrato?
+Unit 4.3 — Preço a termo e futuro. Deixe o aluno com: o hedge de venda do exemplo do petróleo "garante" cerca do preço futuro, que era 79 contra um spot de 80; de onde vem essa diferença de 1 dólar entre F e S, e o que fixa o preço futuro de um contrato?

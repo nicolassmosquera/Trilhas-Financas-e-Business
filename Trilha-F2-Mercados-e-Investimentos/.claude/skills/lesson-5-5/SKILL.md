@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao final, o aluno explica a mecânica da securitização (quem vende o quê a quem, por que o risco muda de dono), aloca perdas de um pool de empréstimos às tranches de uma cascata em cenários dados, mostra por que a correlação de default decide o risco da tranche sênior e por que uma tranche AAA de CDO de ABS não é um título AAA, calcula o pré-pagamento de um pool de hipotecas com SMM, CPR e PSA, e conta a crise de 2007-2008 como uma cadeia de incentivos, informação e contágio, sem reduzi-la a "bancos gananciosos".
 
-Fluency: yes — uma tarefa numérica de transferência julgada no fim.
+Fluência: sim — uma tarefa numérica de transferência julgada no fim.
 
 ## Sources
 
@@ -107,4 +107,4 @@ CDS, probabilidade de default (real e implícita) e recuperação como modelagem
 
 ## Next
 
-Unit 5.6 — Risco de crédito e derivativos de crédito. Leave the learner with: "a AIG vendeu proteção sobre tranches AAA; como se calcula o preço dessa proteção a partir da probabilidade de o devedor quebrar e de quanto se recupera, e o que o prêmio de um CDS diz sobre a probabilidade de default que o mercado enxerga?"
+Unit 5.6 — Risco de crédito e derivativos de crédito. Deixe o aluno com: "a AIG vendeu proteção sobre tranches AAA; como se calcula o preço dessa proteção a partir da probabilidade de o devedor quebrar e de quanto se recupera, e o que o prêmio de um CDS diz sobre a probabilidade de default que o mercado enxerga?"

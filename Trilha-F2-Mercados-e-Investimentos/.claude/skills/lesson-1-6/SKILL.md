@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao final, o aluno explica como um fundo aberto funciona por dentro (patrimônio dividido em cotas, valor da cota = PL / nº de cotas, o que muda e o que não muda quando alguém aplica, resgata ou sofre come-cotas), diz quem faz o quê (administrador × gestor × custodiante × distribuidor × assembleia), classifica um fundo pela classe a partir da carteira descrita, calcula o retorno líquido de taxas e compara fundos pelo custo, e compara fundo aberto, fundo fechado e ETF (no Brasil e nos EUA, com NAV, load e 12b-1).
 
-Fluency: yes — uma tarefa de transferência no fim (cotas e come-cotas, risco do administrador e ponto de equilíbrio entre estruturas de taxa).
+Fluência: sim — uma tarefa de transferência no fim (cotas e come-cotas, risco do administrador e ponto de equilíbrio entre estruturas de taxa).
 
 ## Sources
 
@@ -92,4 +92,4 @@ Tabela regressiva completa, isenções, IR sobre FII e ações, IOF detalhado e 
 
 ## Next
 
-Unit P1 — Prática CPA-10 módulos 1 a 6. Leave the learner with: "Se tudo que você viu até aqui cabe numa prova de certificação, o que você faria ao ver uma questão sobre fundos com duas alternativas que parecem certas (por exemplo, 'curto prazo' na classe versus na tributação)?"
+Unit P1 — Prática CPA-10 módulos 1 a 6. Deixe o aluno com: "Se tudo que você viu até aqui cabe numa prova de certificação, o que você faria ao ver uma questão sobre fundos com duas alternativas que parecem certas (por exemplo, 'curto prazo' na classe versus na tributação)?"

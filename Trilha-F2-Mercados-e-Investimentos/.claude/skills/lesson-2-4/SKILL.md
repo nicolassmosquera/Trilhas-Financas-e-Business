@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao final, o aluno lê uma curva de juros como um conjunto de taxas forward e decide o que ela diz e o que não diz. Dada uma curva, ele (i) classifica a forma e liga a inclinação às forwards, (ii) distingue o que cada teoria (expectativas, preferência por liquidez, segmentação/habitat) prevê para a mesma curva e por que uma curva ascendente não prova expectativa de alta, (iii) lê as curvas DI e de NTN-B no contexto brasileiro e (iv) calcula a inflação implícita (breakeven) entre o pré e a NTN-B e diz o que ela contém além de expectativa de inflação.
 
-Fluency: yes — uma tarefa de transferência julgada no fim.
+Fluência: sim — uma tarefa de transferência julgada no fim.
 
 ## Sources
 

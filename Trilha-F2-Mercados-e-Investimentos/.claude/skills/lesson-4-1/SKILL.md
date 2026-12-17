@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao final, o aluno explica quem usa derivativos e para quê (hedger, especulador, arbitrador) e por que um hedge que "perdeu dinheiro" não falhou; calcula o resultado de uma posição a termo e de uma posição futura, comprada ou vendida; acompanha uma conta de margem dia a dia (ajuste diário, saldo, chamada de margem, saque do excesso); explica o que a câmara de compensação garante e o que ela não garante; e decide, num caso novo, quando o termo de balcão e quando o futuro de bolsa faz mais sentido, apontando o risco de caixa que o ajuste diário cria para quem faz hedge.
 
-Fluency: yes — a transfer task judged at the end.
+Fluência: sim — uma tarefa de transferência julgada no fim.
 
 ## Sources
 
@@ -114,4 +114,4 @@ O preço justo do termo e do futuro (cost of carry, arbitragem cash-and-carry, c
 
 ## Next
 
-Unit 4.2 — Hedge com futuros. Leave the learner with: se um hedge com futuros usa um contrato cujo ativo, data e quantidade nunca casam exatamente com a exposição real, quanto do risco o hedge de fato elimina, e quantos contratos ela deveria usar para a menor variância possível?
+Unit 4.2 — Hedge com futuros. Deixe o aluno com: se um hedge com futuros usa um contrato cujo ativo, data e quantidade nunca casam exatamente com a exposição real, quanto do risco o hedge de fato elimina, e quantos contratos ela deveria usar para a menor variância possível?

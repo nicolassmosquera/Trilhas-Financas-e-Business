@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao final, o aluno explica por que o sistema financeiro existe (juntar poupadores e tomadores que não coincidem em valor, prazo e risco), distingue com o critério certo o mercado de crédito do mercado de capitais (quem assume o risco e como o intermediário ganha), lê o organograma do SFN em três camadas (órgão normativo, entidade supervisora, operador) e, diante de um episódio novo, diz qual órgão faz a regra e qual fiscaliza e pune. Também situa os principais operadores (banco comercial, múltiplo, de investimento, corretora, distribuidora, gestora) e faz o paralelo com Fed e SEC.
 
-Fluency: yes — um caso novo, julgado ao final.
+Fluência: sim — um caso novo, julgado ao final.
 
 ## Sources
 

@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao final, o aluno faz a leitura de um credor sobre uma empresa que pede ou já tem dívida: monta a tabela de fontes e usos e diz o que cada uso revela sobre o risco; identifica os três a cinco riscos qualitativos que importam e decide se dá para ficar confortável com eles; ajusta o resultado para itens não recorrentes e chega ao EBITDA ajustado, desconfiando de vendas e despesas que a contabilidade distorce; avalia a liquidez pelo caixa que realmente existe, pelo fluxo de caixa livre e pelo cronograma de vencimentos (e não pelo índice de liquidez corrente); calcula alavancagem (a valor de face e a mercado), LTV e cobertura, e ajusta a dívida por arrendamentos, pensões e contingências; e resume tudo nos "4 Cs" (capacidade, garantia, covenants, caráter). Num caso novo, faz esse percurso sozinho e termina com uma opinião sustentada.
 
-Fluency: yes — a transfer task judged at the end.
+Fluência: sim — uma tarefa de transferência julgada no fim.
 
 ## Sources
 
@@ -125,4 +125,4 @@ Projeção (casos base, melhor e pior), valuation (múltiplos, transações, DCF
 
 ## Next
 
-Unit 5.3 — Projeção, estrutura e covenants; o memo de crédito. Leave the learner with: tudo que você fez até aqui olhou para trás; o credor é pago com o fluxo de caixa futuro. Que cenário você montaria para testar se uma empresa como a JCP consegue pagar a dívida num pior caso, e o que, na estrutura e nos covenants, o protegeria se esse cenário acontecesse?
+Unit 5.3 — Projeção, estrutura e covenants; o memo de crédito. Deixe o aluno com: tudo que você fez até aqui olhou para trás; o credor é pago com o fluxo de caixa futuro. Que cenário você montaria para testar se uma empresa como a JCP consegue pagar a dívida num pior caso, e o que, na estrutura e nos covenants, o protegeria se esse cenário acontecesse?

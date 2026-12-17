@@ -10,7 +10,7 @@ user-invocable: false
 
 Ao final, o aluno projeta uma empresa como credor: monta um caso base e um caso de estresse a partir dos riscos identificados na análise qualitativa (separando custo fixo e variável), lê o resultado como capacidade de pagamento (alavancagem, cobertura, liquidez) e não como lucro; estima o valor da empresa e o valor de recuperação por classe de credor numa liquidação; fixa e testa um covenant financeiro com cushion sobre o caso da gestão; e sabe o que entra numa recomendação de crédito (tese, riscos e mitigantes, valor relativo) sem repetir toda a análise.
 
-Fluency: yes — a transfer task judged at the end (uma peça do memo: covenant, estresse e recuperação; o memo completo é da prática P5).
+Fluência: sim — uma tarefa de transferência julgada no fim (uma peça do memo: covenant, estresse e recuperação; o memo completo é da prática P5).
 
 ## Sources
 
@@ -102,4 +102,4 @@ Falência, ordem legal de pagamento, plano de recuperação judicial e negociaç
 
 ## Next
 
-Unit 5.4 — Financiar a empresa com dívida e leasing. Leave the learner with: agora que você viu o que o credor exige (covenants, garantias, projeção do estresse), como a empresa que precisa de dinheiro escolhe entre emitir dívida, pedir um empréstimo ou fazer leasing, e o que cada escolha custa em flexibilidade?
+Unit 5.4 — Financiar a empresa com dívida e leasing. Deixe o aluno com: agora que você viu o que o credor exige (covenants, garantias, projeção do estresse), como a empresa que precisa de dinheiro escolhe entre emitir dívida, pedir um empréstimo ou fazer leasing, e o que cada escolha custa em flexibilidade?
