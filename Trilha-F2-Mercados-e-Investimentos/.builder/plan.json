@@ -48,7 +48,9 @@
       "hull pp.912-950 (exercícios do cap. brasileiro) e exemplos numéricos do top-deriv pp.45-115": "P4 (aulas 4.4/4.5 podem ensinar o texto, mas não usam esses exercícios em marco nem fluência)",
       "berk cap.21 (pp.771-805)": "4.7: seções 21.1, 21.3, probs. 1-8, 19, 20(a)(c), 21-24; 4.8: 9-13, 16-17a, 20(b)(d), 25-29; 17b-c e 18 → 4.9 (não usados); 14-15 inutilizáveis (Fig.20.10 ausente)",
       "hull caps.13, 15, 17, 19": "a aula que cita o capítulo (13→4.7, 15/17→4.8, 19→4.9)",
-      "gatto pp.327-329 (memos VCC/HCA)": "P5"
+      "gatto pp.327-329 (memos VCC/HCA)": "P5",
+      "berk cap.23 (pp.839-868)": "5.9",
+      "berk caps.24-25 (pp.869-917)": "5.4"
     },
     "languages": [
       "pt",
@@ -81,7 +83,9 @@
       "2026-12-16: Nicolas pediu um segundo lote de 6 em paralelo ao primeiro (12 redatores simultâneos).",
       "2026-12-16 (máquina Windows): PDFs originais e .builder/work/ (ementa-proposta.md, herdado-da-F1.md) não estão nesta máquina; redatores trabalham só pelos extratos e sinalizam trechos incoerentes. Regras comuns dos redatores em .builder/work/regras-redator.md. Redatores não editam map.json/plan.json; o builder atualiza.",
       "2026-12-16: lotes 3 (3.11, P2, P3, 4.1-4.3), 4 (4.4-4.9) e 5 (4.10, 4.11, P4, 5.1-5.3) escritos.",
-      "2026-12-16: o criador autorizou seguir sem pedir confirmação a cada lote: escrever, registrar e fazer commit lote a lote."
+      "2026-12-16: o criador autorizou seguir sem pedir confirmação a cada lote: escrever, registrar e fazer commit lote a lote.",
+      "2026-12-17: o criador mandou voltar ao fluxo padrão: no máximo 3 subagentes ao mesmo tempo (o lote de 6 da 5.4-5.9 caiu no limite de uso), e fazer as revisões e checagens de diff.",
+      "2026-12-17: lote 6 (5.4-5.9) escrito. Revisões começaram: 1.1-1.3 (fix, corrigido pelo builder, em diff check), 1.4-1.6 em revisão."
     ]
   },
   "syllabus_approved_at": "2026-12-13",
@@ -396,44 +400,44 @@
     {
       "id": "5.4",
       "title": "Financiar a empresa com dívida e leasing",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Fluência: Transportadora Pampa (frota R$600 mil, IR 34%, dívida 14%, leasing 180/ano × 5): VPL do leasing a 9,24% ≈ −16,9 mil (conferido pelo builder), TIR após IR ≈10,33%, empréstimo equivalente ≈616,9, parcela de indiferença ≈173,4; call a 1.020 (VPL ≈ +84,10/título). 2ª tentativa: berk 25.7, 25.8(a)(b), 25.9, 24.11; 24.12 e 25.3 em marcos. Erros: bancarios p.53 'factoring' descreve agências de fomento (factoring/vendor/compror por conhecimento próprio, sinalizados), pp.67/69 arrendador×arrendatária, p.66 truncada; berk Tab.24.3 vencimento × capa. Revisor: 'Pampa' repete o nome da 5.6 (Mineração Pampa)."
     },
     {
       "id": "5.5",
       "title": "Securitização e a crise de 2008",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Fluência: pool R$200 mi (sênior 150, mezanino 30, subordinada 20), cascata em 3 cenários (4,8/23,4/56); dois mundos com default médio 8% (perda esperada sub 9,6×6,32, mez 0×3,0, sênior 0×0,28); pré-pagamento mês 18: 150 PSA CPR 5,4%, SMM 0,4615% (conferido pelo builder), R$552.922; 300 PSA R$1.135.570. 2ª tentativa: hull 8.16, 8.18-8.20. Erros: bkm p.52 ignora recuperação no 70/30; produtos p.11 NINJA 'sem garantias'. FIDC/CVM 175 fora do material."
     },
     {
       "id": "5.6",
       "title": "Risco de crédito e derivativos de crédito",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Fluência: Mineração Pampa — spreads 90/140 pb, R 35%: λ̄ 1,385%/2,154%, Q(4) 8,25%, taxa anos 3-4 2,92% (conferido pelo builder); CDS 3 anos λ 2,4%, r 4%: ≈159 pb; spread a 180 pb vale ≈R$0,56 mi ao comprador; neutra × histórica. 2ª tentativa: pool hull 24.x/25.x sem cópula/CDO. Extrato: p.617 '10 4 pb' = 10 pb, sinais de menos perdidos. Tab.24.5, 24.26, 25.21-23, 25.28-31 fora (CreditMetrics/cópula)."
     },
     {
       "id": "5.7",
       "title": "Distressed: falência, subordinação e recuperação",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Fluência: Têxtil Serra Azul (DIP/adm 60, 1ª garantia 180, sênior 300, sub 150, exit financing 240): plano a 480 → sênior fulcrum com 80%; comprando a 45, 1,78x e 46,8% a.a. em 18 meses; empate num plano de 375 (conferido pelo builder); plano a 600 × valor verdadeiro 480: 66,7% do crédito, 1,48x. Lei 11.101/14.112 fora do material, remete à B1 3.3. Revisor: 'Serra Azul' também é a ação da P4."
     },
     {
       "id": "5.8",
       "title": "Como funciona e como se avalia um banco",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Fluência: banco fictício Ipê — margem 1.180, lucro 246, eficiência 43,9%, ROE 13,67%, Basileia 12,5% (folga 288, RWA máx ≈17.143), P/VP justo 0,96 com ke 14%, g 6% (conferido pelo builder); PDD +100 → ROE 10,3%, P/VP 0,54. 2ª tentativa: dam-iv pp.627-629 questões 1-6. Erros: dam-iv p.608 HSBC 729 pence (conta dá ≈815), p.607 fórmula de g ambígua; mck p.763 fração truncada; bancarios pp.91-97 quase inútil (FGC R$20 mil defasado)."
     },
     {
       "id": "5.9",
       "title": "Captar com ações: IPO, follow-on e venture capital",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Fluência: berk cap.23 prob.13 (US$93 mi, 750 mi, preço justo 65,70, custo 157 mi = spread 7 + underpricing 150). 2ª tentativa: probs. 9, 14, 15. Casos de aula: Lumen (VC com preferência de liquidação) e Vento Sul (greenshoe). Erro: berk p.844 tabela mostra US$0,67 também para a Série A. top-cvm/ibri datados (ICVM 400/480); Res. CVM 160 e 80 sinalizadas. top-cvm pp.220-228 (OPA) deixadas para a 5.10. Revisor: 'Lumen' repete a 5.1 e 'Vento Sul' repete a 4.6."
     },
     {
       "id": "5.10",

@@ -922,11 +922,19 @@
       "title": "Financiar a empresa com dívida e leasing",
       "kind": "lesson",
       "module": "5",
-      "milestones": [],
+      "milestones": [
+        "bancos-ou-mercado",
+        "produtos-bancarios",
+        "emissao-e-tipos-de-divida",
+        "call-e-refinanciamento",
+        "leasing-preco-e-tipos",
+        "leasing-ou-financiar"
+      ],
       "fluency": true,
       "sources": [
         "berk pp.869-917",
-        "bancarios pp.53-73"
+        "bancarios p.53",
+        "bancarios pp.66-70"
       ],
       "covers": "Dívida bancária × mercado, debêntures, garantias, leasing × compra, factoring"
     },
@@ -935,13 +943,22 @@
       "title": "Securitização e a crise de 2008",
       "kind": "lesson",
       "module": "5",
-      "milestones": [],
+      "milestones": [
+        "mecanica-da-securitizacao",
+        "pre-pagamento-e-passthrough",
+        "cascata-e-tranches",
+        "correlacao-e-cdo-de-abs",
+        "subprime-e-contagio"
+      ],
       "fluency": true,
       "sources": [
-        "fab pp.289-367 (partes)",
+        "fab pp.289-312",
+        "fab pp.335-344",
+        "fab pp.360-362",
         "hull pp.223-238",
         "bkm pp.48-56",
-        "produtos slides 10-11"
+        "produtos pp.10-11",
+        "top-cvm p.86"
       ],
       "covers": "ABS, MBS, tranches, o subprime e o contágio"
     },
@@ -950,11 +967,21 @@
       "title": "Risco de crédito e derivativos de crédito",
       "kind": "lesson",
       "module": "5",
-      "milestones": [],
+      "milestones": [
+        "taxa-de-risco-e-sobrevivencia",
+        "recuperacao-e-spread-implicito",
+        "real-x-neutro-ao-risco",
+        "merton",
+        "cds-estrutura",
+        "avaliacao-de-cds"
+      ],
       "fluency": true,
       "sources": [
-        "hull pp.611-670",
-        "dam-iv pp.173-200 (partes)"
+        "hull pp.611-637",
+        "hull pp.638-641",
+        "hull pp.642-654",
+        "hull pp.668-670",
+        "dam-iv pp.197-199"
       ],
       "covers": "Probabilidade de default, recuperação, CDS, spread implícito"
     },
@@ -963,10 +990,21 @@
       "title": "Distressed: falência, subordinação e recuperação",
       "kind": "lesson",
       "module": "5",
-      "milestones": [],
+      "milestones": [
+        "por-que-e-como",
+        "plano-por-classes",
+        "valor-do-plano-e-briga",
+        "subordinacao-e-turnover",
+        "como-se-ganha",
+        "ponte-acao-opcao-e-brasil"
+      ],
       "fluency": true,
       "sources": [
-        "gatto pp.368-507 (partes)",
+        "gatto pp.369-393",
+        "gatto pp.397-407",
+        "gatto pp.421-424",
+        "gatto pp.459-472",
+        "gatto pp.485-487",
         "dam-iv pp.845-859"
       ],
       "covers": "Chapter 11 e recuperação judicial pelo lado do investidor, prioridade, ganhar em situações de estresse (o lado jurídico está na B1)"
@@ -976,7 +1014,13 @@
       "title": "Como funciona e como se avalia um banco",
       "kind": "lesson",
       "module": "5",
-      "milestones": [],
+      "milestones": [
+        "negocio-do-banco",
+        "por-que-nao-dcf-da-firma",
+        "roe-e-pvp",
+        "pdd-e-spread-economico",
+        "capital-e-rwa"
+      ],
       "fluency": true,
       "sources": [
         "mck pp.753-778",
@@ -990,7 +1034,13 @@
       "title": "Captar com ações: IPO, follow-on e venture capital",
       "kind": "lesson",
       "module": "5",
-      "milestones": [],
+      "milestones": [
+        "por-que-abrir-capital",
+        "rodadas-de-vc",
+        "processo-do-ipo",
+        "preco-greenshoe-e-custos",
+        "follow-on-e-direito-de-preferencia"
+      ],
       "fluency": true,
       "sources": [
         "berk pp.839-868",
