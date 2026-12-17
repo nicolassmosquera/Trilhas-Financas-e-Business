@@ -567,9 +567,9 @@
     {
       "id": "8.5",
       "title": "Gestão para valor",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Escrita 2026-12-17. Fluência: Grupo Taquara (divisões 9.600/3.636/686; Varejo com RONIC 7% < WACC 10%; venda com plano próprio 1.247, concorrente 1.837, oferta 1.500; recompra 262,5 sob teto de 3,0× no adverso; dividendo de 400 recusado; valor por ação 20,47). Erro do original em mck p.559 corrigido; Exhibit 33.11 (p.672) embaralhado. Fora: cap.30 comportamento (pp.590-604), engenharia financeira (pp.682-684), comunicação com investidores (cap.34 fora do intervalo). Next de fim de curso."
+      "notes": "Escrita 2026-12-17. Fluência: Grupo Taquara (divisões 9.600/3.636/686; Varejo com RONIC 7% < WACC 10%; venda com plano próprio 1.247, concorrente 1.837, oferta 1.500; recompra 262,5 sob teto de 3,0× no adverso; dividendo de 400 recusado; valor por ação 20,47). Erro do original em mck p.559 corrigido; Exhibit 33.11 (p.672) embaralhado. Fora: cap.30 comportamento (pp.590-604), engenharia financeira (pp.682-684), comunicação com investidores (cap.34 fora do intervalo). Next de fim de curso. Revisão 2026-12-17: pass na primeira revisão (contas, errata de p.559, citações, Next de fim de curso conferidos)."
     }
   ],
   "known_issues": [
@@ -592,5 +592,6 @@
     "hull (extract): sinais perdidos em vários números negativos (Tab.2.1, Tabs.5.5-5.6, eq.5.12, Exs.19.5, p.472, prob.19.24 — posições vendidas aparecem sem o sinal). hull eq.13.10 (1+p)² deveria ser (1−p)²; p.334 1,053→1,0513; p.86 'hedge de venda' é de compra; p.107 0,005→0,05.",
     "3.11 é densa (6 marcos cobrindo cap.25 e 26 do BKM); candidata a divisão se o criador quiser.",
     "5.1 e 5.2 são densas (5.2: gatto pp.128-246 + fab, 6 marcos). Decisão do builder (2026-12-17): manter unidades e mapa, com aviso de ritmo e núcleo/opcional no background; candidatas a divisão se o criador quiser."
-  ]
+  ],
+  "log": []
 }
