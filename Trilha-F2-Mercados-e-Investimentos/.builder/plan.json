@@ -234,16 +234,16 @@
     {
       "id": "3.4",
       "title": "Modelos de índice e beta",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: duas ações BR × Ibovespa (β 1,40 e 0,60, σM 5%): decomposição, R², teste de β=1, beta ajustado, covariância pelo modelo, carteira 50-50. 2ª tentativa: BKM cap.8 probs. 9-14. Corrigidos: bkm p.281 variância −200→−240; educapro p.47 (beta como correlação; beta Vale 1,18→1,238). Revisor: 6 marcos, e o último (carteira ativa/IR) pode invadir a 3.10."
+      "notes": "Fluência: duas ações BR × Ibovespa (β 1,40 e 0,60, σM 5%): decomposição, R², teste de β=1, beta ajustado, covariância pelo modelo, carteira 50-50. 2ª tentativa: BKM cap.8 probs. 9-14. Corrigidos: bkm p.281 variância −200→−240; educapro p.47 (beta como correlação; beta Vale 1,18→1,238). Revisor: 6 marcos, e o último (carteira ativa/IR) pode invadir a 3.10. Revisão 2026-12-17: fluência com n = 24 meses (EP 0,25/0,16 coerentes; t de A 1,6, não rejeita); armadilha 50-50 tirada do background; IR como medida remetida à 3.10; diff check pass."
     },
     {
       "id": "3.5",
       "title": "CAPM",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: rf 5%, mercado 11% σ18%; Alfa S.A. (σ40%, ρ0,30, prev. 9,5%) e Beta S.A. (σ22%, ρ0,90, prev. 11%): betas, retornos exigidos, alfas +0,5%/−0,6% (conferido pelo builder), CML × SML, zero-beta com E(rZ) 6,5%. Material: bkm p.333 hipótese '1(a)' é 2(a) na Tab. 9.1; 'preço do risco' difere entre Berk e BKM; Berk p.415 arredonda 0,536→0,54."
+      "notes": "Fluência: rf 5%, mercado 11% σ18%; Mantiqueira S.A. (era Alfa) (σ40%, ρ0,30, prev. 9,5%) e Tapajós S.A. (era Beta) (σ22%, ρ0,90, prev. 11%): betas, retornos exigidos, alfas +0,5%/−0,6% (conferido pelo builder), CML × SML, zero-beta com E(rZ) 6,5%. Material: bkm p.333 hipótese '1(a)' é 2(a) na Tab. 9.1; 'preço do risco' difere entre Berk e BKM; Berk p.415 arredonda 0,536→0,54. Revisão 2026-12-17: nomes trocados, Passes if 2 reescrito, 'tilt' traduzido; diff check pass."
     },
     {
       "id": "3.6",
