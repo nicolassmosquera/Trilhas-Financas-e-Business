@@ -52,7 +52,9 @@
       "berk cap.23 (pp.839-868)": "5.9",
       "berk caps.24-25 (pp.869-917)": "5.4",
       "berk cap.13 (pp.503-505)": "3.7: 1-7 e 14 em diante; 3.8: 8-13",
-      "dam-iv cap.21 questões 1-6 (pp.627-629)": "5.8 (segunda tentativa)"
+      "dam-iv cap.21 questões 1-6 (pp.627-629)": "5.8 (segunda tentativa)",
+      "berk cap.29 probs. 1-20 (pp.1016-1017)": "5.11 (10, 16, 19, 20 na segunda tentativa)",
+      "berk cap.28 probs. 1-18 (pp.991-993)": "5.10 (14 fluência; 15, 18, 16 segunda tentativa; 12, 13, 17 prática; 9 fora dos marcos)"
     },
     "languages": [
       "pt",
@@ -445,16 +447,16 @@
     {
       "id": "5.10",
       "title": "M&A visto pelo mercado",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita 2026-12-17. Fluência: Berk cap.28 prob. 14 (troca de ações sem sinergia; 37,14 / 27,86 / prêmio efetivo 11,4%, conferido pelo builder). Casos próprios: Granito/Aroeira, Altiplano. top-cvm pp.220-227 (OPA, tag along) com normas a confirmar."
     },
     {
       "id": "5.11",
       "title": "Governança corporativa e relações com investidores",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita 2026-12-17. Fluência: pirâmide familiar 60%·55%·51% (fluxo 16,83%, ganho ≈R$ 24,95 mi/ano, TD 1.000 × 1.250, desconto 20%) + conduta do RI + duas medidas. Extratos defasados (CVM 358/480, Novo Mercado 2012-13) marcados confirmar. Berk Fig. 29.3: 10% impresso, conta dá 9,3%."
     },
     {
       "id": "P5",
@@ -466,9 +468,9 @@
     {
       "id": "6.1",
       "title": "Orçamento, reserva de emergência e o custo do crédito",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita 2026-12-17. Fluência: Henrique, fatura R$ 6.000, folga R$ 900/mês; rotativo 13% a.m. (17 meses, R$ 14.851), consignado 24x 1,9% (CET 2,12% a.m. ≈ 28,7% a.a.), pessoal 12x 4,2% (CET 5,19% a.m. ≈ 83,6% a.a.), reserva (conferido pelo builder). Conteúdo quase todo fora do material (bancarios é antiga), sinalizado; taxas e regras marcadas confirmar."
     },
     {
       "id": "6.2",

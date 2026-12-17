@@ -1056,12 +1056,20 @@
       "title": "M&A visto pelo mercado",
       "kind": "lesson",
       "module": "5",
-      "milestones": [],
+      "milestones": [
+        "processo-de-venda",
+        "premio-e-sinergias",
+        "pagamento-em-dinheiro-ou-acoes",
+        "quem-captura-o-valor",
+        "ofertas-hostis-e-defesas",
+        "desinvestimentos"
+      ],
       "fluency": true,
       "sources": [
-        "rosen pp.306-405 (partes)",
         "berk pp.963-993",
-        "mck pp.605-652 (partes)"
+        "rosen pp.308-345, 376 (partes)",
+        "mck pp.605-651 (partes)",
+        "top-cvm pp.220-227"
       ],
       "covers": "Processo de venda e de compra, prêmio de controle, sinergias, desinvestimentos"
     },
@@ -1070,12 +1078,19 @@
       "title": "Governança corporativa e relações com investidores",
       "kind": "lesson",
       "module": "5",
-      "milestones": [],
+      "milestones": [
+        "agente-principal-e-governanca",
+        "direitos-do-acionista",
+        "conselho-e-monitoramento",
+        "controle-piramides-e-expropriacao",
+        "segmentos-de-listagem-e-novo-mercado",
+        "relacoes-com-investidores"
+      ],
       "fluency": true,
       "sources": [
-        "top-cvm pp.122-210",
-        "berk pp.994-1017",
-        "ibri pp.54-93",
+        "top-cvm pp.124-134, 144-151, 156-179, 182-207, 251-254",
+        "berk pp.994-1004, 1009-1017",
+        "ibri pp.59-60, 62-68, 78-85",
         "mck pp.687-708"
       ],
       "covers": "Direitos do acionista, conselho, Novo Mercado, conflitos de agência, comunicação com o mercado"
@@ -1098,10 +1113,18 @@
       "title": "Orçamento, reserva de emergência e o custo do crédito",
       "kind": "lesson",
       "module": "6",
-      "milestones": [],
+      "milestones": [
+        "orcamento-e-reserva",
+        "cet-e-taxa-nominal",
+        "rotativo-e-cheque-especial",
+        "cdc-consignado-e-pessoal",
+        "qual-divida-primeiro"
+      ],
       "fluency": true,
       "sources": [
-        "bancarios pp.53-73 (produtos de crédito)",
+        "bancarios pp.58-59, 66-67, 69-72",
+        "orama pp.11-12",
+        "cpa10 p.78",
         "conhecimento do tutor"
       ],
       "covers": "Orçamento, reserva, rotativo do cartão, cheque especial, CDC, consignado, custo efetivo total"
