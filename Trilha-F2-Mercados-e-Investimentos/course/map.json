@@ -1134,11 +1134,17 @@
       "title": "Decisões grandes: financiar, consórcio, alugar ou comprar",
       "kind": "lesson",
       "module": "6",
-      "milestones": [],
+      "milestones": [
+        "sac-price-na-decisao",
+        "indexador-e-amortizacao-extra",
+        "consorcio-versus-financiamento",
+        "alugar-ou-comprar",
+        "carro-e-leasing"
+      ],
       "fluency": true,
       "sources": [
-        "bancarios pp.53-73 (leasing, consórcio)",
-        "berk pp.892-917 (partes)",
+        "bancarios pp.67-69",
+        "berk pp.893-898, 909-913",
         "conhecimento do tutor"
       ],
       "covers": "Financiamento imobiliário (SAC × Price aplicados), consórcio × financiamento, alugar × comprar (imóvel e carro), leasing"
@@ -1148,11 +1154,18 @@
       "title": "Imposto de renda sobre investimentos",
       "kind": "lesson",
       "module": "6",
-      "milestones": [],
+      "milestones": [
+        "mapa-tributario",
+        "renda-fixa-iof-e-come-cotas",
+        "acoes-e-isencao-de-20-mil",
+        "day-trade-fii-etf-bdr",
+        "prejuizo-e-darf",
+        "declaracao-e-exterior"
+      ],
       "fluency": true,
       "sources": [
-        "cpa20 pp.79-86",
-        "cpa10 pp.62-66",
+        "cpa20 pp.79-85",
+        "cpa10 pp.62-65",
         "top-cvm pp.116-117",
         "orama p.25"
       ],
