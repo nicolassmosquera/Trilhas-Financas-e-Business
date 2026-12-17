@@ -1216,13 +1216,19 @@
       "title": "Perfil do investidor e alocação por objetivo",
       "kind": "lesson",
       "module": "6",
-      "milestones": [],
+      "milestones": [
+        "suitability-e-perfil",
+        "objetivos-e-restricoes",
+        "alocacao-estrategica",
+        "alocacao-por-objetivo",
+        "rebalanceamento-e-ips"
+      ],
       "fluency": true,
       "sources": [
-        "cpa10 pp.19-30, 39-44",
-        "cpa20 pp.97-108",
-        "bkm pp.988-1023",
-        "graham pp.102-146"
+        "cpa10 pp.28-30, 39-43",
+        "cpa20 pp.105-108",
+        "bkm pp.988-1015",
+        "graham pp.102-136 (partes)"
       ],
       "covers": "Suitability, horizonte e objetivos, alocação estratégica, rebalanceamento"
     },
