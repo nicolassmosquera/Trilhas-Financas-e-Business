@@ -1393,10 +1393,16 @@
       "title": "Gestão para valor",
       "kind": "lesson",
       "module": "8",
-      "milestones": [],
+      "milestones": [
+        "melhor-dono",
+        "portfolio-e-diversificacao",
+        "direcionadores-de-valor",
+        "estrutura-de-capital-e-rating",
+        "payout-e-recompra"
+      ],
       "fluency": true,
       "sources": [
-        "mck pp.547-604, 653-686"
+        "mck pp.547-589, 653-681, 685"
       ],
       "covers": "Portfólio corporativo, estrutura de capital e payout pela ótica da gestão"
     }
