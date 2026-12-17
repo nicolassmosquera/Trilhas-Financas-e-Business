@@ -1374,11 +1374,17 @@
       "title": "Alto crescimento, cíclicas, startups e empresas sem lucro",
       "kind": "lesson",
       "module": "8",
-      "milestones": [],
+      "milestones": [
+        "comecar-pelo-futuro",
+        "cenarios-ponderados",
+        "ciclicas-e-commodities",
+        "empresa-privada",
+        "expectativas-e-preco"
+      ],
       "fluency": true,
       "sources": [
-        "mck pp.729-752",
-        "dam-iv pp.630-720"
+        "mck pp.729-743, 745-752",
+        "dam-iv pp.636-643, 662-664, 667-672, 675-676, 678-683, 686-693, 696-697, 703-709"
       ],
       "covers": "Avaliar de trás para frente, cenários, ciclos, empresas privadas"
     },
