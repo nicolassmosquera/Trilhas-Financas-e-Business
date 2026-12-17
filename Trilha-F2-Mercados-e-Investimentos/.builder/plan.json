@@ -468,23 +468,23 @@
     {
       "id": "6.1",
       "title": "Orçamento, reserva de emergência e o custo do crédito",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Escrita 2026-12-17. Fluência: Henrique, fatura R$ 6.000, folga R$ 900/mês; rotativo 13% a.m. (17 meses, R$ 14.851), consignado 24x 1,9% (CET 2,12% a.m. ≈ 28,7% a.a.), pessoal 12x 4,2% (CET 5,19% a.m. ≈ 83,6% a.a.), reserva (conferido pelo builder). Conteúdo quase todo fora do material (bancarios é antiga), sinalizado; taxas e regras marcadas confirmar."
+      "notes": "Escrita 2026-12-17. Fluência: Henrique, fatura R$ 6.000, folga R$ 900/mês; rotativo 13% a.m. (17 meses, R$ 14.851), consignado 24x 1,9% (CET 2,12% a.m. ≈ 28,7% a.a.), pessoal 12x 4,2% (CET 5,19% a.m. ≈ 83,6% a.a.), reserva (conferido pelo builder). Conteúdo quase todo fora do material (bancarios é antiga), sinalizado; taxas e regras marcadas confirmar. Revisão 2026-12-17: uma Prediction, CET 156,4%, desconto como retomada da 5.4, capitalização só ponteiro, fontes corrigidas, Henrique servidor, marco qual-divida-primeiro viável (folga 1.300), armadilha a 14%, aviso de unidade longa; diff check pass."
     },
     {
       "id": "6.2",
       "title": "Decisões grandes: financiar, consórcio, alugar ou comprar",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Escrita 2026-12-17. Fluência: Tereza e Davi, R$ 375 mil em 300 meses a 0,9% a.m. (Price 3.621,33 passa na regra de 30%, SAC 1ª 4.625 não passa; saldo Price em 60 meses 355.516; alugar × comprar com equilíbrio em g ≈ 7,9% a.a.). Consórcio e financiamento imobiliário fora do material (bancarios não trata), marcados confirmar."
+      "notes": "Escrita 2026-12-17. Fluência: Tereza e Davi, R$ 375 mil em 300 meses a 0,9% a.m. (Price 3.621,33 passa na regra de 30%, SAC 1ª 4.625 não passa; saldo Price em 60 meses 355.516; alugar × comprar com equilíbrio em g ≈ 7,9% a.a.). Consórcio e financiamento imobiliário fora do material (bancarios não trata), marcados confirmar. Revisão 2026-12-17: uma Prediction, leasing reduzido a retomada da 5.4 (marco carro-e-leasing curto), aviso de unidade longa, citação bancarios alinhada ao mapa; diff check pass."
     },
     {
       "id": "6.3",
       "title": "Imposto de renda sobre investimentos",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Escrita 2026-12-17. Fluência: Camila, 3 meses (DARF mar. R$ 580, abr. R$ 375 com compensação, maio R$ 450 × 0 separando lotes; CDB dia 25: IOF 24, IR 28,35, líquido 97,65), conferido pelo builder. Extrato do IOF com 10 de 30 linhas (regra de formação dada). Erros do material corrigidos no skill; regras pós-2023 marcadas confirmar."
+      "notes": "Escrita 2026-12-17. Fluência: Camila, 3 meses (DARF mar. R$ 580, abr. R$ 375 com compensação, maio R$ 450 × 0 separando lotes; CDB dia 25: IOF 24, IR 28,35, líquido 97,65), conferido pelo builder. Extrato do IOF com 10 de 30 linhas (regra de formação dada). Erros do material corrigidos no skill; regras pós-2023 marcadas confirmar. Revisão 2026-12-17: FII por DARF (confirmar), ETF de renda fixa 15%, ressalva Lei 15.270 na declaração, IOF 9 linhas, aviso de unidade longa; diff check pass."
     },
     {
       "id": "6.4",
