@@ -127,23 +127,23 @@
     {
       "id": "1.4",
       "title": "Câmbio e o balanço de pagamentos",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: Metalúrgica Aurora (paga US$3,0M, recebe US$1,2M em 180d; termo por paridade coberta R$5,7076, hedge natural + termo, cenários 6,20/5,30, arbitragem a 5,65). Berk 31 P12 usado em marco. bancarios pp.78-86 é pré-Lei 14.286/2021 (sinalizado). Revisor: conferir o número da Resolução BCB citada e a convenção de E do Blanchard (inversa)."
+      "notes": "Fluência: Metalúrgica Aurora (paga US$3,0M, recebe US$1,2M em 180d; termo por paridade coberta R$5,7076, hedge natural + termo, cenários 6,20/5,30, arbitragem a 5,65). Berk 31 P12 usado em marco. bancarios pp.78-86 é pré-Lei 14.286/2021 (sinalizado). Revisor: conferir o número da Resolução BCB citada e a convenção de E do Blanchard (inversa). Revisão 2026-12-17: sinais da exposição corrigidos (vendida em dólar; hedge = comprar dólar a termo; travar 3,0 deixa comprada em 1,2); diff check pass (a última frase, de uma palavra, conferida pelo builder)."
     },
     {
       "id": "1.5",
       "title": "Do pedido ao pregão: ofertas, bolsa, balcão e ordens",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: A = BKM cap.3 problema 6 (Dée Trader, margem); B = livro de ofertas ABCD3 (limitada parcial, a mercado, D+2). TOP e educapro datados (BM&FBOVESPA/CBLC, D+3, ICVM 400/461): D+2 e B3 por conhecimento próprio, sinalizado. top-cvm p.294 truncada (não citar). Revisor: limites atuais de circuit breaker e teto do MRP."
+      "notes": "Fluência: A = BKM cap.3 problema 6 (Dée Trader, margem); B = livro de ofertas ABCD3 (limitada parcial, a mercado, D+2). TOP e educapro datados (BM&FBOVESPA/CBLC, D+3, ICVM 400/461): D+2 e B3 por conhecimento próprio, sinalizado. top-cvm p.294 truncada (não citar). Revisor: limites atuais de circuit breaker e teto do MRP. Revisão 2026-12-17: circuit breaker e MRP marcados confirmar; diff check pass."
     },
     {
       "id": "1.6",
       "title": "Fundos de investimento",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência nova em 3 partes (come-cotas em cotas, liquidação do administrador e FGC, ponto de equilíbrio entre estruturas de taxa); reserva: BKM cap.4 probs. 19 e 22. CC 4.2 usado na aula. Fora do material, sinalizado: CVM 175, Lei 14.754/2023, qualificado R$1 mi. Revisor: a menção à proposta de alíquota única de 2025 está como 'confirmar'."
+      "notes": "Fluência nova em 3 partes (come-cotas em cotas, liquidação do administrador e FGC, ponto de equilíbrio entre estruturas de taxa); reserva: BKM cap.4 probs. 19 e 22. CC 4.2 usado na aula. Fora do material, sinalizado: CVM 175, Lei 14.754/2023, qualificado R$1 mi. Revisor: a menção à proposta de alíquota única de 2025 está como 'confirmar'. Revisão 2026-12-17: Zênite declarado multimercado; fluência (b) refeita (carteira 70/20/10, perda máx. R$12.816; FGC não cobre); diff check pass."
     },
     {
       "id": "P1",
@@ -155,23 +155,23 @@
     {
       "id": "2.1",
       "title": "O título de dívida: características, emissores e riscos",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: debênture fictícia 'Aurora 2035' com call × gêmeo sem call; reinvestimento a 7%. Corrigido no skill: fab p.65 spread 3 1/32 → 1/32. bkm p.73+ fora de escopo (cita só pp.60-72 na prática). Revisor: 'Aurora' repete nomes da 1.1 e da 1.4."
+      "notes": "Fluência: debênture fictícia 'Aurora 2035' com call × gêmeo sem call; reinvestimento a 7%. Corrigido no skill: fab p.65 spread 3 1/32 → 1/32. bkm p.73+ fora de escopo (cita só pp.60-72 na prática). Revisor: 'Aurora' repete nomes da 1.1 e da 1.4. Revisão 2026-12-17: pass."
     },
     {
       "id": "2.2",
       "title": "Renda fixa no Brasil: Tesouro Direto, bancários e o FGC",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: Marina, R$400 mil por 420 dias, CDI 14%: CDB 110% × LCI 88% × LCA 94% × Tesouro Selic, gross-up, alocação respeitando o FGC (com juros), mudança de conglomerado. Corrigidos: produtos p.6 (poupança é isenta), ps p.12 (janela do FGC 4 anos, não 2), tesouro p.23 (PU 730,21, não 735,29), orama p.20 'LTF'. Valores atuais do FGC e de LCI/LCA marcados 'confirmar'."
+      "notes": "Fluência: Marina, R$400 mil por 420 dias, CDI 14%: CDB 110% × LCI 88% × LCA 94% × Tesouro Selic, gross-up, alocação respeitando o FGC (com juros), mudança de conglomerado. Corrigidos: produtos p.6 (poupança é isenta), ps p.12 (janela do FGC 4 anos, não 2), tesouro p.23 (PU 730,21, não 735,29), orama p.20 'LTF'. Valores atuais do FGC e de LCI/LCA marcados 'confirmar'. Revisão 2026-12-17: pass."
     },
     {
       "id": "2.3",
       "title": "Preço e taxa: yield to maturity, spot e forward",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência base 252: PU de LTN 378 du, bootstrapping do spot de 756 du com título de cupom 12% a 1014,80, forwards, YTM (862,08; 11,50%; 11,61%/12,91%; 11,39%). PU/NTN-F sinalizados fora do material."
+      "notes": "Fluência base 252: PU de LTN 378 du, bootstrapping do spot de 756 du com título de cupom 12% a 1014,80, forwards, YTM (862,08; 11,50%; 11,61%/12,91%; 11,39%). PU/NTN-F sinalizados fora do material. Revisão 2026-12-17: pass."
     },
     {
       "id": "2.4",
