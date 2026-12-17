@@ -335,7 +335,7 @@
       "title": "Opções: mecânica, propriedades e estratégias",
       "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: Vento Sul Energia (S 40, K 42, 6m, r 10%, dividendo 1,00 em 2m, call 3,20, put 4,60): arbitragem de paridade (44,14 × 44,60), put justa 4,14 (conferido pelo builder), straddle 42 × strangle 38/46 em 7 cenários. 2ª tentativa: hull 11.11, 11.12, 11.14, 11.15, 11.24, 12.7, 12.12, 12.21, 12.22, berk 18-19. Extrato: Tab.11.1 e Ex.11.3 sem ≥/≤ e sinais. educapro: tabela de séries (agosto H/T), 'Petrobras PM'→PN; regras B3 a confirmar. Revisão 2026-12-17: pass."
+      "notes": "Fluência: Caravela Energia (S 40, K 42, 6m, r 10%, dividendo 1,00 em 2m, call 3,20, put 4,60): arbitragem de paridade (44,14 × 44,60), put justa 4,14 (conferido pelo builder), straddle 42 × strangle 38/46 em 7 cenários. 2ª tentativa: hull 11.11, 11.12, 11.14, 11.15, 11.24, 12.7, 12.12, 12.21, 12.22, berk 18-19. Extrato: Tab.11.1 e Ex.11.3 sem ≥/≤ e sinais. educapro: tabela de séries (agosto H/T), 'Petrobras PM'→PN; regras B3 a confirmar. Revisão 2026-12-17: pass."
     },
     {
       "id": "4.7",
@@ -424,23 +424,23 @@
     {
       "id": "5.7",
       "title": "Distressed: falência, subordinação e recuperação",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: Têxtil Serra Azul (DIP/adm 60, 1ª garantia 180, sênior 300, sub 150, exit financing 240): plano a 480 → sênior fulcrum com 80%; comprando a 45, 1,78x e 46,8% a.a. em 18 meses; empate num plano de 375 (conferido pelo builder); plano a 600 × valor verdadeiro 480: 66,7% do crédito, 1,48x. Lei 11.101/14.112 fora do material, remete à B1 3.3. Revisor: 'Serra Azul' também é a ação da P4."
+      "notes": "Fluência: Têxtil Serra Azul (DIP/adm 60, 1ª garantia 180, sênior 300, sub 150, exit financing 240): plano a 480 → sênior fulcrum com 80%; comprando a 45, 1,78x e 46,8% a.a. em 18 meses; empate num plano de 375 (conferido pelo builder); plano a 600 × valor verdadeiro 480: 66,7% do crédito, 1,48x. Lei 11.101/14.112 fora do material, remete à B1 3.3. Revisor: 'Serra Azul' também é a ação da P4. Revisão 2026-12-17: Passes if 3 e 4 checáveis (83,3%), aviso de unidade longa; marco como-se-ganha alinhado ao núcleo pelo builder; diff check pass."
     },
     {
       "id": "5.8",
       "title": "Como funciona e como se avalia um banco",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: banco fictício Ipê — margem 1.180, lucro 246, eficiência 43,9%, ROE 13,67%, Basileia 12,5% (folga 288, RWA máx ≈17.143), P/VP justo 0,96 com ke 14%, g 6% (conferido pelo builder); PDD +100 → ROE 10,3%, P/VP 0,54. 2ª tentativa: dam-iv pp.627-629 questões 1-6. Erros: dam-iv p.608 HSBC 729 pence (conta dá ≈815), p.607 fórmula de g ambígua; mck p.763 fração truncada; bancarios pp.91-97 quase inútil (FGC R$20 mil defasado)."
+      "notes": "Fluência: banco fictício Ipê — margem 1.180, lucro 246, eficiência 43,9%, ROE 13,67%, Basileia 12,5% (folga 288, RWA máx ≈17.143), P/VP justo 0,96 com ke 14%, g 6% (conferido pelo builder); PDD +100 → ROE 10,3%, P/VP 0,54. 2ª tentativa: dam-iv pp.627-629 questões 1-6. Erros: dam-iv p.608 HSBC 729 pence (conta dá ≈815), p.607 fórmula de g ambígua; mck p.763 fração truncada; bancarios pp.91-97 quase inútil (FGC R$20 mil defasado). Revisão 2026-12-17: Banco Jacarandá (era Ipê), HSBC ROE 6,75% com errata, aviso de unidade longa (ideia do spread econômico no núcleo, alinhada pelo builder); diff check pass."
     },
     {
       "id": "5.9",
       "title": "Captar com ações: IPO, follow-on e venture capital",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: berk cap.23 prob.13 (US$93 mi, 750 mi, preço justo 65,70, custo 157 mi = spread 7 + underpricing 150). 2ª tentativa: probs. 9, 14, 15. Casos de aula: Lumen (VC com preferência de liquidação) e Vento Sul (greenshoe). Erro: berk p.844 tabela mostra US$0,67 também para a Série A. top-cvm/ibri datados (ICVM 400/480); Res. CVM 160 e 80 sinalizadas. top-cvm pp.220-228 (OPA) deixadas para a 5.10. Revisor: 'Lumen' repete a 5.1 e 'Vento Sul' repete a 4.6."
+      "notes": "Fluência: berk cap.23 prob.13 (US$93 mi, 750 mi, preço justo 65,70, custo 157 mi = spread 7 + underpricing 150). 2ª tentativa: probs. 9, 14, 15. Casos de aula: Lumen (VC com preferência de liquidação) e Vento Sul (greenshoe). Erro: berk p.844 tabela mostra US$0,67 também para a Série A. top-cvm/ibri datados (ICVM 400/480); Res. CVM 160 e 80 sinalizadas. top-cvm pp.220-228 (OPA) deixadas para a 5.10. Revisor: 'Lumen' repete a 5.1 e 'Vento Sul' repete a 4.6. Revisão 2026-12-17: Caravela Energia (era Vento Sul), GP/LP/carry remetido à 3.11, aviso de unidade longa alinhado ao marco processo-do-ipo pelo builder; diff check pass."
     },
     {
       "id": "5.10",
