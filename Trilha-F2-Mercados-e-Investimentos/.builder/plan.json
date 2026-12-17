@@ -381,23 +381,23 @@
     {
       "id": "5.1",
       "title": "O mercado de crédito alavancado e o ciclo de crédito",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: Lumen Embalagens — notes 8% semestral 3 anos a 90 (yield 12,07%, spread 797 bp sobre Treasury 4,1%), choques de +150 bp no Treasury e +300 bp no spread, cotação 89/91 com accrued, flex de 125 bp e hung deal (yield e cotação conferidos pelo builder). Gatto sem exercícios nessas páginas. Erros: gatto p.86 Lehman 'Chapter 7' (foi 11), data da Enron pp.79×82, p.106 duration como payback, p.122 carry, p.126 'fully unwritten'. Fig.3.5 ausente."
+      "notes": "Fluência: Rochedo Embalagens — notes 8% semestral 3 anos a 90 (yield 12,07%, spread 797 bp sobre Treasury 4,1%), choques de +150 bp no Treasury e +300 bp no spread, cotação 89/91 com accrued, flex de 125 bp e hung deal (yield e cotação conferidos pelo builder). Gatto sem exercícios nessas páginas. Erros: gatto p.86 Lehman 'Chapter 7' (foi 11), data da Enron pp.79×82, p.106 duration como payback, p.122 carry, p.126 'fully unwritten'. Fig.3.5 ausente. Revisão 2026-12-17: caso renomeado (Rochedo), números de 2022 tirados de loans-e-bonds, parágrafo de ritmo; diff check pass."
     },
     {
       "id": "5.2",
       "title": "Analisar um crédito: os sete passos",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: Tramontana Eletro S.A. — EBITDA ajustado 312 (gestão 337 somando frete recorrente), alavancagem 1,44x 1º lien / 2,24x total, cobertura 2,8x, ajustada por aluguéis 2,9x, liquidez 200 (caixa + borrowing base, não o limite), FCF 74/30, vencimento de 250 no ano 3, opinião em 8 linhas. Erros: gatto p.231 LTV 321.500→321.000, p.190 WorldCom 2022→2002, JCP SSS −25,1/−25,2 e ratings por datas; fab Exhibit A3 medianas inadequadas para Bergen; fab p.461 dívida longa reclassificada. Figuras do gatto sem texto (6.3, 6.11, 8.11, 9.4, 9.7, 9.18). Fora do material: 4 Cs mapeados, IFRS 16 × regra de 8x."
+      "notes": "Fluência: Tramontana Eletro S.A. — EBITDA ajustado 312 (gestão 337 somando frete recorrente), alavancagem 1,44x 1º lien / 2,24x total, cobertura 2,8x, ajustada por aluguéis 2,9x, liquidez 200 (caixa + borrowing base, não o limite), FCF 74/30, vencimento de 250 no ano 3, opinião em 8 linhas. Erros: gatto p.231 LTV 321.500→321.000, p.190 WorldCom 2022→2002, JCP SSS −25,1/−25,2 e ratings por datas; fab Exhibit A3 medianas inadequadas para Bergen; fab p.461 dívida longa reclassificada. Figuras do gatto sem texto (6.3, 6.11, 8.11, 9.4, 9.7, 9.18). Fora do material: 4 Cs mapeados, IFRS 16 × regra de 8x. Revisão 2026-12-17: aviso de unidade longa com núcleo/opcionais, opcionais comprimidos; diff check pass."
     },
     {
       "id": "5.3",
       "title": "Projeção, estrutura e covenants; o memo de crédito",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: Embalagens Vale Verde — EBITDA da gestão 104,4, piso com cushion de 20% 83,52, covenant 4,31x; estresse (receita 425, variável 54%) EBITDA 45,5, 7,9x, cobertura 0,44x; quebra a receita 486,5 (−8,2%); liquidação 235,52: banco 100%, debêntures 22,2% (imobilizado a 50%: 1,5%). Não é memo completo (P5). gatto pp.327-329 (memos VCC/HCA) reservadas para P5. Erros: gatto p.293 pesos D/E invertidos texto×tabela, p.271 revolver anos 1-4 × tabela, p.299 Fig.12.3 sem texto."
+      "notes": "Fluência: Embalagens Cedrinho — EBITDA da gestão 104,4, piso com cushion de 20% 83,52, covenant 4,31x; estresse (receita 425, variável 54%) EBITDA 45,5, 7,9x, cobertura 0,44x; quebra a receita 486,5 (−8,2%); liquidação 235,52: banco 100%, debêntures 22,2% (imobilizado a 50%: 1,5%). Não é memo completo (P5). gatto pp.327-329 (memos VCC/HCA) reservadas para P5. Erros: gatto p.293 pesos D/E invertidos texto×tabela, p.271 revolver anos 1-4 × tabela, p.299 Fig.12.3 sem texto. Revisão 2026-12-17: caso renomeado (Cedrinho), TM Corp com anos separados e em US$ mil (moeda unificada pelo builder); diff check pass."
     },
     {
       "id": "5.4",
@@ -586,6 +586,7 @@
     "bkm p.862 Tab.24.1: beta de Q impresso 1,3 (texto e alfa pedem 1,25); p.860: M² −1,29%. cpa20 p.113: 'Sharpe não pode ser negativo' (falso); p.114: Sharpe modificado com σ errado no denominador; p.120 sem camada de texto. Tracking error: σ(e) no BKM, σ(R_fundo−R_bench) na CPA.",
     "hull pp.156-161 (extract): sinais perdidos nas Tabs. 5.5 e 5.6 e na eq. 5.12; p.161 |r−q| deveria ser r−q. fab-wb cap.6 Q4: current yields ≠ cupom/preço; cap.5 Q10/11 dependem do Exhibit 5 (ausente).",
     "hull (extract): sinais perdidos em vários números negativos (Tab.2.1, Tabs.5.5-5.6, eq.5.12, Exs.19.5, p.472, prob.19.24 — posições vendidas aparecem sem o sinal). hull eq.13.10 (1+p)² deveria ser (1−p)²; p.334 1,053→1,0513; p.86 'hedge de venda' é de compra; p.107 0,005→0,05.",
-    "3.11 é densa (6 marcos cobrindo cap.25 e 26 do BKM); candidata a divisão se o criador quiser."
+    "3.11 é densa (6 marcos cobrindo cap.25 e 26 do BKM); candidata a divisão se o criador quiser.",
+    "5.1 e 5.2 são densas (5.2: gatto pp.128-246 + fab, 6 marcos). Decisão do builder (2026-12-17): manter unidades e mapa, com aviso de ritmo e núcleo/opcional no background; candidatas a divisão se o criador quiser."
   ]
 }
