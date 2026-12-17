@@ -297,23 +297,23 @@
     {
       "id": "4.1",
       "title": "Termo e futuro: a mecânica na B3",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: Rações Cantagalo, 30 contratos de milho comprados a R$70,00, conta de margem D1-D7 (chamadas 29.700 e 18.900, saque 28.350 em D5, ajuste −51.300, preço efetivo 70,00, pico 120.600; conferido pelo builder), termo × futuro, cascata de garantias. 2ª tentativa: hull 2.30, 2.11, 2.3, 2.15, 1.5, 1.6, 1.19, 2.27. Corrigidos: top-deriv p.56/top-cvm p.332 tabela do dólar (R$6.600→6.660), hull p.65 1.434,80×1.434,30, Tab.2.1 sem sinais, top-cvm p.314 quadro impreciso, top-deriv p.58 dias corridos×252. Fora do material: B3 pós-2017, CORE, minidólar."
+      "notes": "Fluência: Rações Cantagalo, 30 contratos de milho comprados a R$70,00, conta de margem D1-D7 (chamadas 29.700 e 18.900, saque 28.350 em D5, ajuste −51.300, preço efetivo 70,00, pico 120.600; conferido pelo builder), termo × futuro, cascata de garantias. 2ª tentativa: hull 2.30, 2.11, 2.3, 2.15, 1.5, 1.6, 1.19, 2.27. Corrigidos: top-deriv p.56/top-cvm p.332 tabela do dólar (R$6.600→6.660), hull p.65 1.434,80×1.434,30, Tab.2.1 sem sinais, top-cvm p.314 quadro impreciso, top-deriv p.58 dias corridos×252. Fora do material: B3 pós-2017, CORE, minidólar. Revisão 2026-12-17: uma só Prediction; pergunta do marco camara-de-compensacao trocada duas vezes (a primeira versão copiava a fluência (d)); a final pergunta por que a câmara não perde com a queda do preço e o que não garante (verificada pelo builder)."
     },
     {
       "id": "4.2",
       "title": "Hedge com futuros",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: cross hedge de milho (σS 4,50, σF 3,00, ρ 0,8; h*=1,2; 240 contratos; custo efetivo 62,60 × 63,50 com h=1 × 68,00 sem hedge; base −8,00→−6,50; conferido pelo builder) + beta 0,8→0,3 numa carteira de R,5 mi (127 WIN vendidos). Corrigidos: hull p.86 'hedge de venda' (é de compra), p.107 0,005→0,05, 'centavos por iene' no Ex.3.1. Tamanhos WIN/IND, DOL/WDO, BGI, CCM marcados 'confirmar'. Hull 3.22 (termo do ouro) não usado por ninguém; Berk 6 (margem) a conferir com a 4.1."
+      "notes": "Fluência: cross hedge de milho (σS 4,50, σF 3,00, ρ 0,8; h*=1,2; 240 contratos; custo efetivo 62,60 × 63,50 com h=1 × 68,00 sem hedge; base −8,00→−6,50; conferido pelo builder) + beta 0,8→0,3 numa carteira de R,5 mi (127 WIN vendidos). Corrigidos: hull p.86 'hedge de venda' (é de compra), p.107 0,005→0,05, 'centavos por iene' no Ex.3.1. Tamanhos WIN/IND, DOL/WDO, BGI, CCM marcados 'confirmar'. Hull 3.22 (termo do ouro) não usado por ninguém; Berk 6 (margem) a conferir com a 4.1. Revisão 2026-12-17: equívoco com números próprios (não os da fluência), Expected (a) corrigido; diff check pass."
     },
     {
       "id": "4.3",
       "title": "Preço a termo e futuro",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: índice IXB (S0 120.000, r 12%, q 5%, T 0,5): F0≈124.274; cash-and-carry contra 125.500 (≈1.226); termo K 121.000 com f≈+3.084; milho u 3% (limite 107,79, y≈17,0%), ouro × milho, contango/backwardation (conferido pelo builder). 2ª tentativa: hull 5.4, 5.10-5.12, 5.27, 5.31, 5.33; marcos usam 5.1-5.3, 5.5, 5.6, 5.8, 5.9, 5.15, 5.21, 5.25, 5.29, 5.30. Extrato: sinais perdidos nas Tabs. 5.5/5.6 e eq. 5.12 (p.156); p.161 |r−q| deveria ser r−q. Fora do material: base 252, futuro de dólar, Ibovespa como índice de retorno total (confirmar)."
+      "notes": "Fluência: índice IXB (S0 120.000, r 12%, q 5%, T 0,5): F0≈124.274; cash-and-carry contra 125.500 (≈1.226); termo K 121.000 com f≈+3.084; milho u 3% (limite 107,79, y≈17,0%), ouro × milho, contango/backwardation (conferido pelo builder). 2ª tentativa: hull 5.4, 5.10-5.12, 5.27, 5.31, 5.33; marcos usam 5.1-5.3, 5.5, 5.6, 5.8, 5.9, 5.15, 5.21, 5.25, 5.29, 5.30. Extrato: sinais perdidos nas Tabs. 5.5/5.6 e eq. 5.12 (p.156); p.161 |r−q| deveria ser r−q. Fora do material: base 252, futuro de dólar, Ibovespa como índice de retorno total (confirmar). Revisão 2026-12-17: pass."
     },
     {
       "id": "4.4",
