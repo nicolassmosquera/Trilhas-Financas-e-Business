@@ -1237,7 +1237,14 @@
       "title": "Projeto — plano financeiro pessoal",
       "kind": "practice",
       "module": "6",
-      "milestones": [],
+      "milestones": [
+        "orcamento-e-reserva",
+        "ordem-das-dividas",
+        "metas-e-valor-presente",
+        "carteira-por-objetivo",
+        "ir-e-previdencia",
+        "seguros-que-faltam"
+      ],
       "fluency": true,
       "sources": [
         "os materiais do módulo",
