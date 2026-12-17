@@ -1122,9 +1122,8 @@
       ],
       "fluency": true,
       "sources": [
-        "bancarios pp.58-59, 66-67, 69-72",
+        "bancarios pp.66-67, 69-71",
         "orama pp.11-12",
-        "cpa10 p.78",
         "conhecimento do tutor"
       ],
       "covers": "Orçamento, reserva, rotativo do cartão, cheque especial, CDC, consignado, custo efetivo total"
@@ -1144,7 +1143,6 @@
       "fluency": true,
       "sources": [
         "bancarios pp.67-69",
-        "berk pp.893-898, 909-913",
         "conhecimento do tutor"
       ],
       "covers": "Financiamento imobiliário (SAC × Price aplicados), consórcio × financiamento, alugar × comprar (imóvel e carro), leasing"
@@ -1258,10 +1256,17 @@
       "title": "Graham: investimento × especulação e margem de segurança",
       "kind": "lesson",
       "module": "7",
-      "milestones": [],
+      "milestones": [
+        "definicao-investimento-especulacao",
+        "sr-mercado",
+        "margem-de-seguranca",
+        "graham-e-a-hme"
+      ],
       "fluency": true,
       "sources": [
-        "graham pp.32-78, 202-239, 526-560"
+        "graham pp.32-60",
+        "graham pp.202-231 (partes)",
+        "graham pp.526-548"
       ],
       "covers": "Investidor defensivo × empreendedor, o Sr. Mercado, margem de segurança"
     },
