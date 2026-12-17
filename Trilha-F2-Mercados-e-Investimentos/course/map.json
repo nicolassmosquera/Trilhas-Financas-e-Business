@@ -1250,10 +1250,20 @@
       "title": "Prática — simulado CPA-20",
       "kind": "practice",
       "module": "6",
-      "milestones": [],
+      "milestones": [
+        "regulacao-e-sfn",
+        "fundos-regras",
+        "renda-fixa-acoes-emissao",
+        "derivativos",
+        "tributacao",
+        "investidor-e-conduta",
+        "risco-e-carteira"
+      ],
       "fluency": true,
       "sources": [
-        "cpa20 pp.161-216 (um simulado)"
+        "cpa20 pp.161-168",
+        "cpa20 pp.169-178",
+        "cpa20 pp.179-216"
       ],
       "covers": "Questões de todo o conteúdo regulatório e de produtos"
     },
