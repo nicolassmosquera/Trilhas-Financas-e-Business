@@ -1291,10 +1291,18 @@
       "title": "Munger: modelos mentais e erros de julgamento",
       "kind": "lesson",
       "module": "7",
-      "milestones": [],
+      "milestones": [
+        "grade-de-modelos",
+        "circulo-de-competencia",
+        "inversao-e-checklist",
+        "incentivos-e-tendencias",
+        "lollapalooza"
+      ],
       "fluency": true,
       "sources": [
-        "munger pp.60-90, 162-224, 481-612 (partes)"
+        "munger pp.60-90",
+        "munger pp.162-223",
+        "munger pp.481-610 (partes)"
       ],
       "covers": "Grade de modelos mentais, círculo de competência, psicologia do erro"
     },
