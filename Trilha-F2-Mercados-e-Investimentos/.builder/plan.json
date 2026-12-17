@@ -276,23 +276,23 @@
     {
       "id": "3.10",
       "title": "Avaliar o desempenho de uma carteira",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: fundos A, B, C × CDI 10% e Ibovespa 14% (σ 22%): alfa, Sharpe, Treynor, IR, M² (σ total de β e σ(e)), fundo para cada um de três papéis; B, de maior alfa, perde em todos. 2ª tentativa: BKM cap.24 probs. 9, 21, CFA 14. Cita cpa20 pp.27-28 (benchmarks/IMA). Corrigidos: bkm p.862 beta de Q (1,3→1,25), p.860 M² −1,29%; cpa20 p.113 'Sharpe não pode ser negativo'; cpa20 p.114 Sharpe modificado; tracking error difere entre BKM e CPA."
+      "notes": "Fluência: fundos A, B, C × CDI 10% e Ibovespa 14% (σ 22%): alfa, Sharpe, Treynor, IR, M² (σ total de β e σ(e)), fundo para cada um de três papéis; B, de maior alfa, perde em todos. 2ª tentativa: BKM cap.24 probs. 9, 21, CFA 14. Cita cpa20 pp.27-28 (benchmarks/IMA). Corrigidos: bkm p.862 beta de Q (1,3→1,25), p.860 M² −1,29%; cpa20 p.113 'Sharpe não pode ser negativo'; cpa20 p.114 Sharpe modificado; tracking error difere entre BKM e CPA. Revisão 2026-12-17: Passes if com M² em reais; cap.24 P20/CFA1 no pool extra; IR remetido à 3.4; diff check pass."
     },
     {
       "id": "3.11",
       "title": "Diversificação internacional e ativos alternativos",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: BKM cap.25 prob.6 (atribuição internacional, cotação estrangeira/US$): moeda +1,47%, país −0,75%, ativos −2,45%, soma −1,74% (18,64% × EAFE 20,38%); armadilha E1/E0−1. 2ª tentativa: caso novo ou cap.26 prob.16 (VC com diluição). Marcos usam cap.25 CFA 1, P7; cap.26 P2, P4, P5. Errata: bkm p.902 volatilidade cambial 7,10-9,06% × Tab.25.3 (6,53%/6,36%). top-cvm pp.82-85 defasado (acesso a BDR, investidor qualificado), FII/ETF internacional sinalizados confirmar."
+      "notes": "Fluência: BKM cap.25 prob.6 (atribuição internacional, cotação estrangeira/US$): moeda +1,47%, país −0,75%, ativos −2,45%, soma −1,74% (18,64% × EAFE 20,38%); armadilha E1/E0−1. 2ª tentativa: caso novo ou cap.26 prob.16 (VC com diluição). Marcos usam cap.25 CFA 1, P7; cap.26 P2, P4, P5. Errata: bkm p.902 volatilidade cambial 7,10-9,06% × Tab.25.3 (6,53%/6,36%). top-cvm pp.82-85 defasado (acesso a BDR, investidor qualificado), FII/ETF internacional sinalizados confirmar. Revisão 2026-12-17: escopo enxugado (waterfall, alfa portátil, LTCM, PRS reduzidos; aviso de unidade longa), Tab.25.4 marcada duvidosa, application com números próprios, Next coerente com P3; marco de hedge funds sem conta do alfa portátil (builder). Ponto em aberto: ainda é a unidade mais densa do módulo; se o criador quiser, dividir em duas."
     },
     {
       "id": "P3",
       "title": "Prática — problemas do BKM, capítulos 5 a 10",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: BKM cap.7 CFA 12 (Grace: E 0,728%, σ≈2,27%; com títulos públicos E 0,645%, σ≈2,13%; beta ABC≈0,50) — conferido pelo builder. Reservas: cap.9 CFA 12 (Karen Kay, alfas +1,8%/−1,5%) e Orb Trust prob.15. Excluídos: cap.6 CFA 6 (tabela em imagem), cap.9 CFA 8-9 (sem rf), Orb 16. Extrato embaralha numeração dos CFA do cap.7."
+      "notes": "Fluência: BKM cap.7 CFA 12 (Grace: E 0,728%, σ≈2,27%; com títulos públicos E 0,645%, σ≈2,13%; beta ABC≈0,50) — conferido pelo builder. Reservas: cap.9 CFA 12 (Karen Kay, alfas +1,8%/−1,5%) e Orb Trust prob.15. Excluídos: cap.6 CFA 6 (tabela em imagem), cap.9 CFA 8-9 (sem rf), Orb 16. Extrato embaralha numeração dos CFA do cap.7. Revisão 2026-12-17: citações corrigidas; diff check pass."
     },
     {
       "id": "4.1",
@@ -325,16 +325,16 @@
     {
       "id": "4.5",
       "title": "Swaps",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: swap de moedas BRL×USD fixo×fixo, 2 anos restantes (recebe R$25 mi a 11%, paga US$5 mi a 6%, S 5,40, curvas 10%/4% contínuas): ≈ −R$2,768 mi por títulos e por termos (F1 5,734, F2 6,088), sinal e exposição de crédito (conferido pelo builder). Marcos usam hull 7.1, 7.7; 2ª tentativa 7.3, 7.5, 7.12, 7.23, 7.25. DI×pré com números novos. Corrigidos: hull p.202 B_fix+B_fl→B_fix−B_fl, sinais em p.203/p.205, p.193 Fig.7.1→7.3. top-deriv p.73 (GHY, mistura 21/252 e 30/360) é da P4."
+      "notes": "Fluência: swap de moedas BRL×USD fixo×fixo, 2 anos restantes (recebe R$25 mi a 11%, paga US$5 mi a 6%, S 5,40, curvas 10%/4% contínuas): ≈ −R$2,768 mi por títulos e por termos (F1 5,734, F2 6,088), sinal e exposição de crédito (conferido pelo builder). Marcos usam hull 7.1, 7.7; 2ª tentativa 7.3, 7.5, 7.12, 7.23, 7.25. DI×pré com números novos. Corrigidos: hull p.202 B_fix+B_fl→B_fix−B_fl, sinais em p.203/p.205, p.193 Fig.7.1→7.3. top-deriv p.73 (GHY, mistura 21/252 e 30/360) é da P4. Revisão 2026-12-17: pass."
     },
     {
       "id": "4.6",
       "title": "Opções: mecânica, propriedades e estratégias",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Fluência: Vento Sul Energia (S 40, K 42, 6m, r 10%, dividendo 1,00 em 2m, call 3,20, put 4,60): arbitragem de paridade (44,14 × 44,60), put justa 4,14 (conferido pelo builder), straddle 42 × strangle 38/46 em 7 cenários. 2ª tentativa: hull 11.11, 11.12, 11.14, 11.15, 11.24, 12.7, 12.12, 12.21, 12.22, berk 18-19. Extrato: Tab.11.1 e Ex.11.3 sem ≥/≤ e sinais. educapro: tabela de séries (agosto H/T), 'Petrobras PM'→PN; regras B3 a confirmar."
+      "notes": "Fluência: Vento Sul Energia (S 40, K 42, 6m, r 10%, dividendo 1,00 em 2m, call 3,20, put 4,60): arbitragem de paridade (44,14 × 44,60), put justa 4,14 (conferido pelo builder), straddle 42 × strangle 38/46 em 7 cenários. 2ª tentativa: hull 11.11, 11.12, 11.14, 11.15, 11.24, 12.7, 12.12, 12.21, 12.22, berk 18-19. Extrato: Tab.11.1 e Ex.11.3 sem ≥/≤ e sinais. educapro: tabela de séries (agosto H/T), 'Petrobras PM'→PN; regras B3 a confirmar. Revisão 2026-12-17: pass."
     },
     {
       "id": "4.7",
@@ -585,6 +585,7 @@
     "bkm p.399: Tabela 11.1 com cabeçalho colado no extract; pp.404-407: problemas 13c e CFA 1-7 com numeração embaralhada no extract.",
     "bkm p.862 Tab.24.1: beta de Q impresso 1,3 (texto e alfa pedem 1,25); p.860: M² −1,29%. cpa20 p.113: 'Sharpe não pode ser negativo' (falso); p.114: Sharpe modificado com σ errado no denominador; p.120 sem camada de texto. Tracking error: σ(e) no BKM, σ(R_fundo−R_bench) na CPA.",
     "hull pp.156-161 (extract): sinais perdidos nas Tabs. 5.5 e 5.6 e na eq. 5.12; p.161 |r−q| deveria ser r−q. fab-wb cap.6 Q4: current yields ≠ cupom/preço; cap.5 Q10/11 dependem do Exhibit 5 (ausente).",
-    "hull (extract): sinais perdidos em vários números negativos (Tab.2.1, Tabs.5.5-5.6, eq.5.12, Exs.19.5, p.472, prob.19.24 — posições vendidas aparecem sem o sinal). hull eq.13.10 (1+p)² deveria ser (1−p)²; p.334 1,053→1,0513; p.86 'hedge de venda' é de compra; p.107 0,005→0,05."
+    "hull (extract): sinais perdidos em vários números negativos (Tab.2.1, Tabs.5.5-5.6, eq.5.12, Exs.19.5, p.472, prob.19.24 — posições vendidas aparecem sem o sinal). hull eq.13.10 (1+p)² deveria ser (1−p)²; p.334 1,053→1,0513; p.86 'hedge de venda' é de compra; p.107 0,005→0,05.",
+    "3.11 é densa (6 marcos cobrindo cap.25 e 26 do BKM); candidata a divisão se o criador quiser."
   ]
 }
