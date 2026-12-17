@@ -92,7 +92,8 @@
       "2026-12-17: o criador mandou voltar ao fluxo padrão: no máximo 3 subagentes ao mesmo tempo (o lote de 6 da 5.4-5.9 caiu no limite de uso), e fazer as revisões e checagens de diff.",
       "2026-12-17: lote 6 (5.4-5.9) escrito. Revisões começaram: 1.1-1.3 (fix, corrigido pelo builder, em diff check), 1.4-1.6 em revisão.",
       "2026-12-17: a linha do template \"Fluency: yes — a transfer task judged at the end\" e \"Leave the learner with:\" traduzidas em todos os skills (o motor não as lê)."
-    ]
+    ],
+    "p5_empresa": "2026-12-17 (Matheus): o aluno traz a empresa — escolhe uma emissora real de debênture e cola os números públicos (CVM, RI, escritura); o curso não inclui relatório de empresa."
   },
   "syllabus_approved_at": "2026-12-13",
   "vision_pages": {
@@ -462,9 +463,9 @@
     {
       "id": "P5",
       "title": "Prática — escrever um memo de crédito",
-      "status": "planned",
+      "status": "written",
       "animations": "none",
-      "notes": ""
+      "notes": "Escrita 2026-12-17. Aluno traz a emissora (decisão do criador). Fluência: (A) memo completo da emissora dos marcos, (B) choque novo do tutor (−25% EBITDA ou +300 bp CDI/IPCA) e teaser de uma segunda emissora feito sozinho; critérios só com os números colados. gatto pp.321-367."
     },
     {
       "id": "6.1",

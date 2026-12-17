@@ -1100,11 +1100,18 @@
       "title": "Prática — escrever um memo de crédito",
       "kind": "practice",
       "module": "5",
-      "milestones": [],
+      "milestones": [
+        "escolha-e-coleta",
+        "teaser-de-uma-pagina",
+        "analise-dos-sete-passos",
+        "projecao-estresse-covenants",
+        "recuperacao-e-estrutura",
+        "recomendacao-e-memo"
+      ],
       "fluency": true,
       "sources": [
-        "gatto pp.327-367 (memos de exemplo)",
-        "relatório de uma empresa da B2"
+        "gatto pp.321-367 (memos VCC e HCA como modelo; pp.321-326 sobre o memo)",
+        "documentos públicos da emissora trazidos pelo aluno (CVM, RI, escritura)"
       ],
       "covers": "Teaser e memo completo de uma debênture real, com recomendação"
     },
