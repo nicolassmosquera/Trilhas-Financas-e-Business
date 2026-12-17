@@ -91,7 +91,7 @@ Em qualquer das duas, valem os mesmos critérios (conta visível, conferência p
 
 ## Out of scope
 
-Capítulos 1 a 4 do workbook (características dos títulos, riscos, setores, spreads) ficam fora do conjunto desta prática e são tratados nas unidades 2.1/2.2; Q10/Q11 do cap. 5 (precisam do Exhibit 5 do livro) e Q10-Q17, Q20-Q24 do cap. 6 (call/put, amortizantes, floaters, T-bills, spreads e OAS) também. Imunização (cap. 7 do Fabozzi sobre carteiras, aqui em 2.7) e problemas do BKM têm unidade própria (P3). Os problemas dos caps. 8 a 12 do workbook não são desta prática.
+Capítulos 1 a 4 do workbook (características dos títulos, riscos, setores, spreads) ficam fora do conjunto desta prática e são tratados nas unidades 2.1/2.2; Q10/Q11 do cap. 5 (precisam do Exhibit 5 do livro) e Q10-Q17, Q20-Q24 do cap. 6 (call/put, amortizantes, floaters, T-bills, spreads e OAS) também. Imunização e gestão de carteiras (fab cap. 19, BKM 16.3-16.4) são da 2.7; os problemas do BKM são da 2.5, da 2.7 e da P3, conforme a alocação do plano. Os problemas dos caps. 8 a 12 do workbook não são desta prática.
 
 ## Next
 
