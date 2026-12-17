@@ -511,9 +511,9 @@
     {
       "id": "P6",
       "title": "Projeto — plano financeiro pessoal",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Escrita 2026-12-17. Projeto em planilha (próprio ou perfil fictício Nilton: folga R$ 1.600, reserva alvo R$ 23.400, cartão quitado em 3 meses, aportes que estouram a folga). Fluência: plano completo com 7 critérios e um choque revelado depois da entrega. Sem citação nova de material."
+      "notes": "Escrita 2026-12-17. Projeto em planilha (próprio ou perfil fictício Nilton: folga R$ 1.600, reserva alvo R$ 23.400, cartão quitado em 3 meses, aportes que estouram a folga). Fluência: plano completo com 7 critérios e um choque revelado depois da entrega. Sem citação nova de material. Revisão 2026-12-17: contas corrigidas (pessoal 6 meses, aposentadoria 323.320), Nilton com 3.900 incluindo a mãe, entrega em caso diferente dos marcos (critério 0), autônoma completa (folga 2.000, carro 1.215/mês, reserva 1.306/mês); diff check pass."
     },
     {
       "id": "P7",
@@ -525,16 +525,16 @@
     {
       "id": "7.1",
       "title": "Graham: investimento × especulação e margem de segurança",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Escrita 2026-12-17. Fluência: A classificar 4 operações; B Cerâmica Vale do Sol a R$ 30 (LPA 6 último ano, média 3; título 12% + 3 pontos; preço máximo R$ 20; a R$ 18 dois cenários: 16,7% compra × 10% não compra), conferido pelo builder; C confronto com a HME. Uma fala de Graham de 1976 citada de memória e marcada não verificada."
+      "notes": "Escrita 2026-12-17. Fluência: A classificar 4 operações; B Cerâmica Vale do Sol a R$ 30 (LPA 6 último ano, média 3; título 12% + 3 pontos; preço máximo R$ 20; a R$ 18 dois cenários: 16,7% compra × 10% não compra), conferido pelo builder; C confronto com a HME. Uma fala de Graham de 1976 citada de memória e marcada não verificada. Revisão 2026-12-17: sr-mercado sem a estrutura da B.3 (FII −25%), 2ª tentativa sem a debênture de p.535, Sources até p.549, aviso de unidade longa, Out of scope, folga/lema, Heitor; diff check pass."
     },
     {
       "id": "7.2",
       "title": "Munger: modelos mentais e erros de julgamento",
-      "status": "written",
+      "status": "reviewed",
       "animations": "none",
-      "notes": "Escrita 2026-12-17. Fluência: comitê da Cinza & Prado avalia o Estaleiro Atlântida (R$ 90 contra pico 140; valor normalizado R$ 50, preço 80% acima); tendências com fatos, lollapalooza, círculo de competência, inversão e checklist. Extrato munger com OCR ruidoso nas pp.71-72, 75, 85-86 (marcado). Erro menor do livro pp.211-212 (8,3% → 8,5%)."
+      "notes": "Escrita 2026-12-17. Fluência: comitê da Cinza & Prado avalia o Estaleiro Atlântida (R$ 90 contra pico 140; valor normalizado R$ 50, preço 80% acima); tendências com fatos, lollapalooza, círculo de competência, inversão e checklist. Extrato munger com OCR ruidoso nas pp.71-72, 75, 85-86 (marcado). Erro menor do livro pp.211-212 (8,3% → 8,5%). Revisão 2026-12-17: tendências 4/17/22 ensinadas (pp.523, 581-582, 590-591), retomada do lucro normalizado antes da fluência, equívoco de incentivos com corretor/consultor (p.506), circulo-de-competencia com Application (academias), zero Prediction, aviso de unidade longa, Sources pp.481-610; diff check pass."
     },
     {
       "id": "8.1",
