@@ -1,5 +1,5 @@
 {
-  "phase": "review",
+  "phase": "finalized",
   "updated_at": "2026-12-13",
   "creator_source_dir": "/home/nicolas-mosquera/Trilhas-Financas-e-Business (materiais já copiados em materials/raw/; extrações prontas em ../_extracoes/Trilha-F1-Fundamentos-de-Financas, já copiadas em materials/extracted/)",
   "decisions": {
@@ -518,5 +518,6 @@
     "Slugs dos extracts renomeados para curtos (berk, fi, mck, w1-1a…) em 2026-12-12; a cópia em ../_extracoes mantém os nomes antigos.",
     "marion p.24: o MinerU inseriu um parágrafo espúrio ('Theorem 1.2…'), como na p.6; o resto da página está íntegro. Transcrever no próximo lote do transcriber.",
     "marion pp.235 e 240: extract ilegível (balancetes). Transcrever num lote do transcriber."
-  ]
+  ],
+  "finalized_at": "2026-12-14T16:12:28.491Z"
 }
